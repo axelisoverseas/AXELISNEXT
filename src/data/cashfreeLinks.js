@@ -48,6 +48,19 @@ export const cashfreeLinks = {
     disclosure: 'ILC is a two-part fee. This ₹19,999 Service Fee is payable now. It is refunded if no university on your preference list makes you an offer, or if your visa is filed for a university not on the ILC list (paid within 20 working days of your visa and arrival). A Success Fee of ₹1,80,000 becomes payable only if and when you accept an offer from a university on the ILC list (the Ivy League, Ivy Plus, Public Ivies and Little Ivies, 49 universities, Annex A of the charter v1.3); other US universities on your list carry no success fee. If your F-1 visa is refused for a reason not down to you, half the success fee (₹90,000) is refunded; if you defer an accepted offer to a later intake, none of it is. GST is never refunded. Total ₹1,99,999 plus GST. No admission, scholarship or visa is guaranteed.',
   },
 
+  // --- Option Sheet 2 (/products#option-sheet-2) --------------------------
+  // The one product here whose price is GST-INCLUSIVE. ₹499 is what the payer
+  // is charged (₹422.88 + ₹76.12 GST), matching the hosted form, which has no
+  // GST rate set, and the AX/STU invoices. `gstInclusive` stops the checkout
+  // panel and the order API adding 18% on top and quoting ₹589.
+  // One reusable form for every student; the payer's own details identify
+  // the payment. Optional, never a condition of enrolling in a charter.
+  'option-sheet-2': {
+    amount: 499, gstInclusive: true, termsHref: null,
+    url: 'https://payments.cashfree.com/forms/axelis-option-sheet-2', label: 'Option Sheet 2',
+    disclosure: 'Option Sheet 2 costs ₹499, GST included. Your first option sheet and your first counselling session are free. This ₹499 is adjusted in full against your charter fee when you onboard with Axelis. If you do not onboard, it lapses and is not refunded. It is optional: you can enrol in a charter without it.',
+  },
+
   // --- Certification programmes (/certifications) -------------------------
   'global-career-launch': { url: 'https://payments.cashfree.com/forms/axelis-global-career-launch-fee', amount: 200000, label: 'Global Career Launch' },
   'phd-fellowship-concierge': { url: 'https://payments.cashfree.com/forms/axelis-phd-fellowship-fee', amount: 250000, label: 'PhD & Fellowship Concierge' },
@@ -145,6 +158,20 @@ export const GST_RATE = 18;
 export function withGst(amount, rate = GST_RATE) {
   const gst = Math.round((amount * rate) / 100);
   return { net: amount, gst, gross: amount + gst, rate };
+}
+
+/**
+ * What one catalogue item actually charges, for the checkout panel and the
+ * order API alike. Almost everything is listed net and taxed on top. An item
+ * marked `gstInclusive` is listed gross, so the tax is split out of the price
+ * (to the paisa, because it has to match an invoice) instead of added to it.
+ */
+export function chargeFor(item, qty = 1, rate = GST_RATE) {
+  const listed = item.amount * qty;
+  if (!item.gstInclusive) return { ...withGst(listed, rate), inclusive: false };
+  const net = Math.round((listed / (1 + rate / 100)) * 100) / 100;
+  const gst = Math.round((listed - net) * 100) / 100;
+  return { net, gst, gross: listed, rate, inclusive: true };
 }
 
 /** The line that must appear anywhere a net price is shown. */

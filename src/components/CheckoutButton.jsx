@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { ArrowRight, Loader2, AlertCircle } from 'lucide-react';
-import { cashfreeLinks, withGst, GST_RATE } from '../data/cashfreeLinks';
+import { cashfreeLinks, chargeFor } from '../data/cashfreeLinks';
 import { formatINR, refundPolicy } from '../data/certificationPrograms';
 
 // Opens Cashfree's hosted checkout for one catalogue product.
@@ -50,6 +50,13 @@ export default function CheckoutButton({ product, label, className = '', quantit
   // A product that isn't in the catalogue must not render a pay button at all.
   if (!item) return null;
 
+  // Net, tax and gross as actually charged. A GST-inclusive item (Option
+  // Sheet 2) shows its listed price with the tax split out, never added on.
+  const charge = chargeFor(item, quantity);
+  const taxLine = charge.inclusive
+    ? `GST included: ${formatINR(charge.net)} + ${formatINR(charge.gst)} GST at ${charge.rate}%`
+    : `${formatINR(charge.net)} + ${formatINR(charge.gst)} GST at ${charge.rate}%`;
+
   // A minted Cashfree Payment Form is a hosted page that already collects the
   // payer's name, phone and email and shows the amount as a fixed, read-only
   // line. Re-collecting those fields here and then calling the order API would
@@ -67,7 +74,7 @@ export default function CheckoutButton({ product, label, className = '', quantit
         rel="noopener noreferrer"
         className={className || CTA_CLASS}
       >
-        {label || `Pay ${formatINR(withGst(item.amount * quantity).gross)}`}
+        {label || `Pay ${formatINR(charge.gross)}`}
         <ArrowRight size={18} aria-hidden="true" />
       </a>
     );
@@ -117,7 +124,7 @@ export default function CheckoutButton({ product, label, className = '', quantit
         onClick={() => setOpen(true)}
         className={className || CTA_CLASS}
       >
-        {label || `Pay ${formatINR(withGst(item.amount * quantity).gross)}`}
+        {label || `Pay ${formatINR(charge.gross)}`}
         <ArrowRight size={18} aria-hidden="true" />
       </button>
     );
@@ -130,10 +137,10 @@ export default function CheckoutButton({ product, label, className = '', quantit
       <div className="rounded-2xl border border-[var(--color-rule)] bg-white p-5 max-w-md shadow-e-2">
         <p className="text-[var(--color-navy)] font-bold mb-1">{item.label}</p>
         <p className="text-2xl font-extrabold text-[var(--color-navy)] mb-1 tabular-nums">
-          {formatINR(withGst(item.amount * quantity).gross)}
+          {formatINR(charge.gross)}
         </p>
         <p className="text-xs text-[var(--color-dim)] mb-3">
-          {formatINR(item.amount * quantity)} + {formatINR(withGst(item.amount * quantity).gst)} GST at {GST_RATE}%
+          {taxLine}
         </p>
         <div className="mb-4 rounded-lg border border-[var(--color-axelis)]/35 bg-[var(--color-tint)] px-3.5 py-3">
           <p className="text-xs leading-relaxed text-[var(--color-navy)]">{item.disclosure}</p>
@@ -146,12 +153,20 @@ export default function CheckoutButton({ product, label, className = '', quantit
         >
           I have read this. Continue to payment <ArrowRight size={17} aria-hidden="true" />
         </a>
+        {/* The charters page is the full terms for a charter. A product it
+            does not cover (termsHref: null) states its terms in the disclosure
+            above, so it must not point there. */}
         <p className="mt-3 text-xs text-[var(--color-dim)] leading-relaxed">
-          Payment is processed by Cashfree. Full terms:{' '}
-          <a href="/charters" target="_blank" rel="noopener noreferrer" className="text-[var(--color-axelis)] underline underline-offset-2">
-            Our Promises, in Writing
-          </a>
-          .
+          Payment is processed by Cashfree.
+          {item.termsHref !== null && (
+            <>
+              {' '}Full terms:{' '}
+              <a href="/charters" target="_blank" rel="noopener noreferrer" className="text-[var(--color-axelis)] underline underline-offset-2">
+                Our Promises, in Writing
+              </a>
+              .
+            </>
+          )}
         </p>
       </div>
     );
@@ -161,10 +176,10 @@ export default function CheckoutButton({ product, label, className = '', quantit
     <form onSubmit={onSubmit} className="rounded-2xl border border-[var(--color-rule)] bg-white p-5 max-w-md shadow-e-2">
       <p className="text-[var(--color-navy)] font-bold mb-1">{item.label}</p>
       <p className="text-2xl font-extrabold text-[var(--color-navy)] mb-1 tabular-nums">
-        {formatINR(withGst(item.amount * quantity).gross)}
+        {formatINR(charge.gross)}
       </p>
       <p className="text-xs text-[var(--color-dim)] mb-3">
-        {formatINR(item.amount * quantity)} + {formatINR(withGst(item.amount * quantity).gst)} GST at {GST_RATE}%
+        {taxLine}
       </p>
 
       {/* Shown before payment, not after. A fee a payer only learns about
