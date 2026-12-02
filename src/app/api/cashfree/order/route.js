@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { cashfreeLinks, withGst, MAX_UNITS } from '../../../../data/cashfreeLinks';
+import { cashfreeLinks, chargeFor, MAX_UNITS } from '../../../../data/cashfreeLinks';
 
 // Creates a Cashfree order and hands the browser a payment_session_id.
 //
@@ -67,7 +67,8 @@ export async function POST(request) {
   // The unit price comes from the catalogue, never from the request body, and
   // GST is applied to the computed total here rather than trusted from the
   // client. The buyer is shown this same gross figure before they press pay.
-  const amount = withGst(item.amount * qty).gross;
+  // A GST-inclusive item (Option Sheet 2) is charged at its listed price.
+  const amount = chargeFor(item, qty).gross;
 
   const body = {
     order_amount: amount,

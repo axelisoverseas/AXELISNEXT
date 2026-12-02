@@ -493,6 +493,65 @@ function ProductsContent() {
         </div>
       </section>
 
+      {/* OPTION SHEET 2
+          The only thing Axelis charges for before a charter, so it sits
+          directly under the charters and not in the catalogue further down,
+          which is for what comes after one. It is priced GST-inclusive, unlike
+          everything else on this page, and the card says so: the figure shown
+          here is the figure the Cashfree form charges. Optional by policy, and
+          the copy must keep saying so. */}
+      <section id="option-sheet-2" className="relative sec-sm scroll-mt-24 border-t border-[var(--color-rule)]">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <article
+            className="grid gap-8 lg:grid-cols-[1.15fr_.85fr] rounded-[2rem] border-2 border-[var(--color-rule)]/30 bg-white p-8 md:p-10 shadow-e-lift"
+            aria-labelledby="option-sheet-2-title"
+          >
+            <div>
+              <p className="label">Before you choose a charter</p>
+              <h2 id="option-sheet-2-title" className="mt-3 text-3xl md:text-4xl font-extrabold tracking-tight text-[var(--color-navy)]">
+                Option Sheet 2
+              </h2>
+              <p className="mt-4 text-[var(--color-navy)]/90 leading-relaxed measure">
+                Your first option sheet and your first counselling session are free. If you
+                want the shortlist built again, for a different country, course or budget,
+                the second sheet is <strong className="text-[var(--color-navy)]">₹499</strong>.
+              </p>
+
+              <dl className="mt-6 divide-y divide-[var(--color-rule)] text-sm">
+                {OPTION_SHEET_2_FACTS.map((f) => (
+                  <div key={f.k} className="flex flex-col gap-1 py-3 sm:flex-row sm:gap-4">
+                    <dt className="sm:w-36 shrink-0 text-[var(--color-dim)]">{f.k}</dt>
+                    <dd className="font-semibold text-[var(--color-navy)]">{f.v}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+
+            <div className="flex flex-col">
+              <div className="bg-[var(--color-tint)] rounded-2xl border border-[var(--color-rule)] p-5 mb-6">
+                <div className="text-4xl md:text-5xl font-extrabold text-[var(--color-navy)] mb-2 tabular-nums">₹499</div>
+                <p className="text-[var(--color-navy)]/85 text-sm font-medium">GST included. One payment.</p>
+                <p className="text-[var(--color-navy)]/90 text-xs mt-1.5 leading-relaxed">
+                  ₹422.88 plus ₹76.12 GST at 18%. Adjusted in full against your charter fee
+                  when you onboard. If you do not onboard, it lapses and is not refunded.
+                </p>
+              </div>
+
+              <div className="mt-auto">
+                <CheckoutButton
+                  product="option-sheet-2"
+                  label="Pay for Option Sheet 2, ₹499"
+                  className="btn btn-primary btn-lg w-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-axelis)] focus-visible:ring-offset-2 focus-visible:ring-offset-white"
+                />
+              </div>
+              <p className="text-xs text-[var(--color-dim)] mt-3 text-center flex items-center justify-center gap-1.5">
+                <ShieldCheck size={12} /> Secure via Cashfree &middot; optional, not needed to enrol
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
       {/* COMPARISON TABLE. GAC vs EPC */}
  <section id="comparison" className="relative sec-sm scroll-mt-24">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -783,6 +842,13 @@ const ROUTES = [
     href: '/ivy-league',
     invert: false,
   },
+];
+
+const OPTION_SHEET_2_FACTS = [
+  { k: 'What it is', v: 'A second shortlist of universities and courses, compared side by side on fees, living cost, intake, entry requirements and your eligibility for each.' },
+  { k: 'If you onboard', v: 'The ₹499 is adjusted in full against your charter fee.' },
+  { k: 'If you do not', v: 'It lapses and is not refunded.' },
+  { k: 'Do you need it', v: 'No. It is optional, and you can enrol in a charter without it.' },
 ];
 
 const CATALOGUE = [
