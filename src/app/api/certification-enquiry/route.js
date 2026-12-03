@@ -95,7 +95,7 @@ export async function POST(request) {
     } else {
       const detail = await contactRes.text();
       console.error('[certification-enquiry] HubSpot contact create failed:', contactRes.status, detail);
-      return bad('We could not record your enquiry just now. Please call us on +91 9098522711.', 502);
+      return bad('We could not record your enquiry just now. Please call us on +91 8882320522.', 502);
     }
 
     // 2. Create the deal on the Certifications pipeline.
@@ -133,6 +133,6 @@ export async function POST(request) {
     return NextResponse.json({ ok: true, delivered: 'hubspot' });
   } catch (err) {
     console.error('[certification-enquiry] Unexpected failure:', err);
-    return bad('We could not record your enquiry just now. Please call us on +91 9098522711.', 502);
+    return bad('We could not record your enquiry just now. Please call us on +91 8882320522.', 502);
   }
 }

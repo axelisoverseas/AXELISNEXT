@@ -29,7 +29,7 @@ export const organization = {
     value: 'U85500CT2023PTC014913',
   },
   email: 'axelisoverseas@overseeducation.com',
-  telephone: '+91-9098522711',
+  telephone: '+91-8882320522',
   address: [
     {
       '@type': 'PostalAddress',
@@ -52,7 +52,7 @@ export const organization = {
   ],
   contactPoint: {
     '@type': 'ContactPoint',
-    telephone: '+91-9098522711',
+    telephone: '+91-8882320522',
     contactType: 'admissions',
     email: 'axelisoverseas@overseeducation.com',
     areaServed: 'IN',
@@ -104,7 +104,7 @@ export const offices = OFFICES.map((o) => ({
   name: o.name,
   url: `${SITE_URL}/offices/${o.slug}`,
   parentOrganization: { '@id': ORG_ID },
-  telephone: '+91-9098522711',
+  telephone: '+91-8882320522',
   email: 'axelisoverseas@overseeducation.com',
   address: {
     '@type': 'PostalAddress',
