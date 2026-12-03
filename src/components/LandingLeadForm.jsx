@@ -57,7 +57,7 @@ export default function LandingLeadForm({ source, heading, blurb }) {
         <h3 className="mt-3 text-xl font-bold text-[var(--color-navy)]">We have your details.</h3>
         <p className="mt-2 text-sm text-[var(--color-dim)] measure mx-auto">
           A counsellor will call you within one working day. If you would rather not wait,
-          the number is +91 9098522711.
+          the number is +91 8882320522.
         </p>
       </div>
     );

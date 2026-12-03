@@ -94,7 +94,7 @@ export default async function OfficePage({ params }) {
             <br />
             {o.addressLocality}, {o.addressRegion} {o.postalCode}
             <br />
-            <a href="tel:+919098522711" className="underline underline-offset-2">+91 90985 22711</a>
+            <a href="tel:+918882320522" className="underline underline-offset-2">+91 88823 20522</a>
             {' · '}
             <a href="mailto:axelisoverseas@overseeducation.com" className="underline underline-offset-2">
               axelisoverseas@overseeducation.com
