@@ -6,7 +6,7 @@
 <title>Axelis AI Course Finder</title>
 <style>
   :root { --navy:#16265C; --blue:#3590F3; --dim:#5b6478; --rule:#e3e7ef; --tint:#f4f7fc; }
-  * { box-sizing:border-box; }
+  * { box-sizing:border-box; } [hidden] { display:none !important; }
   body { margin:0; font-family: Lato, system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--navy); background:#fff; }
   .wrap { max-width:960px; margin:0 auto; padding:24px 16px 32px; }
   .tabs { display:flex; gap:8px; margin-bottom:16px; flex-wrap:wrap; }
@@ -34,6 +34,15 @@
   .cta { margin-top:18px; padding:16px; border-radius:12px; background:var(--navy); color:#fff; display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
   .cta a { background:#fff; color:var(--navy); padding:10px 16px; border-radius:10px; font-weight:700; text-decoration:none; }
   .legend { font-size:13px; color:var(--dim); margin-top:12px; }
+  .lead { margin-top:16px; border:1px solid var(--rule); border-radius:12px; padding:16px; background:#fff; }
+  .lead h4 { margin:0 0 4px; font-size:16px; }
+  .lead .grid { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:10px; }
+  .lead .consent { display:flex; gap:8px; align-items:flex-start; font-size:13px; color:var(--dim); margin:10px 0; font-weight:400; }
+  .lead .consent input { width:auto; margin-top:2px; }
+  .hp { position:absolute; left:-9999px; }
+  .privacy { font-size:12px; color:var(--dim); margin-top:8px; }
+  body.compact .wrap { padding:12px 12px 16px; } body.compact .panel { padding:14px; } body.compact .legend { display:none; }
+  body.compact .lead .grid { grid-template-columns:1fr; }
 </style>
 </head>
 <body>
@@ -65,7 +74,22 @@
   <div class="status" id="status" aria-live="polite"></div>
   <div id="results"></div>
   <p class="legend">GAC = Global Admissions Charter · EPA = European Public Access (tuition-free and low-fee public Europe) · ILC = Ivy League Charter · ASK = not routed yet, ask us.</p>
+  <form class="lead" id="lead" hidden>
+    <h4 id="lead-title">Get this shortlist on WhatsApp</h4>
+    <div class="hint" id="lead-hint" style="margin:0">A counsellor will send it with costs and the next steps. Free.</div>
+    <div class="grid">
+      <input name="name" placeholder="Your name" maxlength="120" required>
+      <input name="phone" placeholder="WhatsApp number" maxlength="30" inputmode="tel">
+      <input name="email" placeholder="Email (optional)" maxlength="160" type="email">
+      <input name="extra" id="lead-extra" placeholder="City" maxlength="160">
+      <input name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    </div>
+    <label class="consent"><input type="checkbox" name="consent" value="1" required> <span id="lead-consent">Axelis Overseas can contact me on WhatsApp, phone or email about this.</span></label>
+    <button class="go" type="submit">Send me the shortlist</button>
+    <div class="status" id="lead-status" aria-live="polite"></div>
+  </form>
   <div class="cta" id="cta" hidden><span id="cta-text"></span><a id="cta-link" target="_top"></a></div>
+  <p class="privacy">We save searches (not your name) to improve results.</p>
 </div>
 <script>
 (function () {
@@ -73,6 +97,17 @@
   var params = new URLSearchParams(location.search);
   var partner = params.get("audience") === "partner";
   var $ = function (id) { return document.getElementById(id); };
+  var audience = partner ? "partner" : "student";
+  if (params.get("compact") === "1") document.body.classList.add("compact");
+  var vid = "";
+  try { vid = localStorage.getItem("axAiVid") || ""; if (!vid) { vid = Math.random().toString(36).slice(2, 12) + Date.now().toString(36); localStorage.setItem("axAiVid", vid); } } catch (e) {}
+  var last = { kind: "finder", query: "" };
+  if (partner) {
+    $("lead-title").textContent = "Want us to work on this student?";
+    $("lead-hint").textContent = "Leave your details and our partnerships team will call you about this profile.";
+    $("lead-extra").placeholder = "Agency name";
+    $("lead-consent").textContent = "Axelis Overseas can contact me about this student and partnership.";
+  }
 
   if (partner) {
     $("finder-hint").textContent = "Describe what your student wants. Example: masters in data science in Germany, low fees.";
@@ -98,7 +133,7 @@
     t.onclick = function () {
       document.querySelectorAll(".tab").forEach(function (x) { x.setAttribute("aria-selected", x === t ? "true" : "false"); });
       $("p-finder").hidden = t.dataset.tab !== "finder"; $("p-match").hidden = t.dataset.tab !== "match";
-      $("results").innerHTML = ""; $("status").textContent = ""; $("cta").hidden = true; resize();
+      $("results").innerHTML = ""; $("status").textContent = ""; $("cta").hidden = true; $("lead").hidden = true; resize();
     };
   });
   if (params.get("tab") === "match") document.querySelector('[data-tab="match"]').click();
@@ -128,12 +163,15 @@
       }).join("");
     }
     $("cta").hidden = !(j.results && j.results.length);
+    $("lead").hidden = !(j.results && j.results.length);
     resize();
   }
 
   function run(kind) {
-    var url = kind === "finder" ? API + "/finder?q=" + encodeURIComponent($("q").value.trim())
-                                : API + "/match?profile=" + encodeURIComponent($("profile").value.trim());
+    var text = (kind === "finder" ? $("q") : $("profile")).value.trim();
+    last = { kind: kind, query: text };
+    var url = API + (kind === "finder" ? "/finder?q=" : "/match?profile=") + encodeURIComponent(text) +
+              "&audience=" + audience + "&v=" + encodeURIComponent(vid);
     var btns = document.querySelectorAll("button.go"); btns.forEach(function (b) { b.disabled = true; });
     $("status").className = "status"; $("status").textContent = kind === "finder" ? "Searching…" : "Matching courses…";
     fetch(url).then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
@@ -147,6 +185,23 @@
 
   $("f-finder").onsubmit = function (e) { e.preventDefault(); run("finder"); };
   $("f-match").onsubmit = function (e) { e.preventDefault(); run("match"); };
+  $("lead").onsubmit = function (e) {
+    e.preventDefault();
+    var f = $("lead"), b = new URLSearchParams();
+    b.set("name", f.name.value.trim()); b.set("phone", f.phone.value.trim()); b.set("email", f.email.value.trim());
+    b.set(partner ? "company" : "city", f.extra.value.trim()); b.set("website", f.website.value);
+    b.set("consent", f.consent.checked ? "1" : ""); b.set("query", last.query); b.set("kind", last.kind);
+    b.set("audience", audience); b.set("v", vid);
+    if (!f.phone.value.trim() && !f.email.value.trim()) { $("lead-status").className = "status err"; $("lead-status").textContent = "Add a WhatsApp number or an email."; return; }
+    var btn = f.querySelector("button"); btn.disabled = true;
+    fetch(API + "/lead", { method: "POST", body: b }).then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (x) {
+        if (!x.ok) { $("lead-status").className = "status err"; $("lead-status").textContent = x.j.error || "Couldn't send. Please try again."; btn.disabled = false; return; }
+        f.innerHTML = '<h4>Thanks, we have it.</h4><div class="hint" style="margin:0">' + (partner ? "Our partnerships team will call you shortly." : "A counsellor will WhatsApp you the shortlist soon.") + "</div>";
+        resize();
+      })
+      .catch(function () { $("lead-status").className = "status err"; $("lead-status").textContent = "Couldn't send. Please try again."; btn.disabled = false; });
+  };
 
   function resize() {
     if (parent !== window) parent.postMessage({ axelisFinderHeight: document.documentElement.scrollHeight + 8 }, "*");

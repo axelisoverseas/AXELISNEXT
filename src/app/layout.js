@@ -14,6 +14,7 @@ const lato = Lato({
 import { SITE_URL, siteGraph } from "@/lib/seo";
 import Navbar from '@/components/Navbar';
 import FollowRail from '@/components/FollowRail';
+import AiFinderFloat from '@/components/AiFinderFloat';
 import Footer from '@/components/Footer';
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
@@ -106,6 +107,8 @@ export default function RootLayout({ children }) {
         </main>
         <Footer />
         <FollowRail />
+        {/* Sits above the WhatsApp button, which owns bottom-right at 24px. */}
+        <AiFinderFloat audience="student" bottom={100} />
         <SpeedInsights />
       </body>
     </html>
