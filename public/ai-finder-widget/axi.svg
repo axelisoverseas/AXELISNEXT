@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Axi, the Axelis AI course finder">
+  <style>
+    .eye { transform-box: fill-box; transform-origin: center; animation: blink 5s infinite; }
+    .tassel { transform-box: view-box; transform-origin: 50px 16px; animation: swing 3s ease-in-out infinite; }
+    @keyframes blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+    @keyframes swing { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(8deg); } }
+    @media (prefers-reduced-motion: reduce) { .eye, .tassel { animation: none; } }
+  </style>
+  <!-- face -->
+  <circle cx="32" cy="38" r="24" fill="#16265C"/>
+  <circle cx="32" cy="38" r="24" fill="none" stroke="#3590F3" stroke-width="2" opacity=".55"/>
+  <!-- cheeks -->
+  <circle cx="17.5" cy="45" r="3.6" fill="#F28CA8" opacity=".55"/>
+  <circle cx="46.5" cy="45" r="3.6" fill="#F28CA8" opacity=".55"/>
+  <!-- eyes -->
+  <g class="eye"><ellipse cx="23.5" cy="37" rx="6.2" ry="7" fill="#fff"/><circle cx="24.6" cy="38" r="3.3" fill="#3590F3"/><circle cx="25.8" cy="36.6" r="1.2" fill="#fff"/></g>
+  <g class="eye"><ellipse cx="40.5" cy="37" rx="6.2" ry="7" fill="#fff"/><circle cx="41.6" cy="38" r="3.3" fill="#3590F3"/><circle cx="42.8" cy="36.6" r="1.2" fill="#fff"/></g>
+  <!-- smile -->
+  <path d="M25.5 48.5 Q32 54 38.5 48.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- graduation cap -->
+  <path d="M19 19.5 v6.5 c0 2.8 5.8 5 13 5 s13-2.2 13-5 v-6.5 z" fill="#C9BB1E"/>
+  <polygon points="32,5 59,15.5 32,26 5,15.5" fill="#E2D42D"/>
+  <polygon points="32,5 59,15.5 32,26 5,15.5" fill="none" stroke="#16265C" stroke-width="1.2" stroke-linejoin="round" opacity=".35"/>
+  <circle cx="32" cy="15.5" r="1.8" fill="#16265C"/>
+  <g class="tassel"><path d="M32 15.5 L50 16 L50.5 27" fill="none" stroke="#16265C" stroke-width="1.4" stroke-linecap="round"/><rect x="48.4" y="26" width="4.2" height="6" rx="1.4" fill="#16265C"/></g>
+</svg>
