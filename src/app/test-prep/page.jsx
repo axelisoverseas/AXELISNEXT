@@ -229,6 +229,14 @@ export default function TestPrepPage() {
         </div>
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <Link
+            href="/bookings"
+            className="inline-flex items-center gap-2 mb-6 px-4 py-2 rounded-full bg-emerald-600 text-white text-sm font-bold shadow-e-2 hover:bg-emerald-700 transition-colors"
+          >
+            🎁 First class is a FREE demo. No payment needed. Book now
+            <ArrowRight size={16} aria-hidden="true" />
+          </Link>
+
           <motion.h1
             initial={false}
             animate={{ opacity: 1, y: 0 }}
@@ -268,7 +276,7 @@ export default function TestPrepPage() {
               href="/bookings"
               className="inline-flex items-center justify-center px-8 py-4 glass-storm text-[var(--color-navy)] font-bold rounded-xl transition-all hover:text-[var(--color-axelis)]"
             >
-              Book a free demo
+              Book a free demo class
             </Link>
           </motion.div>
         </div>
