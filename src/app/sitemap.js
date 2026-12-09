@@ -29,6 +29,7 @@ const CORE = [
   ['/products',                    'weekly',     0.9, '2026-09-29'],
   ['/ivy-league',                  'weekly',     0.9, '2026-09-29'],
   ['/university-finder',           'weekly',     0.9, '2026-09-20'],
+  ['/ai-finder',                   'weekly',     0.8, '2026-12-10'],
   ['/scholarships',                'weekly',     0.9, '2026-09-25'],
   ['/programmes',                  'weekly',     0.9, '2026-09-21'],
   ['/vocational',                  'weekly',     0.9, '2026-09-25'],
