@@ -753,5 +753,5 @@ export const refundPolicy = {
   decisionBusinessDays: 2,
   creditWorkingDays: '7 to 10',
   supportEmail: 'axelisoverseas@overseeducation.com',
-  supportPhone: '+91 9098522711',
+  supportPhone: '+91 8882320522',
 };

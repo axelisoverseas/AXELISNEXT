@@ -307,7 +307,7 @@ const WhatsAppWidget = () => {
                       <Phone size={14} className="text-stone-900" />
                       <span className="text-xs font-bold text-stone-900 tracking-tight">Direct Contact</span>
                     </div>
-                    <p className="text-sm font-bold text-stone-950">+91 9098522711</p>
+                    <p className="text-sm font-bold text-stone-950">+91 8882320522</p>
                     <div className="flex items-center space-x-4 mt-2 text-[11px] text-stone-900 font-medium">
                       <div className="flex items-center space-x-1">
                         <Clock size={12} />
