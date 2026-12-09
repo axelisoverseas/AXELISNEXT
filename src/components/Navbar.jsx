@@ -42,6 +42,7 @@ const MENU = [
           { href: '/ivy-league', title: 'Ivy League Charter', blurb: 'Brown to Yale, the big fee only if you get in' },
           { href: '/university-finder', title: 'Universities', blurb: '27,918 universities across 44 destinations' },
           { href: '/university-finder?tab=courses', title: 'Course finder', blurb: 'Search accredited programmes by subject and university' },
+          { href: '/ai-finder', title: 'AI course finder', blurb: 'Describe what you want or your profile, get matching courses' },
         ],
       },
       {
