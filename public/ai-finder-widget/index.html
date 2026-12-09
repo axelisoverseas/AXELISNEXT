@@ -9,6 +9,10 @@
   * { box-sizing:border-box; } [hidden] { display:none !important; }
   body { margin:0; font-family: Lato, system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--navy); background:#fff; }
   .wrap { max-width:960px; margin:0 auto; padding:24px 16px 32px; }
+  .hello { display:flex; gap:12px; align-items:center; margin-bottom:14px; }
+  .hello img { width:52px; height:52px; flex:none; }
+  .hello .bubble { background:var(--tint); border:1px solid var(--rule); border-radius:14px 14px 14px 4px; padding:10px 14px; font-size:15px; }
+  body.compact .hello img { width:40px; height:40px; } body.compact .hello .bubble { font-size:14px; padding:8px 12px; }
   .tabs { display:flex; gap:8px; margin-bottom:16px; flex-wrap:wrap; }
   .tab { border:1px solid var(--rule); background:#fff; color:var(--navy); padding:10px 16px; border-radius:999px; font-weight:700; cursor:pointer; font-size:15px; }
   .tab[aria-selected="true"] { background:var(--navy); color:#fff; border-color:var(--navy); }
@@ -47,6 +51,7 @@
 </head>
 <body>
 <div class="wrap">
+  <div class="hello"><img src="axi.svg" alt="Axi"><div class="bubble" id="hello"><b>Hi, I'm Axi.</b> Tell me what you want to study and where, or describe your profile, and I'll find matching courses.</div></div>
   <div class="tabs" role="tablist">
     <button class="tab" role="tab" aria-selected="true" data-tab="finder">AI course finder</button>
     <button class="tab" role="tab" aria-selected="false" data-tab="match">AI profile match</button>
@@ -110,6 +115,7 @@
   }
 
   if (partner) {
+    $("hello").innerHTML = "<b>Hi, I'm Axi.</b> Tell me what your student wants, or paste their profile, and I'll find matching courses with the charter we place them under.";
     $("finder-hint").textContent = "Describe what your student wants. Example: masters in data science in Germany, low fees.";
     $("profile-label").textContent = "Paste your student's profile";
     $("profile").placeholder = "e.g. B.Tech CSE 2024, 7.8 CGPA, IELTS 7, 1 year as a data analyst, wants AI or data science masters in Germany or Ireland";
