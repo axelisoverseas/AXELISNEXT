@@ -1,10 +1,178 @@
 {
  "country": "netherlands",
  "checked": "2026-12-19",
- "visa": {},
- "scholarships": [],
- "visa_summary": "",
- "scholarship_summary": "",
- "visa_faq": [],
- "scholarship_faq": []
+ "visa": {
+  "name": "MVV (entry visa) and residence permit for study",
+  "application_fee": {
+   "value": "EUR 254 for a first student residence permit in 2026; IND fees rise 3.6% from 1 January 2027. Your institution applies for you.",
+   "source": "https://ind.nl/en/fees-costs-of-an-application",
+   "quote": "Study (all education levels) First application or change in purpose of stay €254,00"
+  },
+  "other_charges": [],
+  "funds": [
+   {
+    "label": "Required amount per month, university or HBO, 2026",
+    "value": "EUR 1,130.77 per month",
+    "source": "https://ind.nl/en/required-amounts-income-requirements",
+    "quote": "Higher professional education (hbo) or university €1.130,77"
+   },
+   {
+    "label": "Required amount per month, university or HBO, 2027",
+    "value": "EUR 1,167.64 per month (about EUR 14,010 over 12 months)",
+    "source": "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known",
+    "quote": "University of applied sciences (HBO) and university € 1167.64"
+   }
+  ],
+  "processing_time": {
+   "value": "IND must decide within 60 days (can be extended, for example if the file is incomplete)",
+   "source": "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education",
+   "quote": "The IND must take a decision within 60 days."
+  },
+  "work_while_studying": {
+   "value": "As an employee you need an employer work permit (TWV) and may work up to 16 hours a week, or full-time in June, July and August (you choose one)",
+   "source": "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education",
+   "quote": "You must choose either up to 16 hours a week or full-time work in June, July, and August."
+  },
+  "post_study_work": {
+   "value": "Orientation year residence permit for graduates: valid for 1 year, fee EUR 254 in 2026. Open to graduates of accredited Dutch bachelor's/master's programmes, applied for within 3 years of graduating.",
+   "source": "https://ind.nl/en/residence-permits/work/residence-permit-for-orientation-year",
+   "quote": "Looking for a job after study, promotion or scientific research (orientation year) First application or change in purpose of stay €254,00"
+  },
+  "language_test": {
+   "value": "Not set by IND. Each university or college sets its own English requirement (usually IELTS or TOEFL).",
+   "source": "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education",
+   "quote": ""
+  },
+  "documents": [
+   {
+    "item": "Passport valid at least 6 more months; foreign official documents legalised and translated into Dutch, English, French or German",
+    "source": "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education"
+   },
+   {
+    "item": "Proof of sufficient means (EUR 1,130.77 a month in 2026)",
+    "source": "https://ind.nl/en/required-amounts-income-requirements"
+   },
+   {
+    "item": "Admission letter; the institution lodges the MVV and permit application",
+    "source": "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education"
+   }
+  ],
+  "steps": [
+   "Get admitted; the institution (recognised sponsor) applies for your MVV and residence permit and pays through its own channel",
+   "Collect documents and prove funds before the institution applies",
+   "After approval, book an appointment at the Dutch representation within 3 months of the decision to collect the MVV (valid 90 days)",
+   "Travel, collect your residence permit in the Netherlands and register with the municipality"
+  ],
+  "refusal_reasons": [],
+  "changes": [
+   {
+    "what": "Required monthly amount for university/HBO students rises from EUR 1,130.77 to EUR 1,167.64",
+    "effective": "1 January 2027",
+    "source": "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known"
+   },
+   {
+    "what": "IND fees rise 3.6%",
+    "effective": "1 January 2027",
+    "source": "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known"
+   }
+  ]
+ },
+ "extra_visas": [],
+ "scholarships": [
+  {
+   "name": "NL Scholarship (formerly Holland Scholarship)",
+   "provider": "Dutch Ministry of Education with participating Dutch institutions (Nuffic/Study in NL)",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "EUR 5,000, paid in the first year",
+   "covers": "Contribution to costs; not a full-tuition scholarship",
+   "eligibility": "Non-EEA nationality, full-time bachelor's or master's at a participating institution, no prior degree from a Dutch institution",
+   "deadline": "Set by each institution; application period for 2027-2028 is open",
+   "cycle": "2027-2028 academic year",
+   "url": "https://www.studyinnl.org/finances/nl-scholarship",
+   "http": 200,
+   "quote": "The scholarship amounts to € 5,000. You will receive this in the first year of your studies."
+  },
+  {
+   "name": "Leiden University Excellence Scholarship (LExS)",
+   "provider": "Leiden University",
+   "level": [
+    "PG"
+   ],
+   "amount": "A reduction of the tuition fee, in five award levels",
+   "covers": "Part of tuition fee",
+   "eligibility": "Non-EEA/EFTA passport, top 10% of graduates, full-time master's (not LLM or Law School MSc programmes)",
+   "deadline": "1 December 2026",
+   "cycle": "Master's starting September 2027 (page does not name the year; inferred from deadline)",
+   "url": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+   "http": 200,
+   "quote": "(page is script-rendered; details read through the fetch tool) Deadline: 1 December 2026"
+  },
+  {
+   "name": "TU Delft Justus & Louise van Effen Excellence Scholarship",
+   "provider": "TU Delft",
+   "level": [
+    "PG"
+   ],
+   "amount": "Full first-year tuition plus living contribution (EUR 14,200 for 2026-2027; updated each year)",
+   "covers": "Tuition and living contribution",
+   "eligibility": "Excellent international applicants, roughly top 10%, to a 2-year regular MSc; need 48 of 60 ECTS in year one to continue",
+   "deadline": "1 December 2026, 23:59 CET; results by end of March 2027",
+   "cycle": "2027 intake",
+   "url": "https://tudelft.nl/en/education/practical-matters/scholarships",
+   "http": 200,
+   "quote": "We offer 16 full scholarships for our regular MSc programmes from the Justus & Louise van Effen Excellence foundation"
+  },
+  {
+   "name": "Amsterdam Merit Scholarship (AMS)",
+   "provider": "University of Amsterdam",
+   "level": [
+    "PG"
+   ],
+   "amount": "Varies by faculty; for 2027-28 the Letje Lips AMS (Humanities) lists 4 awards of EUR 23,500 and one of EUR 40,000 (faculty page, not the central page)",
+   "covers": "Tuition fee (partly or fully, by programme)",
+   "eligibility": "Non-EU/EEA passport holders who have applied to a UvA programme",
+   "deadline": "Differs per faculty; Humanities page: 15 January 2027",
+   "cycle": "2027-2028",
+   "url": "https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/amsterdam-merit-scholarship/amsterdam-merit-scholarship.html",
+   "http": 200,
+   "quote": "Students who hold a non-EU/EEA passport and have applied for a degree programme at the University of Amsterdam may submit an application"
+  }
+ ],
+ "visa_summary": "Your Dutch university applies for your residence permit and entry visa for you. The fee is EUR 254 in 2026, and IND fees rise 3.6% from 1 January 2027. You must show EUR 1,130.77 a month in 2026, or EUR 1,167.64 a month from 2027. IND decides within 60 days. You can work 16 hours a week with an employer permit, and graduates can stay a year on the orientation year permit.",
+ "scholarship_summary": "The main award open to Indian students is the NL Scholarship: EUR 5,000 in your first year at a participating Dutch institution, with the 2027-28 round open now. Universities add larger merit awards, such as the Amsterdam Merit Scholarship and TU Delft's Justus & Louise van Effen. The Orange Tulip scholarship no longer runs.",
+ "visa_faq": [
+  {
+   "q": "What is the Netherlands student visa fee?",
+   "a": "The student residence permit fee is EUR 254 in 2026, paid through your university. IND says fees go up 3.6% from 1 January 2027, so the 2027 figure will be a little higher."
+  },
+  {
+   "q": "Do I apply for the Netherlands student visa myself?",
+   "a": "No. Your university or college applies for the MVV entry visa and the residence permit for you at the same time. You then collect the MVV at the Dutch representation within 3 months of approval."
+  },
+  {
+   "q": "How much money do I need to show for the Netherlands student visa?",
+   "a": "IND sets EUR 1,130.77 a month for university and HBO students in 2026, and EUR 1,167.64 a month from 1 January 2027. Check your institution's guidance on how many months they ask you to prove."
+  },
+  {
+   "q": "How long does the Netherlands student visa take?",
+   "a": "IND must decide within 60 days, though it can extend this if documents are missing."
+  },
+  {
+   "q": "Can I work on a Netherlands student visa?",
+   "a": "Yes, as an employee with an employer work permit. You can work up to 16 hours a week, or full-time in June, July and August."
+  },
+  {
+   "q": "Can I stay and look for work after a Dutch degree?",
+   "a": "Yes. The orientation year permit lasts 1 year and costs EUR 254 in 2026. You must apply within 3 years of graduating from an accredited Dutch programme."
+  }
+ ],
+ "scholarship_faq": [
+  {
+   "q": "Is there a scholarship for Indian students in the Netherlands?",
+   "a": "The NL Scholarship gives EUR 5,000 to non-EEA students at participating institutions, and the application period for 2027-2028 is open. Universities also offer larger awards such as the Leiden Excellence Scholarship, TU Delft Justus & Louise van Effen and the Amsterdam Merit Scholarship. The Orange Knowledge Programme ended in 2024."
+  }
+ ]
 }

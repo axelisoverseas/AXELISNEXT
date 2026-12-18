@@ -1,10 +1,129 @@
 {
  "country": "finland",
  "checked": "2026-12-19",
- "visa": {},
- "scholarships": [],
+ "visa": {
+  "name": "Residence permit for studies (Migri)",
+  "application_fee": {
+   "value": "Not verified. migri.fi blocks automated access (HTTP 403 and a bot check), so the fee could not be read on the official page.",
+   "source": "https://migri.fi/en/residence-permit-application-for-studies",
+   "quote": ""
+  },
+  "other_charges": [],
+  "funds": [
+   {
+    "label": "Minimum funds for a residence permit",
+    "value": "EUR 800 a month (EUR 9,600 a year)",
+    "source": "https://www.studyinfinland.fi/news-events/cost-of-studies",
+    "quote": "The minimum required for a residence permit is €800 per month (€9,600 per year)."
+   }
+  ],
+  "processing_time": {
+   "value": "Not verified (Migri pages blocked)",
+   "source": "https://migri.fi/en/processing-times",
+   "quote": ""
+  },
+  "work_while_studying": {
+   "value": "Up to 30 hours a week on average",
+   "source": "https://www.studyinfinland.fi/funding-your-studies",
+   "quote": "students with a student residence permit may work up to 30 hours per week on average"
+  },
+  "post_study_work": {
+   "value": "Not verified on an official page (Migri blocked)",
+   "source": "https://migri.fi/en/residence-permit-to-look-for-work",
+   "quote": ""
+  },
+  "language_test": {
+   "value": "Set by each university; not a Migri requirement",
+   "source": "https://www.studyinfinland.fi/funding-your-studies",
+   "quote": ""
+  },
+  "documents": [],
+  "steps": [
+   "Get a study place at a Finnish institution",
+   "Apply for the residence permit for studies online",
+   "Show funds and private health insurance",
+   "Give biometrics and wait for the decision"
+  ],
+  "refusal_reasons": [],
+  "changes": []
+ },
+ "extra_visas": [],
+ "scholarships": [
+  {
+   "name": "University of Helsinki tuition fee waiver (Finland Scholarship programme)",
+   "provider": "University of Helsinki",
+   "level": [
+    "PG"
+   ],
+   "amount": "50% or 100% waiver of the tuition fee; fee is EUR 13,000, 15,000 or 18,000 a year for English master's",
+   "covers": "Tuition only, not living costs; lasts two years if you earn 55 ECTS a year",
+   "eligibility": "Fee-liable (non-EU/EEA) master's applicants with excellent previous results; not for English bachelor's applicants",
+   "deadline": "Apply with the master's application; check programme dates",
+   "cycle": "2027 intake",
+   "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+   "http": 200,
+   "quote": "the majority of scholarships available are 50 % tuition fee waivers."
+  },
+  {
+   "name": "Aalto University Excellence Scholarship",
+   "provider": "Aalto University",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "Full tuition fee waiver for the normal study period (3 years bachelor's, 2 years master's)",
+   "covers": "Tuition only; living costs of at least EUR 800 a month are yours to cover",
+   "eligibility": "Fee-liable (non-EU/EEA) applicants, merit-based, applied for inside the admissions application",
+   "deadline": "Master's application window 7 December 2026 to 5 January 2027",
+   "cycle": "2027 intake",
+   "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+   "http": 200,
+   "quote": "Aalto University Excellence Scholarships are awarded as tuition fee waivers that cover the full tuition fee."
+  },
+  {
+   "name": "University of Oulu partial tuition fee waivers (second year)",
+   "provider": "University of Oulu",
+   "level": [
+    "PG"
+   ],
+   "amount": "10% to 40% waiver of second-year tuition, by programme; Nokia Scholarship EUR 3,000 in four programmes",
+   "covers": "Part of second-year tuition",
+   "eligibility": "Non-EU/EEA master's students completing at least 60 ECTS in year one; no first-year waiver",
+   "deadline": "Joint application for autumn 2027 programmes 7 to 21 January 2027 (per Study in Finland)",
+   "cycle": "Autumn 2027 intake",
+   "url": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+   "http": 200,
+   "quote": "Partial Tuition Fee Waiver Scholarships are available from the second year onwards."
+  }
+ ],
  "visa_summary": "",
- "scholarship_summary": "",
- "visa_faq": [],
- "scholarship_faq": []
+ "scholarship_summary": "Finland has no government scholarship for bachelor's or master's study, and Study in Finland calls fully funded government scholarship ads misleading. What exists are university tuition waivers: Helsinki waives 50% or 100% of master's tuition, Aalto's Excellence Scholarship covers the full fee, and Oulu reduces second-year fees. Living costs of about EUR 800 a month are yours to cover.",
+ "visa_faq": [
+  {
+   "q": "How much does it cost to study in Finland for Indian students?",
+   "a": "Non-EU students usually pay EUR 9,000 to 20,000 a year in tuition for English-taught bachelor's and master's programmes. Living costs are about EUR 900 to 1,200 a month. Doctoral programmes charge no tuition."
+  },
+  {
+   "q": "How much money do I need for the Finland student visa?",
+   "a": "You need at least EUR 800 a month, which is EUR 9,600 for a year of study."
+  },
+  {
+   "q": "Can I work on a Finland student visa?",
+   "a": "Yes, on average up to 30 hours a week. Study in Finland advises not to rely on part-time work to pay for tuition or living costs."
+  },
+  {
+   "q": "What is the Finland student visa fee and processing time?",
+   "a": "We could not read these on the Migri website today, so we are not quoting a figure. Check migri.fi before you apply."
+  }
+ ],
+ "scholarship_faq": [
+  {
+   "q": "Are there Finland government scholarships for Indian students?",
+   "a": "No. Study in Finland states there are no governmental scholarships for bachelor's or master's studies, and warns that ads for fully funded Finland government scholarships are misleading. Only individual universities offer tuition waivers."
+  },
+  {
+   "q": "How can I get a scholarship in Finland?",
+   "a": "Apply to universities that offer waivers, such as Helsinki, Aalto and Oulu. Helsinki gives 50% or 100% waivers on master's tuition, and Aalto's Excellence Scholarship covers the full fee. You apply inside the admission application at most universities."
+  }
+ ]
 }

@@ -57,8 +57,8 @@ export const COUNTRY_LANDING = {
 };
 
 // Which pages ship. Set after reviewing each facts file (see PR notes).
-export const VISA_SLUGS = ['uk', 'usa', 'canada', 'germany', 'ireland'];
-export const SCHOLARSHIP_SLUGS = [];
+export const VISA_SLUGS = ['uk', 'usa', 'canada', 'australia', 'germany', 'ireland', 'netherlands', 'austria'];
+export const SCHOLARSHIP_SLUGS = ['netherlands', 'finland'];
 
 export const factsFor = (slug) => FACTS[slug] || null;
 
