@@ -57,7 +57,6 @@ export const scholarships = [
   { id: 'lester-pearson', name: 'Lester B. Pearson (UofT)', country: 'CA', level: ['UG'], type: 'Merit', amount: 'Full tuition + living', plan: ['ZCF'], url: 'https://future.utoronto.ca/pearson/', summary: 'University of Toronto full-ride undergraduate award.' },
 
   // Australia
-  { id: 'awards-aus', name: 'Australia Awards', country: 'AU', level: ['PG'], type: 'Government', amount: 'Fully funded', plan: ['ZCF'], url: 'https://www.dfat.gov.au/people-to-people/australia-awards', summary: 'DFAT long-term awards: tuition, living, airfare.' },
   { id: 'iprs', name: 'Research Training Program (RTP)', country: 'AU', level: ['PhD'], type: 'Research', amount: 'Full tuition + stipend', plan: ['ZCF'], url: 'https://www.education.gov.au/research-block-grants/research-training-program', summary: 'Federal doctoral research scholarship at Australian universities.' },
 
   // Ireland
@@ -89,7 +88,6 @@ export const scholarships = [
 
   // Netherlands
   { id: 'holland-scholarship', name: 'Holland Scholarship', country: 'NL', level: ['UG', 'PG'], type: 'Government', amount: '€5,000', plan: ['ZCF'], url: 'https://www.studyinnl.org/finances/holland-scholarship', summary: 'Dutch Ministry of Education, non-EEA students.' },
-  { id: 'orange-tulip', name: 'Orange Tulip Scholarship', country: 'NL', level: ['PG'], type: 'Government', amount: 'Up to full tuition', plan: ['ZCF'], url: 'https://www.nesoindia.org/students/scholarships/orange-tulip-scholarship', summary: 'Nuffic Neso India, several partner universities in the Netherlands.' },
 
   // New Zealand
   { id: 'nzis', name: 'New Zealand Excellence Awards', country: 'NZ', level: ['UG', 'PG'], type: 'Government', amount: 'NZD 5,000-10,000', plan: ['ZCF'], url: 'https://www.studywithnewzealand.govt.nz/en/scholarships', summary: 'ENZ awards for Indian students, tuition discount.' },
