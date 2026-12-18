@@ -1,10 +1,255 @@
 {
  "country": "italy",
  "checked": "2026-12-19",
- "visa": {},
- "scholarships": [],
- "visa_summary": "",
+ "visa": {
+  "name": "Italian national long-stay study visa (type D), university enrolment",
+  "application_fee": {
+   "value": "EUR 50 (INR 5,350 at VFS New Delhi), plus VFS service charge INR 631",
+   "source": "https://www.vfsglobal.com/one-pager/italy/india/new-delhi/english/index.html",
+   "quote": "Visa Fee (Categories D) € 50 INR 5350"
+  },
+  "other_charges": [
+   {
+    "label": "VFS service charge",
+    "value": "INR 631 inclusive of taxes",
+    "source": "https://www.vfsglobal.com/one-pager/italy/india/new-delhi/english/index.html",
+    "quote": "applicant is required to pay the VFS Service Charge (inclusive of all taxes), of INR 631."
+   },
+   {
+    "label": "Medical insurance requirement",
+    "value": "Cover of at least EUR 30,000 valid for the first 6 months, with repatriation clause (Bengaluru 2025-26 checklist)",
+    "source": "https://www.vfsglobal.com/one-pager/italy/india/bangalore/english/pdf/Checklist-STUDY-(D)-New.pdf",
+    "quote": "Medical Insurance with a coverage of at least 30,000 €, valid for the first 6 months of stay in Italy"
+   },
+   {
+    "label": "Return-trip cost on top of annual funds",
+    "value": "Cost of a return ticket must be shown in addition to the annual minimum",
+    "source": "https://www.esteri.it/it/?p=45978",
+    "quote": "il costo del biglietto di ritorno"
+   },
+   {
+    "label": "Permesso di soggiorno request deadline",
+    "value": "Within 8 working days of entering Italy",
+    "source": "https://www.integrazionemigranti.gov.it/AnteprimaPDF.aspx?id=1835",
+    "quote": "Il permesso di soggiorno deve obbligatoriamente essere richiesto entro otto giorni lavorativi"
+   }
+  ],
+  "funds": [
+   {
+    "label": "Minimum annual means for university enrolment visa, academic years 2026-2027 and 2027-2028",
+    "value": "EUR 10,179.85 per year, plus return ticket cost",
+    "source": "https://www.esteri.it/it/?p=45978",
+    "quote": "disponibilità minima annuale di € 10.179,85"
+   },
+   {
+    "label": "Bank statements and sponsor",
+    "value": "6-month original bank statement stamped by branch manager; sponsor documents if sponsored; in India only parents/legal guardians can sponsor per the Mumbai checklist",
+    "source": "https://www.vfsglobal.com/one-pager/italy/india/bangalore/english/pdf/Checklist-STUDY-(D)-New.pdf",
+    "quote": "Original 6-month bank statement of the applicant, stamped and signed by the branch manager on all pages."
+   }
+  ],
+  "processing_time": {
+   "value": "Up to 90 days from receipt by the consulate; longer if the consulate asks for extra documents",
+   "source": "https://consmumbai.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/study-in-italy/",
+   "quote": "the processing time of long-term visa applications (D type) can take up to 90 days from the day they are received by this Consulate General."
+  },
+  "work_while_studying": {
+   "value": "Part-time up to 20 hours a week, maximum 1,040 hours a year (Italian government integration manual)",
+   "source": "https://www.integrazionemigranti.gov.it/AnteprimaPDF.aspx?id=1835",
+   "quote": "consente di svolgere attività lavorativa part-time per un massimo di 20 H a settimana, per 52 settimane, per un limite massimo di 1.040 ore in un anno."
+  },
+  "language_test": {
+   "value": "Proof of the course language (Italian or English) at minimum B2 CEFR (Bengaluru 2025-26 checklist); can be shown by the Universitaly pre-enrolment certificate",
+   "source": "https://www.vfsglobal.com/one-pager/italy/india/bangalore/english/pdf/Checklist-STUDY-(D)-New.pdf",
+   "quote": "Proof of knowledge of the language of the course of studies (Italian or English) of a minimum B2 level"
+  },
+  "documents": [
+   {
+    "item": "Passport valid at least 3 months beyond the end of the study programme, with 2 blank pages",
+    "source": "https://www.vfsglobal.com/one-pager/italy/india/bangalore/english/pdf/Checklist-STUDY-(D)-New.pdf"
+   },
+   {
+    "item": "Admission letter from the Italian institution and Universitaly pre-enrolment summary (must not show NON IMMATRICOLATO in red)",
+    "source": "https://www.vfsglobal.com/one-pager/italy/india/bangalore/english/pdf/Checklist-STUDY-(D)-New.pdf"
+   },
+   {
+    "item": "Receipt of enrolment fee payment, visible on bank statements",
+    "source": "https://www.vfsglobal.com/one-pager/italy/india/bangalore/english/pdf/Checklist-STUDY-(D)-New.pdf"
+   },
+   {
+    "item": "Final degree/school certificate and transcripts, attested by HRD and apostilled, original plus 1 copy; Declaration of Value or CIMEA certificate if the institution requires it",
+    "source": "https://www.vfsglobal.com/one-pager/italy/india/bangalore/english/pdf/Checklist-STUDY-(D)-New.pdf"
+   },
+   {
+    "item": "Statement of purpose (max 1 page), CV (max 1 page)",
+    "source": "https://www.vfsglobal.com/one-pager/italy/india/bangalore/english/pdf/Checklist-STUDY-(D)-New.pdf"
+   },
+   {
+    "item": "Proof of means of support, 6-month bank statements, income proof, sponsor documents if applicable",
+    "source": "https://www.vfsglobal.com/one-pager/italy/india/bangalore/english/pdf/Checklist-STUDY-(D)-New.pdf"
+   },
+   {
+    "item": "Medical insurance of at least EUR 30,000 for the first 6 months, with repatriation clause",
+    "source": "https://www.vfsglobal.com/one-pager/italy/india/bangalore/english/pdf/Checklist-STUDY-(D)-New.pdf"
+   },
+   {
+    "item": "One-way airline ticket reservation",
+    "source": "https://www.vfsglobal.com/one-pager/italy/india/bangalore/english/pdf/Checklist-STUDY-(D)-New.pdf"
+   },
+   {
+    "item": "Accommodation proof in Italy for at least 30 days (hotel booking, rental agreement or university accommodation)",
+    "source": "https://www.vfsglobal.com/one-pager/italy/india/bangalore/english/pdf/Checklist-STUDY-(D)-New.pdf"
+   }
+  ],
+  "steps": [
+   "Apply for admission on the Italian institution's own website within its deadline (each institution has its own requirements, deadlines and fees).",
+   "Once admitted, apply for Pre-Enrolment on the Universitaly portal.",
+   "Once pre-enrolled, apply for the D visa if the course is longer than 90 days (C visa if shorter). Applications are taken at VFS Italy centres and a video interview is required at the Mumbai jurisdiction.",
+   "After arrival, apply for the permesso di soggiorno within 8 working days of entering Italy."
+  ],
+  "refusal_reasons": [],
+  "changes": [
+   {
+    "what": "Minimum annual means of support for the enrolment visa is EUR 10,179.85 for 2026-2027 and 2027-2028; the Bengaluru consulate's 2025-26 checklist showed EUR 6,947.33",
+    "effective": "Academic year 2026-2027",
+    "source": "https://www.esteri.it/it/?p=45978"
+   },
+   {
+    "what": "Mumbai consulate visa applications by appointment only at VFS Mumbai (Mahalaxmi) and Cochin, with mandatory video interview",
+    "effective": "15 April 2024",
+    "source": "https://consmumbai.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/study-in-italy/"
+   }
+  ]
+ },
+ "extra_visas": [],
+ "scholarships": [
+  {
+   "name": "Invest Your Talent in Italy (IYT)",
+   "provider": "Italian Ministry of Foreign Affairs (MAECI) with partner universities",
+   "level": [
+    "PG"
+   ],
+   "amount": "EUR 10,800 for the 9-month award",
+   "covers": "Exemption from enrolment fees and university contributions (except regional tax, stamp duty, insurance charges); does not cover travel or accommodation; includes an internship in an Italian company",
+   "eligibility": "Citizens permanently resident in India (India is on the eligible list); Master's and postgraduate degrees; separate Architecture and Design quota names India",
+   "deadline": "Applications ran 20 April to 11 May 2026, 6:00pm Italian time (2027-28 call not yet published)",
+   "cycle": "2026-27 (latest cycle shown, closed)",
+   "url": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+   "http": 200,
+   "quote": "annual scholarship of €10,800"
+  },
+  {
+   "name": "MAECI Government of Italy scholarships (Study in Italy)",
+   "provider": "Italian Ministry of Foreign Affairs, Study in Italy portal",
+   "level": [
+    "PG",
+    "PhD"
+   ],
+   "amount": "Not verified (amount and India eligibility not read on an official page)",
+   "covers": "Master's (2nd cycle), AFAM, PhD, research and intensive Italian language courses in Italy",
+   "eligibility": "Foreign students; country list is in the call PDF (not confirmed for India today)",
+   "deadline": "2026-27 call closed 26 March 2026, 2:00 PM Italian time; portal says to watch for the next call",
+   "cycle": "2026-27 (latest cycle shown, closed)",
+   "url": "https://conshochiminh.esteri.it/en/news/dal_consolato/2026/03/bando-per-lassegnazione-di-borse-di-studio-offerte-dal-governo-italiano-a-studenti-stranieri-per-la-a-2026-2027/",
+   "http": 200,
+   "quote": "no later than 2: 00 PM ( Italian time) on March 26, 2026."
+  },
+  {
+   "name": "DiSCo Lazio right-to-study scholarship (regional DSU)",
+   "provider": "DiSCo Lazio (Lazio regional agency)",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "EUR 2,290.16 (in-town), 3,590.71 (commuter), 6,571.11 (out-of-town), each plus 2 free daily meals valued at EUR 600",
+   "covers": "Cash grant plus meals; increased 15% for low ISEE and 20% for female STEM students",
+   "eligibility": "Students enrolled in Lazio institutions; students not resident in Italy must file the ISEEUP (equalised ISEE) at a DiSCo-recognised CAF",
+   "deadline": "Application 10 June to 22 July 2026, 12:00pm; ISEEUP by 10 December 2026 for non-residents",
+   "cycle": "2026-27 (latest cycle shown, closed)",
+   "url": "https://laziodisco.it/wp-content/uploads/2026/07/BANDO-DIRITTO-ALLO-STUDIO-ENG-26-27.pdf",
+   "http": 200,
+   "quote": "Mandatory deadline for students not residing in Italy to file the ISEE Universitario Parificato (ISEEUP) at one of the CAFs"
+  },
+  {
+   "name": "ER.GO right-to-study scholarship (regional DSU, Emilia-Romagna)",
+   "provider": "ER.GO, Emilia-Romagna region",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "Up to EUR 7,171.11 (off-site), 4,190.71 (commuter), 2,890.16 (in-town)",
+   "covers": "Cash grant, total exemption from university contribution and refund of regional tax (EUR 140)",
+   "eligibility": "Students at institutions in Emilia-Romagna with ISEE below EUR 25,000; documents for non-EU students are in the full bando (not read)",
+   "deadline": "Scholarship application by 24 August 2026",
+   "cycle": "2026-27 (latest cycle shown, closed)",
+   "url": "https://notizie.regione.emilia-romagna.it/comunicati/2026/universita-diritto-allo-studio-pubblicato-il-bando-per-lassegnazione-di-borse-e-alloggi-per-lanno-accademico-2026-27-lassessore-paglia-ancora-incompiuta-la-revisione-della-normativa-a-livello-nazionale-e-sul-tema-risorse-anche-per-il-prossimo-anno-restano/il-bando-in-sintesi.pdf/@@download/file",
+   "http": 200,
+   "quote": "7.171,11 euro per gli studenti fuori sede"
+  },
+  {
+   "name": "DSU Toscana scholarship and accommodation (regional DSU, Tuscany)",
+   "provider": "DSU Toscana (ARDSU)",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "Not verified (amount table not read)",
+   "covers": "Scholarship and accommodation place",
+   "eligibility": "Students at Tuscan institutions; foreign students with family abroad must submit the paper documents required by art. 8 of the bando; details in its Appendix B",
+   "deadline": "Application until 13:00 on 7 September 2026 (16 November 2026 for PhD and specialisation)",
+   "cycle": "2026-27 (latest cycle shown, closed)",
+   "url": "https://www.dsu.toscana.it/documents/d/ardsu/faq_2026_2027",
+   "http": 200,
+   "quote": "Soltanto gli studenti stranieri o gli italiani che hanno reddito all’estero, devono presentare la documentazione cartacea"
+  },
+  {
+   "name": "Politecnico di Milano Merit-Based International Scholarships",
+   "provider": "Politecnico di Milano",
+   "level": [
+    "PG"
+   ],
+   "amount": "Platinum EUR 10,000 gross; Gold EUR 8,000 gross; all include tuition fee waiver for the year",
+   "covers": "Tuition waiver plus cash award",
+   "eligibility": "International students who applied to a first-year English-taught MSc and paid the application fee between 1 Oct and 1 Dec 2026 (per secondary summary; call text read for dates below)",
+   "deadline": "Call open 1 October 2026 to 12:00 noon Italian time on 15 December 2026 (now closed)",
+   "cycle": "2027-28 intake",
+   "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+   "http": 200,
+   "quote": "The amount of the Platinum Scholarships is € 10,000 gross."
+  }
+ ],
+ "visa_summary": "An Italian type D study visa costs EUR 50 (INR 5,350 at VFS New Delhi) plus a VFS charge of INR 631. After your university admits you, you pre-enrol on Universitaly, then apply at VFS. For 2026-27 and 2027-28 you must show at least EUR 10,179.85 a year plus a return ticket; older consulate checklists show a lower figure. Decisions can take up to 90 days, and you apply for your permesso di soggiorno within 8 working days of arriving.",
  "scholarship_summary": "",
- "visa_faq": [],
- "scholarship_faq": []
+ "visa_faq": [
+  {
+   "q": "How much is the Italy student visa fee from India?",
+   "a": "The VFS New Delhi page lists the type D visa fee as EUR 50, which is INR 5,350, plus a VFS service charge of INR 631. Check the VFS page for your centre on the day you book."
+  },
+  {
+   "q": "How much money do I have to show for an Italy student visa?",
+   "a": "The Italian foreign ministry sets a minimum of EUR 10,179.85 a year for a university enrolment visa for 2026-2027 and 2027-2028, plus the cost of a return ticket. Older checklists show a lower figure, so do not use them."
+  },
+  {
+   "q": "What is Universitaly pre-enrolment?",
+   "a": "After you are admitted, you apply for pre-enrolment on the Universitaly portal. The consulate then wants the pre-enrolment summary with your visa file, and it must not show NON IMMATRICOLATO in red."
+  },
+  {
+   "q": "How long does the Italy student visa take?",
+   "a": "The Mumbai consulate says a type D visa can take up to 90 days from the day it receives the application. If it asks for extra documents, it can take longer."
+  },
+  {
+   "q": "Can I work on a student permit in Italy?",
+   "a": "Yes, part-time up to 20 hours a week and 1,040 hours a year. You must apply for your permesso di soggiorno within 8 working days of arriving."
+  },
+  {
+   "q": "What does the Italy student visa checklist include?",
+   "a": "Admission letter, Universitaly summary, attested and apostilled degree papers, a B2 language proof, 6-month bank statements, health insurance of EUR 30,000, a one-way ticket and 30 days of accommodation proof. Your consulate (Delhi, Mumbai, Kolkata or Bengaluru) publishes its own list."
+  }
+ ],
+ "scholarship_faq": [
+  {
+   "q": "Are there scholarships for Indian students in Italy?",
+   "a": "Yes. Invest Your Talent in Italy pays EUR 10,800 for nine months, and regional bodies such as DiSCo Lazio and ER.GO give grants. Non-resident students usually need an equalised ISEE (ISEE parificato) filed at a CAF. The 2026-27 rounds have closed, so watch for the next calls."
+  }
+ ]
 }

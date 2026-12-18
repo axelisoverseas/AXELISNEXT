@@ -148,7 +148,7 @@ export default async function StudentVisaPage({ params }) {
           <div className="flex items-center gap-3 mb-4">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={`/flags/${c.flag}.svg`} alt="" width={36} height={27} className="rounded-sm border border-[var(--color-rule)]" />
-            <p className="text-sm font-semibold uppercase tracking-wider text-[var(--color-axelis)]">{v.name} · checked {checkedLabel(f.checked)}</p>
+            <p className="text-sm font-semibold uppercase tracking-wider text-[var(--color-axelis)]">Student visa · checked {checkedLabel(f.checked)}</p>
           </div>
           <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight text-balance mb-6 max-w-4xl">
             {c.name} student visa from India: fees, funds and documents

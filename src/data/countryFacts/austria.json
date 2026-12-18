@@ -10,7 +10,7 @@
   },
   "other_charges": [
    {
-    "label": "Student health insurance (ÖGK) after arrival, 2026",
+    "label": "Funds, student health insurance (ÖGK) after arrival, 2026",
     "value": "EUR 78.84 a month",
     "source": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme",
     "quote": "The monthly insurance premium is EUR 78.84 [as of 2026]."
@@ -18,13 +18,13 @@
   ],
   "funds": [
    {
-    "label": "Student under 24, 2026",
+    "label": "Funds, student under 24, 2026",
     "value": "EUR 722.58 a month",
     "source": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme",
     "quote": "Students under 24 years of age: EUR 722.58/month Students as of the age of 24: EUR 1,308.39/month"
    },
    {
-    "label": "Student aged 24 or over, 2026",
+    "label": "Funds, student aged 24 or over, 2026",
     "value": "EUR 1,308.39 a month",
     "source": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme",
     "quote": "Students as of the age of 24: EUR 1,308.39/month"
