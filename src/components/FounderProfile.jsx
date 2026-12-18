@@ -1,6 +1,7 @@
 import React from 'react';
 import Image from 'next/image';
-import { Linkedin, GraduationCap } from 'lucide-react';
+import Link from 'next/link';
+import { Linkedin, GraduationCap, ArrowRight } from 'lucide-react';
 import { teamMembers } from '../data/siteData';
 
 /**
@@ -97,6 +98,9 @@ export default function FounderProfile() {
               arrival, every fee published before you pay, and a straight answer on the first
               call, including when the answer is no.
             </p>
+            <Link href="/rishabh-agrawal" className="mt-6 inline-flex items-center gap-2 min-h-11 text-lg font-bold text-[var(--color-axelis)] underline underline-offset-4">
+              Read Rishabh’s story <ArrowRight size={18} aria-hidden="true" />
+            </Link>
           </div>
         </div>
       </div>

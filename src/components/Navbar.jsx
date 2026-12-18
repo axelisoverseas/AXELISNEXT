@@ -100,6 +100,7 @@ const MENU = [
         heading: 'About us',
         items: [
           { href: '/about', title: 'Who we are', blurb: 'A counsellor from shortlist to arrival' },
+          { href: '/rishabh-agrawal', title: 'Our founder', blurb: 'Rishabh Agrawal, from Bilaspur to Cardiff to Axelis' },
           { href: '/accreditations', title: 'Accreditations', blurb: 'DPIIT, British Council and AIRC' },
         ],
       },
