@@ -15,7 +15,7 @@ const URL = `${SITE_URL}/france-alternance`;
 const inr = (n) => `₹${Number(n).toLocaleString('en-IN')}`;
 
 export const metadata = {
-  title: 'Study in France, Then a Paid Apprenticeship (Alternance) | Axelis',
+  title: 'Study in France, Then a Paid Apprenticeship (Alternance)',
   description:
     'A master’s in France with year 1 as regular study and a paid apprenticeship (alternance) in year 2 if an employer signs you. Real salary minimums, conditions and Axelis fees, for Indian students.',
   alternates: { canonical: URL },
