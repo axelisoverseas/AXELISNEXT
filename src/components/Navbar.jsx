@@ -40,6 +40,7 @@ const MENU = [
         items: [
           { href: '/products', title: 'Student plans', blurb: 'Three charters, priced in full before you pay' },
           { href: '/ivy-league', title: 'Ivy League Charter', blurb: 'Brown to Yale, the big fee only if you get in' },
+          { href: '/france-alternance', title: 'France: study, then alternance', blurb: 'Year 2 paid apprenticeship, if an employer signs you' },
           { href: '/university-finder', title: 'Universities', blurb: '27,918 universities across 44 destinations' },
           { href: '/university-finder?tab=courses', title: 'Course finder', blurb: 'Search accredited programmes by subject and university' },
           { href: '/ai-finder', title: 'AI course finder', blurb: 'Describe what you want or your profile, get matching courses' },
@@ -48,6 +49,7 @@ const MENU = [
       {
         heading: 'Pay for it',
         items: [
+          { href: '/pricing', title: 'Price list', blurb: 'Every Axelis fee, with its payment link' },
           { href: '/scholarships', title: 'Scholarships', blurb: 'Agent awards and university bursaries' },
           { href: '/financing', title: 'Financing', blurb: 'Card EMI, merchant EMI and study loans' },
           { href: '/services', title: 'Student services', blurb: 'Apostille, translation and visa filing' },
