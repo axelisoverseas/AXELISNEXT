@@ -48,6 +48,7 @@ const MENU = [
       {
         heading: 'Pay for it',
         items: [
+          { href: '/pricing', title: 'Price list', blurb: 'Every Axelis fee, with its payment link' },
           { href: '/scholarships', title: 'Scholarships', blurb: 'Agent awards and university bursaries' },
           { href: '/financing', title: 'Financing', blurb: 'Card EMI, merchant EMI and study loans' },
           { href: '/services', title: 'Student services', blurb: 'Apostille, translation and visa filing' },

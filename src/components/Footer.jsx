@@ -76,6 +76,7 @@ const Footer = () => {
                 { name: 'Ivy League Charter', path: '/ivy-league' },
                 { name: 'Certifications', path: '/certifications' },
                 { name: 'Vocational (Germany)', path: '/vocational' },
+                { name: 'Price List', path: '/pricing' },
                 { name: 'Student Services', path: '/services' },
                 { name: 'Financing', path: '/financing' },
                 { name: 'Scholarships', path: '/scholarships' },
