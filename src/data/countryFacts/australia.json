@@ -1,0 +1,263 @@
+{
+ "country": "australia",
+ "checked": "2026-12-19",
+ "visa": {
+  "name": "Student visa (subclass 500)",
+  "application_fee": {
+   "value": "AUD 2,500 for the main applicant (up from AUD 2,000 on 1 July 2026)",
+   "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+   "quote": "From AUD2,500.00 (concessions apply in limited circumstances)."
+  },
+  "other_charges": [
+   {
+    "label": "Overseas Student Health Cover (OSHC)",
+    "value": "Compulsory for your whole stay. The premium is set by the insurer you choose.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+    "quote": "hold Overseas Student Health Cover (OSHC), or fall in one of the exemption categories"
+   }
+  ],
+  "funds": [
+   {
+    "label": "Living costs for 12 months (student)",
+    "value": "AUD 29,710",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+    "quote": "12-month living costs are for: students - AUD29,710 partners coming with you - AUD10,394 a child coming with you - AUD4,449."
+   },
+   {
+    "label": "Travel costs to include, applying from India",
+    "value": "AUD 1,000",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+    "quote": "AUD1,000 for travel costs if you are applying from anywhere else outside Australia"
+   },
+   {
+    "label": "What the total must cover",
+    "value": "Travel + first 12 months of course fees + 12 months living costs (for you and any family coming)",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+    "quote": "At a minimum, you must have enough money to pay for: your travel 12 months of your course fees"
+   },
+   {
+    "label": "Alternative: parent or partner annual income",
+    "value": "AUD 87,856 personal annual income in the 12 months before applying (AUD 102,500 if family members come)",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+    "quote": "your parents or your partner had a personal annual income of at least AUD87,856 in the 12 months before you apply."
+   }
+  ],
+  "processing_time": {
+   "value": "Home Affairs gives targets for when it starts processing, by provider priority: Priority 1 within 1 to 4 weeks, Priority 2 within 5 to 8 weeks, Priority 3 within 9 to 12 weeks of lodgement. Applications lodged on or after 14 November 2025 follow Ministerial Direction 115. Targets are based on 2025 lodgements and can change.",
+   "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/visa-processing-priorities/student-visa",
+   "quote": "Priority 2 applications within 5 to 8 weeks of lodgement Priority 3 applications within 9 to 12 weeks of lodgement"
+  },
+  "work_while_studying": {
+   "value": "Up to 48 hours a fortnight while the course is in session",
+   "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+   "quote": "work up to 48 hours a fortnight when your course of study or training is in session."
+  },
+  "post_study_work": {
+   "value": "Temporary Graduate visa (subclass 485), Post-Higher Education Work stream. Fee from AUD 5,750 (was AUD 4,600 until 30 June 2026), plus an Onshore Application Charge from 28 November 2026. Applicant must be 35 or under. Stay for Indian nationals under AI-ECTA: bachelor's 2 years, bachelor's with first class honours in STEM/ICT 3 years, master's (coursework, extended, research) 3 years, PhD 4 years.",
+   "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-higher-education-work",
+   "quote": "Bachelor degree (including honours) – 2 years Bachelor degree (with first class honours in STEM, including ICT) – 3 years Masters (coursework, extended and research) – 3 years"
+  },
+  "language_test": {
+   "value": "For tests taken on or after 7 August 2025: IELTS Academic 6.0 overall (5.5 if the course includes 10+ weeks of ELICOS/foundation/eligible pathway, 5.0 with 20+ weeks of ELICOS); PTE Academic 47; TOEFL iBT 67; the test must not be an at-home/online-only test. Universities often ask for more than the visa minimum.",
+   "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+   "quote": "IELTS Academic 6.0 5.5 5.0 IELTS General Training 6.0 5.5 5.0 LANGUAGECERT Academic 61 54 46 MET 53 49 44 OET 1210 1090 1020 PTE Academic 47 39 31 TOEFL iBT** 67 51 37"
+  },
+  "documents": [
+   {
+    "item": "Confirmation of Enrolment (CoE) from the provider",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+   },
+   {
+    "item": "Genuine Student responses (150-word answers in the application) plus supporting documents",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+   },
+   {
+    "item": "Evidence of financial capacity (bank deposits, education loan, scholarship, or parent/partner income evidence)",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+   },
+   {
+    "item": "Overseas Student Health Cover (OSHC)",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+   },
+   {
+    "item": "English test result if required (not at-home tests)",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+   },
+   {
+    "item": "Academic transcripts or completion evidence for prior study",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+   }
+  ],
+  "steps": [
+   "Get an offer and accept it, then pay any required deposit so the provider issues your CoE",
+   "Buy OSHC for the full visa period",
+   "Take an approved English test if your course needs one",
+   "Prepare financial evidence and the Genuine Student answers",
+   "Lodge the application in ImmiAccount from outside Australia and pay the AUD 2,500 charge",
+   "Complete biometrics/health steps if asked and wait for the decision"
+  ],
+  "refusal_reasons": [
+   {
+    "reason": "Not satisfying the Genuine Student requirement: applicants must be a genuine student for entry and show that studying in Australia is the primary reason for the visa.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+   },
+   {
+    "reason": "Missing or insufficient evidence of financial capacity: the Department may refuse without asking for more information.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+   },
+   {
+    "reason": "Paying the wrong visa application charge: the Department cannot process the application.",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+   }
+  ],
+  "changes": [
+   {
+    "what": "Student visa application charge rose from AUD 2,000 to AUD 2,500",
+    "effective": "1 July 2026",
+    "source": "https://www.studyaustralia.gov.au/en/Agent-Hub/agent-news-index/student-visa-application-charge-increase"
+   },
+   {
+    "what": "Subclass 485 fee rose from AUD 4,600 to AUD 5,750",
+    "effective": "1 July 2026",
+    "source": "https://www.studyaustralia.gov.au/en/Agent-Hub/agent-news-index/student-visa-application-charge-increase"
+   },
+   {
+    "what": "Most Student visa applications must now be lodged from outside Australia; only eligible visa holders in exemption categories can apply onshore",
+    "effective": "2 October 2026",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+   },
+   {
+    "what": "New Onshore Application Charge for all Temporary Graduate (485) applications, with exemptions",
+    "effective": "28 November 2026",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+   },
+   {
+    "what": "Family members can be included on a 485 only in limited cases",
+    "effective": "13 November 2026",
+    "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-higher-education-work"
+   },
+   {
+    "what": "2027 National Planning Level stays at 295,000 new overseas student commencements. It is a prioritisation tool for processing, not a cap on student numbers.",
+    "effective": "Announced 15 July 2026, for 2027",
+    "source": "https://www.studyaustralia.gov.au/en/Agent-Hub/agent-news-index/australian-government-confirms-2027-national-planning-level"
+   }
+  ]
+ },
+ "extra_visas": [],
+ "scholarships": [
+  {
+   "name": "Maitri Scholars Program (PhD)",
+   "provider": "Centre for Australia-India Relations, DFAT (applied for through the nominating Australian university)",
+   "level": [
+    "PhD"
+   ],
+   "amount": "Funded through university grants of AUD 220,000 to 439,000 per PhD (up to 4 years); stipend and costs not itemised in the pages read",
+   "covers": "Supports Indian PhD scholars in STEM-related priority fields; includes a scholar reunion airfare each year of the degree",
+   "eligibility": "Indian citizen, not an Australian citizen or PR, new enrolment, applies through an Australian university HDR application (not directly to DFAT)",
+   "deadline": "2025-26 round closed 14 January 2026; no 2026-27 student round found",
+   "cycle": "2025-26 round (latest shown)",
+   "url": "https://dfat.smartygrants.com.au/d/files/dlm/dbd17a57c7877c4ed7c5b4d9e63a238d7ec3c268",
+   "http": 200,
+   "quote": "The Maitri Scholarships Program will support high-performing Indian scholars to complete postgraduate Higher Degree by Research"
+  },
+  {
+   "name": "Research Training Program (RTP)",
+   "provider": "Australian Government, via participating universities",
+   "level": [
+    "PhD",
+    "Research master's"
+   ],
+   "amount": "Not stated on the page read (fee offset plus stipend set by each university)",
+   "covers": "Research doctorate and research master's study",
+   "eligibility": "Domestic and international students enrolling in research degrees; apply directly to the university",
+   "deadline": "Set by each university",
+   "cycle": "Ongoing (Study Australia listing, page updated 2026)",
+   "url": "https://www.studyaustralia.gov.au/en/plan-your-studies/scholarships",
+   "http": 200,
+   "quote": "supports domestic and international students undertaking research doctorate and research masters level degrees."
+  },
+  {
+   "name": "UNSW International Scientia Coursework Scholarship",
+   "provider": "UNSW Sydney",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "Full tuition fee, or AUD 20,000 a year towards tuition, for the minimum duration",
+   "covers": "Tuition",
+   "eligibility": "International students commencing full-time UNSW coursework degrees in Term 1 2027 (not UNSW Online or Canberra); application required",
+   "deadline": "Closed 30 October 2026 (opened 6 July 2026)",
+   "cycle": "Term 1 2027 intake",
+   "url": "https://www.scholarships.unsw.edu.au/scholarships/id/1988",
+   "http": 200,
+   "quote": "this application will open on 06 July 2026 and close at AEST 11:59PM on 30 October 2026."
+  },
+  {
+   "name": "Sydney Scholars India Scholarship Program",
+   "provider": "University of Sydney",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "Up to AUD 40,000: 2 full-tuition UG awards, 10 awards of AUD 20,000 and 16 of AUD 10,000 (first-year awards)",
+   "covers": "Tuition",
+   "eligibility": "Indian citizen and resident, international student, unconditional offer for a coursework degree",
+   "deadline": "Opened 1 April 2026, closed 24 May 2026 (intake year not stated on the page)",
+   "cycle": "2026 round (latest shown); intake year not stated",
+   "url": "https://www.sydney.edu.au/scholarships/e/sydney-scholars-india-scholarship-program.html",
+   "http": 200,
+   "quote": "Indian citizen and resident International student Received an unconditional offer of admission to a coursework degree 1 April 2026 24 May 2026"
+  },
+  {
+   "name": "Study NT Scholarship (Northern Territory Government)",
+   "provider": "Northern Territory Government",
+   "level": [
+    "UG",
+    "PG",
+    "VET"
+   ],
+   "amount": "One-off AUD 4,000 (UG) or AUD 5,000 (PG); AUD 3,500 VET; AUD 1,000 ELICOS",
+   "covers": "Paid to the provider after arrival, towards first semester or year of tuition",
+   "eligibility": "International students living overseas who hold an offer from a participating NT provider; course must link to the NT occupation priority list for higher education/VET",
+   "deadline": "Higher education: open for courses starting 1 Jan 2027 to 31 May 2027; VET/ELICOS/school: 25 Sept 2026 to 31 May 2027",
+   "cycle": "2027 (courses starting Jan-May 2027)",
+   "url": "https://studynt.nt.gov.au/scholarships/study-in-australias-northern-territory-scholarship",
+   "http": 200,
+   "quote": "Higher education (undergraduate): $4,000 Higher education (postgraduate): $5,000"
+  }
+ ],
+ "visa_summary": "An Australian Student visa (subclass 500) costs AUD 2,500, up from AUD 2,000 on 1 July 2026. You must show your first year's tuition, AUD 29,710 for 12 months of living costs and AUD 1,000 for travel, and meet the Genuine Student requirement. Most applications must now be lodged from outside Australia. You can work 48 hours a fortnight during term, and Indian graduates get 2 years (bachelor's) or 3 years (master's) on the 485 visa.",
+ "scholarship_summary": "",
+ "visa_faq": [
+  {
+   "q": "What is the Australia student visa fee?",
+   "a": "The subclass 500 application charge is AUD 2,500 for the main applicant since 1 July 2026. It was AUD 2,000 before that. Lower rates apply to some ASEAN and Pacific passport holders and to ELICOS and non-award students, not to Indian degree students."
+  },
+  {
+   "q": "What is the Australia student visa fee in Indian rupees?",
+   "a": "Home Affairs publishes the charge only in Australian dollars (AUD 2,500). It does not publish a rupee figure, so the rupee cost depends on the exchange rate on the day you pay."
+  },
+  {
+   "q": "How much money do I need to show for the Australia student visa?",
+   "a": "You must show travel costs (AUD 1,000 if applying from India), your first 12 months of course fees, and AUD 29,710 for 12 months of living costs. You can instead show that your parents or partner earn at least AUD 87,856 a year."
+  },
+  {
+   "q": "How long does the Australia student visa take?",
+   "a": "Home Affairs aims to start processing within 1 to 4 weeks, 5 to 8 weeks or 9 to 12 weeks depending on your provider's priority level. These are targets for when processing starts, not a promise of the decision date."
+  },
+  {
+   "q": "Can I work on an Australia student visa?",
+   "a": "Yes, up to 48 hours a fortnight while your course is in session."
+  },
+  {
+   "q": "What happens after my studies in Australia?",
+   "a": "You can apply for the Temporary Graduate visa (subclass 485) if you are 35 or under. For Indian nationals the stay is 2 years after a bachelor's degree and 3 years after a master's, and the visa fee is from AUD 5,750."
+  }
+ ],
+ "scholarship_faq": [
+  {
+   "q": "Is there a scholarship for Indian students in Australia?",
+   "a": "Yes, but mostly through universities. Examples are the Sydney Scholars India program (up to AUD 40,000), UNSW Scientia awards and the Maitri Scholars program for Indian PhD students. Australia Awards Scholarships are for selected developing countries and we could not confirm India is on the list."
+  }
+ ]
+}

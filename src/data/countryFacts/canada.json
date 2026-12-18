@@ -1,0 +1,210 @@
+{
+ "country": "canada",
+ "checked": "2026-12-19",
+ "visa": {
+  "name": "Study permit",
+  "application_fee": {
+   "value": "CAD 150 per person (including extensions)",
+   "source": "https://ircc.canada.ca/english/information/fees/fees.asp",
+   "quote": "Study permit (including extensions) – per person | 150.00"
+  },
+  "other_charges": [
+   {
+    "label": "Biometrics fee",
+    "value": "CAD 85 per individual",
+    "source": "https://ircc.canada.ca/english/information/fees/fees.asp",
+    "quote": "Biometrics – per individual | 85.00"
+   }
+  ],
+  "funds": [
+   {
+    "label": "Living costs, single applicant (applications on or after 1 Sept 2026, outside Quebec)",
+    "value": "CAD 23,448 per year, on top of tuition and travel",
+    "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html",
+    "quote": "If you apply on or after September 1, 2026."
+   },
+   {
+    "label": "Tuition",
+    "value": "First year of tuition must also be shown; no fixed figure",
+    "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html",
+    "quote": "tuition fees for the course or program of studies"
+   }
+  ],
+  "processing_time": {
+   "value": null,
+   "source": "",
+   "quote": "Not verified: IRCC study permit page says processing time 'varies by country' and sends you to a checker."
+  },
+  "work_while_studying": {
+   "value": "Off campus up to 24 hours a week during regular sessions, for full-time students at a designated learning institution on programmes of 6+ months, with the work condition on the permit and a SIN.",
+   "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html",
+   "quote": "You can work up to 24 hours per week."
+  },
+  "post_study_work": {
+   "value": "PGWP up to 3 years: programmes of 2+ years get 3 years; master's programmes get 3 years even if under 2 years; programmes of 8 months to under 2 years get up to the programme length. Language: CLB 7 for university degrees, CLB 5 for college programmes. Field-of-study requirement applies to study permit applications from 1 Nov 2024 for non-degree programmes; bachelor's, master's and doctoral graduates are not subject to it. Apply within 180 days of completing the programme.",
+   "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html",
+   "quote": "you must graduate in an eligible field of study"
+  },
+  "language_test": {
+   "value": "PGWP needs CLB 7 (degrees) or CLB 5 (college); no single language test required for the study permit itself on the pages loaded",
+   "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html",
+   "quote": "with a minimum level of Canadian Language Benchmarks (CLB) 7 in English"
+  },
+  "documents": [
+   {
+    "item": "Provincial or Territorial Attestation Letter (PAL/TAL), or Quebec Acceptance Certificate (CAQ) for Quebec",
+    "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents.html"
+   },
+   {
+    "item": "Proof of funds (tuition plus living costs)",
+    "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html"
+   }
+  ],
+  "steps": [
+   "Get an offer from a designated learning institution.",
+   "Get the PAL/TAL from your school (CAQ for Quebec) unless exempt.",
+   "Show proof of funds and apply online for the study permit.",
+   "Pay CAD 150 permit and CAD 85 biometrics fees and give biometrics."
+  ],
+  "refusal_reasons": [],
+  "changes": [
+   {
+    "what": "Master's and doctoral students at public designated learning institutions no longer need a PAL/TAL.",
+    "effective": "1 January 2026",
+    "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/provincial-attestation-letter.html"
+   },
+   {
+    "what": "2026 cap: 309,670 study permit application spaces for PAL/TAL students; IRCC expects up to 408,000 permits including 155,000 new arrivals.",
+    "effective": "Calendar year 2026",
+    "source": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2026-provincial-territorial-allocations-under-international-student-cap.html"
+   },
+   {
+    "what": "2027 cap unchanged at 309,670 application spaces; IRCC expects up to 403,000 permits including 150,000 new arrivals; provinces keep 2026 allocations; grad students at public institutions stay exempt.",
+    "effective": "Calendar year 2027",
+    "source": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html"
+   },
+   {
+    "what": "Proof of living costs for a single applicant rose from CAD 22,895 to CAD 23,448.",
+    "effective": "Applications on or after 1 September 2026",
+    "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html"
+   },
+   {
+    "what": "PGWP language and field-of-study requirements introduced for permit applications.",
+    "effective": "1 November 2024",
+    "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html"
+   }
+  ],
+  "extra_notes": [
+   {
+    "label": "PAL/TAL",
+    "value": "Needed in most cases; apply after accepting the offer and paying tuition in part or in full.",
+    "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents.html",
+    "quote": "In most cases, you need to accept your offer and pay your tuition fees, either in part or in full, to get your PAL/TAL."
+   },
+   {
+    "label": "PAL/TAL exemption",
+    "value": "Master's or doctoral at a public DLI from 1 Jan 2026.",
+    "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/provincial-attestation-letter.html",
+    "quote": "degree-granting graduate program at the master's or doctoral level at a public DLI starting January 1, 2026"
+   },
+   {
+    "label": "PAL/TAL validity",
+    "value": "A PAL/TAL issued in 2026 is valid to 31 Dec 2026; one from a previous cap year cannot be used.",
+    "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/provincial-attestation-letter.html",
+    "quote": "issued during a previous study permit cap year"
+   }
+  ]
+ },
+ "extra_visas": [],
+ "scholarships": [
+  {
+   "name": "Canada Graduate Research Scholarship, Doctoral (CGRS-D)",
+   "provider": "NSERC / SSHRC / CIHR (Government of Canada)",
+   "level": [
+    "PhD"
+   ],
+   "amount": "CAD 40,000 per year for 36 months",
+   "covers": "Doctoral study at an eligible Canadian institution",
+   "eligibility": "Doctoral programme at an eligible Canadian institution; up to 15% of awards open to international applicants",
+   "deadline": "Annual October competition; NSERC page shows 8:00 pm ET on October 17 (2026 round now closed)",
+   "cycle": "Latest cycle: October 2026 (closed). Replaces Vanier, whose page says it no longer accepts applications.",
+   "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+   "http": 200,
+   "quote": "Up to 15% of awards will be available to international applicants."
+  },
+  {
+   "name": "Pearson International Student Scholarships (single university: University of Toronto)",
+   "provider": "University of Toronto",
+   "level": [
+    "UG"
+   ],
+   "amount": "Full cost of tuition, books, incidental fees and residence",
+   "covers": "Tuition, books, incidental fees and full residence support for four years",
+   "eligibility": "International undergraduate applicants starting Sept 2027, nominated by their school",
+   "deadline": "School nomination deadline 9 Oct 2026 (closed)",
+   "cycle": "September 2027 intake",
+   "url": "https://future.utoronto.ca/pearson/about/",
+   "http": 200,
+   "quote": "The Pearson International Student Scholarships cover tuition, books, incidental fees and full residence support for four years."
+  },
+  {
+   "name": "UBC International Scholars Program (single university)",
+   "provider": "University of British Columbia",
+   "level": [
+    "UG"
+   ],
+   "amount": "Up to the full cost of programme and living expenses (need based)",
+   "covers": "Includes Karen McKellin International Leader of Tomorrow Award",
+   "eligibility": "Entering UBC directly from secondary school, all As or equivalent, significant financial need",
+   "deadline": "2 December 2026 (closed, extended)",
+   "cycle": "September 2027 intake",
+   "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+   "http": 200,
+   "quote": "Applications for September 2027 are now closed."
+  },
+  {
+   "name": "University of Waterloo Faculty of Mathematics International Awards: India (single university)",
+   "provider": "University of Waterloo",
+   "level": [
+    "UG"
+   ],
+   "amount": "Up to 15 awards of CAD 20,000 to 40,000",
+   "covers": "First-year studies; no separate application required",
+   "eligibility": "International applicants from India admitted to Mathematics",
+   "deadline": "No separate application; deadlines vary by scholarship",
+   "cycle": "Page current as of 19 Dec 2026; intake year not stated",
+   "url": "https://uwaterloo.ca/future-students/financing/scholarships/international",
+   "http": 200,
+   "quote": "Up to 15 valued at $20,000 to $40,000"
+  }
+ ],
+ "visa_summary": "A Canadian study permit costs CAD 150, plus CAD 85 for biometrics. For applications from 1 September 2026 you must show CAD 23,448 a year for living costs on top of your first year's tuition. Master's and PhD students at public institutions no longer need a provincial attestation letter. You can work 24 hours a week off campus, and a post-graduation work permit can run up to 3 years.",
+ "scholarship_summary": "",
+ "visa_faq": [
+  {
+   "q": "How much is the Canada student visa fee?",
+   "a": "The study permit fee is CAD 150 and the biometrics fee is CAD 85, so CAD 235 in total. We could not verify an official rupee figure, so use a live exchange rate."
+  },
+  {
+   "q": "How much money do I need to show for a Canada study permit in 2026?",
+   "a": "For applications on or after 1 September 2026, a single applicant outside Quebec must show CAD 23,448 for living costs, plus first-year tuition. Before that date it was CAD 22,895."
+  },
+  {
+   "q": "Do I need a provincial attestation letter (PAL) for Canada?",
+   "a": "In most cases yes, but master's and doctoral students at public institutions have been exempt since 1 January 2026, and the exemption continues in 2027. Quebec uses a CAQ instead."
+  },
+  {
+   "q": "Is there a study permit cap for 2026 and 2027?",
+   "a": "Yes. The 2026 cap is 309,670 application spaces, and the 2027 cap stays at 309,670, with IRCC expecting up to 403,000 permits in 2027."
+  },
+  {
+   "q": "How many hours can an international student work in Canada?",
+   "a": "Up to 24 hours a week off campus during regular sessions, if you are a full-time student with the work condition on your permit."
+  },
+  {
+   "q": "Can I get a Canada post-graduation work permit?",
+   "a": "Yes, if you finish an eligible programme, meet the language level (CLB 7 for degrees, CLB 5 for college) and apply within 180 days. It can last up to 3 years."
+  }
+ ],
+ "scholarship_faq": []
+}

@@ -1,0 +1,202 @@
+{
+ "country": "uk",
+ "checked": "2026-12-19",
+ "visa": {
+  "name": "Student visa",
+  "application_fee": {
+   "value": "£558 to apply from outside the UK",
+   "source": "https://www.gov.uk/student-visa",
+   "quote": "£558 to apply for a Student visa from outside the UK"
+  },
+  "other_charges": [
+   {
+    "label": "Immigration Health Surcharge (students and dependants), per year",
+    "value": "£776 per year. No IHS if applying from outside the UK for 6 months or less.",
+    "source": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+    "quote": "£776 per year for students, their dependants, and those on a Youth Mobility Scheme visa"
+   }
+  ],
+  "funds": [
+   {
+    "label": "Maintenance, course in London",
+    "value": "£1,570 per month, up to 9 months",
+    "source": "https://www.gov.uk/student-visa/money",
+    "quote": "£1,570 per month (for up to 9 months) for courses in London"
+   },
+   {
+    "label": "Maintenance, course outside London",
+    "value": "£1,203 per month, up to 9 months",
+    "source": "https://www.gov.uk/student-visa/money",
+    "quote": "£1,203 per month (for up to 9 months) for courses outside London"
+   },
+   {
+    "label": "Course fees",
+    "value": "First academic year of fees (up to 9 months), amount shown on the CAS",
+    "source": "https://www.gov.uk/student-visa/money",
+    "quote": "You need enough money to pay for your course for 1 academic year (up to 9 months)."
+   },
+   {
+    "label": "28-day rule",
+    "value": "Funds must be held for 28 days in a row, ending within 31 days of the application date",
+    "source": "https://www.gov.uk/student-visa/money",
+    "quote": "You must have this money for at least 28 days in a row."
+   }
+  ],
+  "processing_time": {
+   "value": "3 weeks if applying from outside the UK; apply up to 6 months before the course starts",
+   "source": "https://www.gov.uk/student-visa",
+   "quote": "3 weeks, if you’re outside the UK"
+  },
+  "work_while_studying": {
+   "value": "20 hours a week in term time for degree-level study at a compliant sponsor, full-time outside term; no self-employment",
+   "source": "https://www.gov.uk/guidance/immigration-rules/appendix-student",
+   "quote": "20 hours per week during term-time (full- time employment permitted outside of term-time)"
+  },
+  "post_study_work": {
+   "value": "Graduate visa: 2 years if applying on or before 31 December 2026; 18 months if applying on or after 1 January 2027; 3 years for PhD. Fee £937, IHS usually £1,035 per year.",
+   "source": "https://www.gov.uk/graduate-visa",
+   "quote": "18 months if you apply on or after 1 January 2027."
+  },
+  "language_test": {
+   "value": "Prove English with a UK qualification, a degree taught in English (with Ecctis assessment if non-UK) or a Secure English Language Test",
+   "source": "https://www.gov.uk/student-visa/knowledge-of-english",
+   "quote": "you will need to pass a Secure English Language Test (SELT) from an approved provider."
+  },
+  "documents": [
+   {
+    "item": "Current passport or valid travel document",
+    "source": "https://www.gov.uk/student-visa/documents-you-must-provide"
+   },
+   {
+    "item": "Confirmation of Acceptance for Studies (CAS)",
+    "source": "https://www.gov.uk/student-visa/documents-you-must-provide"
+   },
+   {
+    "item": "Proof of funds for course fees and living costs",
+    "source": "https://www.gov.uk/student-visa/documents-you-must-provide"
+   },
+   {
+    "item": "ATAS certificate if course and nationality require it",
+    "source": "https://www.gov.uk/student-visa/documents-you-must-provide"
+   },
+   {
+    "item": "Tuberculosis test results (check the TB test page for India)",
+    "source": "https://www.gov.uk/student-visa/documents-you-must-provide"
+   }
+  ],
+  "steps": [
+   "Get a CAS from a licensed UK university",
+   "Hold the required funds for 28 days",
+   "Prove English",
+   "Apply online, pay the visa fee and IHS, up to 6 months before the course starts",
+   "Give biometrics and documents at the visa centre",
+   "Wait about 3 weeks for a decision"
+  ],
+  "refusal_reasons": [
+   {
+    "reason": "Genuine student requirement: the applicant must be a genuine student (Appendix Student ST 5.1); caseworker guidance says an interview is generally required before refusal",
+    "source": "https://www.gov.uk/guidance/immigration-rules/appendix-student"
+   }
+  ],
+  "dependants": {
+   "value": "Only government-sponsored students on courses over 6 months, or postgraduate research students (PhD/doctorate or research-based higher degree) for courses starting on or after 1 January 2024. Taught masters students cannot bring dependants.",
+   "source": "https://www.gov.uk/student-visa/family-members",
+   "quote": "a full-time student on a postgraduate level course (RQF level 7 or above)"
+  },
+  "changes": [
+   {
+    "what": "Graduate visa shortened from 2 years to 18 months (PhD stays 3 years)",
+    "effective": "Applications from 1 January 2027",
+    "source": "https://www.gov.uk/graduate-visa"
+   },
+   {
+    "what": "Dependants limited to postgraduate research and government-sponsored students",
+    "effective": "Courses starting on or after 1 January 2024",
+    "source": "https://www.gov.uk/student-visa/family-members"
+   }
+  ]
+ },
+ "extra_visas": [],
+ "scholarships": [
+  {
+   "name": "Chevening Scholarships",
+   "provider": "UK FCDO and partners",
+   "level": [
+    "PG"
+   ],
+   "amount": "Fully funded (breakdown not shown on pages fetched)",
+   "covers": "One-year master's in the UK",
+   "eligibility": "2+ years work experience (2,800 hours), degree that qualifies for a UK master's, return home for 2 years",
+   "deadline": "2027-28 applications closed; reopening date not published",
+   "cycle": "2027/28 (closed)",
+   "url": "https://www.chevening.org/scholarship/india/",
+   "http": "200 via WebFetch (curl timed out)",
+   "quote": "Applications for 2027-2028 Chevening Scholarships are now closed."
+  },
+  {
+   "name": "Commonwealth Master's Scholarships",
+   "provider": "Commonwealth Scholarship Commission UK",
+   "level": [
+    "PG"
+   ],
+   "amount": "Tuition, return airfare, stipend £1,712/month (£2,000 London), study travel grant",
+   "covers": "Full tuition, flights, living allowance",
+   "eligibility": "Citizen of eligible Commonwealth country (India listed); apply via national nominating agency, not CSC directly",
+   "deadline": "Closed 20 October 2026; outcomes by July 2027",
+   "cycle": "2027/28 (closed)",
+   "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+   "http": 200,
+   "quote": "The CSC does not accept direct applications for these scholarships."
+  },
+  {
+   "name": "Gates Cambridge Scholarship",
+   "provider": "University of Cambridge",
+   "level": [
+    "PG",
+    "PhD"
+   ],
+   "amount": "Not verified on pages fetched",
+   "covers": "PhD, MLitt or one-year postgraduate course at Cambridge",
+   "eligibility": "Citizen of any country outside the UK",
+   "deadline": "Usually 8 December 2026 or 6 January 2027, depending on course",
+   "cycle": "2027/28",
+   "url": "https://www.gatescambridge.org/apply/timeline/",
+   "http": 200,
+   "quote": "Applications for entry in the academic year 2027/8 are now open."
+  }
+ ],
+ "visa_summary": "A UK Student visa from India costs £558, plus the Immigration Health Surcharge of £776 for each year of the visa. You must show your first year's tuition and £1,570 a month for London or £1,203 a month elsewhere (up to 9 months), held for 28 days in a row. Decisions take about 3 weeks. From 1 January 2027 the Graduate visa after your degree drops from 2 years to 18 months.",
+ "scholarship_summary": "",
+ "visa_faq": [
+  {
+   "q": "How much is the UK student visa fee from India?",
+   "a": "The Student visa costs £558 when you apply from outside the UK. You also pay the Immigration Health Surcharge of £776 per year of your visa."
+  },
+  {
+   "q": "How much money must I show for a UK student visa?",
+   "a": "You need your first year of tuition (up to 9 months) plus £1,570 a month for London or £1,203 a month outside London, for up to 9 months. You must hold this money for 28 days in a row."
+  },
+  {
+   "q": "How long does a UK student visa take?",
+   "a": "The gov.uk page says 3 weeks if you apply from outside the UK. You can apply up to 6 months before your course starts."
+  },
+  {
+   "q": "Can I work on a UK student visa?",
+   "a": "Degree-level students at a compliant sponsor can work 20 hours a week in term time and full time outside term. Self-employment is not allowed."
+  },
+  {
+   "q": "How long is the UK Graduate visa?",
+   "a": "It is 2 years if you apply on or before 31 December 2026. From 1 January 2027 it is 18 months, and PhD graduates get 3 years."
+  },
+  {
+   "q": "Can I take my spouse to the UK as a masters student?",
+   "a": "Not on a taught masters. Dependants are allowed only for postgraduate research courses (PhD or research degrees) starting on or after 1 January 2024, or for government-sponsored students."
+  }
+ ],
+ "scholarship_faq": [
+  {
+   "q": "Which UK scholarships are open to Indian students?",
+   "a": "Chevening and the Commonwealth Master's Scholarships list India, but their 2027/28 rounds are closed. Gates Cambridge is open to non-UK citizens, with deadlines on 8 December 2026 or 6 January 2027."
+  }
+ ]
+}

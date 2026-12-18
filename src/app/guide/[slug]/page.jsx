@@ -2,6 +2,9 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import countryDetails from '../../../data/country-details.json';
 import { GUIDES, GUIDE_SLUGS } from '../../../data/countryGuides';
+import { COUNTRY_LANDING, VISA_SLUGS, SCHOLARSHIP_SLUGS } from '../../../data/countryLanding';
+
+const landingFor = (guideSlug) => Object.keys(COUNTRY_LANDING).find((k) => COUNTRY_LANDING[k].guide === guideSlug);
 import { SITE_URL, ORG_ID } from '@/lib/seo';
 import { rowsForCountry, lakh, COST_META, COST_AS_OF, COST_AS_OF_LABEL } from '@/lib/costIndex';
 
@@ -197,6 +200,13 @@ export default async function CountryGuidePage({ params }) {
 
           <Section q={`How does the student visa for ${name} work?`}>
             <Prose>{data.visaNotes}</Prose>
+            {(() => {
+              const k = landingFor(slug);
+              const links = [];
+              if (k && VISA_SLUGS.includes(k)) links.push(<Link key="v" href={`/student-visa/${k}`} className="text-[var(--color-axelis)] hover:underline">Visa fees, funds and documents, with official sources</Link>);
+              if (k && SCHOLARSHIP_SLUGS.includes(k)) links.push(<Link key="s" href={`/scholarships/${k}`} className="text-[var(--color-axelis)] hover:underline">Scholarships for Indian students</Link>);
+              return links.length ? <p className="mt-3 flex flex-wrap gap-x-5 gap-y-1 font-semibold">{links}</p> : null;
+            })()}
           </Section>
 
           <Section q="What English or language scores do you need?">

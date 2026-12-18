@@ -75,6 +75,7 @@ const Footer = () => {
                 { name: 'Real Counselling Sessions', path: '/sessions' },
                 { name: 'Ivy League Charter', path: '/ivy-league' },
                 { name: 'France Alternance', path: '/france-alternance' },
+                { name: 'Student Visa Guides', path: '/student-visa' },
                 { name: 'Certifications', path: '/certifications' },
                 { name: 'Vocational (Germany)', path: '/vocational' },
                 { name: 'Price List', path: '/pricing' },

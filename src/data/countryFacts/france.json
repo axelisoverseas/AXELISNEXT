@@ -1,0 +1,228 @@
+{
+ "country": "france",
+ "checked": "2026-12-19",
+ "visa": {
+  "name": "Long-stay student visa valid as residence permit (VLS-TS étudiant), via Etudes en France (EEF) from India",
+  "application_fee": {
+   "value": "EUR 50 for the long-stay study visa, per Campus France. Confirm on France-Visas when you book.",
+   "source": "https://www.usa.campusfrance.org/guidance-for-student-visa-applicants",
+   "quote": "a visa application fee of 50€ (approximately $58) for your long-stay visa"
+  },
+  "other_charges": [
+   {
+    "label": "Campus France India Etudes en France (EEF) processing fee",
+    "value": "INR 20,000 from 1 August 2026 (was INR 18,500)",
+    "source": "https://www.inde.campusfrance.org/node/399",
+    "quote": "the Etudes en France (EEF) fees will increase from INR 18,500 to INR 20,000, effective from 1st August 2026."
+   },
+   {
+    "label": "Fee to validate the VLS-TS online after arrival",
+    "value": "EUR 100",
+    "source": "https://www.service-public.fr/particuliers/vosdroits/F2231?lang=en",
+    "quote": "What is the amount of the fee to be paid when validating a « student » VLS-TS? You have to pay €100 ."
+   }
+  ],
+  "funds": [
+   {
+    "label": "Minimum proof of financial resources for visa applications from 1 August 2026",
+    "value": "EUR 877.50 per month (was EUR 615)",
+    "source": "https://www.inde.campusfrance.org/france-visa-important-announcement",
+    "quote": "€877.50 per month"
+   },
+   {
+    "label": "Threshold for residence permit / renewal",
+    "value": "EUR 891.80 a month at the residence-permit stage, per service-public.fr. Plan for this higher figure.",
+    "source": "https://www.service-public.fr/particuliers/vosdroits/F2231?lang=en",
+    "quote": "You must be able to justify resources at least equal to €891.8 per month."
+   }
+  ],
+  "processing_time": {
+   "value": "Apply as soon as you hold an unconditional offer, at least three months before your intake (Campus France India)",
+   "source": "https://www.inde.campusfrance.org/node/46",
+   "quote": "at least three months before the date of intake"
+  },
+  "work_while_studying": {
+   "value": "Up to 60% of the legal work year, 964 hours a year, without prior authorisation, with a valid VLS-TS validated by OFII or a residence permit",
+   "source": "https://www.inde.campusfrance.org/node/48",
+   "quote": "A student can accept paid employment for up to 60% of the legally defined work year (or 964 hours per year), without prior administrative authorisation."
+  },
+  "post_study_work": {
+   "value": "Post-study visa for Indian Master's graduates: 1 year, renewable once, 2 years in total; apply at VFS India within 4 years of the Master's",
+   "source": "https://www.inde.campusfrance.org/node/395",
+   "quote": "a long-stay visa for a period of one year, renewable once, for a total of two years."
+  },
+  "documents": [
+   {
+    "item": "Etudes en France (EEF) online file: academic records, language skills, CV and statement of purpose; Campus France fee paid after file validation",
+    "source": "https://www.inde.campusfrance.org/node/46"
+   },
+   {
+    "item": "Academic interview at Campus France if applicable; Campus France does not issue any NOC",
+    "source": "https://www.inde.campusfrance.org/node/46"
+   },
+   {
+    "item": "France-Visas online application and VFS appointment, booked only after the automated email following the interview",
+    "source": "https://www.inde.campusfrance.org/node/46"
+   },
+   {
+    "item": "Proof of financial resources of EUR 877.50 a month for applications from 1 Aug 2026",
+    "source": "https://www.inde.campusfrance.org/france-visa-important-announcement"
+   }
+  ],
+  "steps": [
+   "Create the Etudes en France account and submit the EEF file as soon as you have an unconditional acceptance, at least three months before intake.",
+   "After validation, pay the Campus France fee (INR 20,000) and declare it on the portal.",
+   "Attend the Campus France interview if applicable.",
+   "Fill in the France-Visas application and book VFS only after the automated email.",
+   "Within three months of arrival, validate the VLS-TS online on the ANEF portal and pay the validation fee (EUR 100)."
+  ],
+  "refusal_reasons": [],
+  "changes": [
+   {
+    "what": "Minimum proof of funds for a student visa rises from EUR 615 to EUR 877.50 per month",
+    "effective": "Applications from 1 August 2026",
+    "source": "https://www.inde.campusfrance.org/france-visa-important-announcement"
+   },
+   {
+    "what": "Campus France India EEF fee rises from INR 18,500 to INR 20,000",
+    "effective": "1 August 2026",
+    "source": "https://www.inde.campusfrance.org/node/399"
+   }
+  ],
+  "five_year_short_stay_visa": {
+   "value": "Multiple-entry short-stay visa valid up to 5 years for Indian nationals with a Master's or higher who studied at least one semester in France; not a work right",
+   "source": "https://www.inde.campusfrance.org/node/395",
+   "quote": "It \"does not allow you to work in France or look for a job.\""
+  }
+ },
+ "extra_visas": [],
+ "scholarships": [
+  {
+   "name": "France Excellence Eiffel Scholarship",
+   "provider": "French Ministry for Europe and Foreign Affairs via Campus France",
+   "level": [
+    "PG",
+    "PhD"
+   ],
+   "amount": "Master's EUR 1,200 a month; PhD EUR 2,000 a month",
+   "covers": "Monthly allowance (the India page does not list other benefits; tuition is not stated as covered)",
+   "eligibility": "Foreign applicants up to 29 (Master's) or 35 (PhD), nominated and submitted by a French institution; candidates cannot apply directly",
+   "deadline": "Campus France receives institutions' applications by 6 January 2027, included; results from 12 April 2027. Institutions set earlier internal deadlines",
+   "cycle": "2027 session",
+   "url": "https://www.inde.campusfrance.org/eiffel_scholarship_2024",
+   "http": 200,
+   "quote": "At Master's level - a monthly allowance of €1,200"
+  },
+  {
+   "name": "France Excellence Charpak Exchange Scholarship",
+   "provider": "Embassy of France in India / French Institute in India",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "EUR 860 a month",
+   "covers": "Monthly stipend, social security, student visa and Campus France fee waiver, help finding accommodation",
+   "eligibility": "Indian nationals or OCI, up to 30, enrolled in an Indian institution with a tie-up with the French host, study exchange semester only",
+   "deadline": "Spring 2027 session call not opening this year; Autumn 2026 also not opened",
+   "cycle": "Latest cycle shown, not open (Spring 2027)",
+   "url": "https://www.inde.campusfrance.org/charpak-exchange-scholarship-spring-session-jan-june",
+   "http": 200,
+   "quote": "the call for applications for the Spring 2027 session (January–May/June) will not open this year."
+  },
+  {
+   "name": "Raman-Charpak Fellowship",
+   "provider": "French Embassy in India, DST India and CEFIPRA",
+   "level": [
+    "PhD"
+   ],
+   "amount": "EUR 1,500 a month for an Indian fellow",
+   "covers": "Living allowance plus social security, return airfare, insurance, visa and permit costs, seminar support up to EUR 500",
+   "eligibility": "Indian citizens residing in India registered for a PhD at a recognised Indian institution, max age 30, 2 to 6 months in France",
+   "deadline": "Not stated on the page read",
+   "cycle": "Cycle not stated (page undated)",
+   "url": "https://www.inde.campusfrance.org/raman-charpak-fellowship",
+   "http": 200,
+   "quote": "Fellowship Support of 1500 Euros per month"
+  },
+  {
+   "name": "Make Our Planet Great Again (MOPGA) Visiting Fellowship",
+   "provider": "French MEAE and MESRI with Campus France",
+   "level": [
+    "PhD"
+   ],
+   "amount": "EUR 2,500 a month plus EUR 500 moving allowance",
+   "covers": "Allowance, moving allowance, social security and health insurance support",
+   "eligibility": "Early-career researchers with a doctorate under 5 years old; post-doctoral level for Indian applicants; climate, environment and One Health topics",
+   "deadline": "Not stated on page; the text still describes a fellowship starting September 2025 so the 2027 call dates are unconfirmed",
+   "cycle": "Page titled MOPGA 2027; body text from earlier call",
+   "url": "https://www.inde.campusfrance.org/mopga",
+   "http": 200,
+   "quote": "Monthly allowance of 2,500 euros"
+  },
+  {
+   "name": "Emile Boutmy scholarship (Sciences Po)",
+   "provider": "Sciences Po",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "Tuition grant varying between EUR 3,000 and EUR 13,000",
+   "covers": "Tuition",
+   "eligibility": "International students whose profiles match admissions priorities",
+   "deadline": "Not stated on the Campus France India page",
+   "cycle": "Cycle not stated",
+   "url": "https://www.inde.campusfrance.org/institutional-scholarships",
+   "http": 200,
+   "quote": "covers a tuition grant that can vary between 3000 € to 13000 € depending on the year of the study programme"
+  },
+  {
+   "name": "Erasmus Mundus Joint Masters (note, not a single scholarship)",
+   "provider": "EU, run by each programme consortium; several include French universities",
+   "level": [
+    "PG"
+   ],
+   "amount": "Varies by programme",
+   "covers": "Varies by programme",
+   "eligibility": "Master's students from all over the world",
+   "deadline": "Per the EU page, most programmes take applications between October and January for the following year",
+   "cycle": "Catalogue page, rolling programmes",
+   "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+   "http": 200,
+   "quote": "Master's level students from all over the world can apply."
+  }
+ ],
+ "visa_summary": "From India a French student visa starts with Etudes en France: Campus France India's fee is INR 20,000 from 1 August 2026, and the long-stay visa itself is EUR 50. For applications from 1 August 2026 you must show EUR 877.50 a month, up from EUR 615. After arrival you validate the visa online for EUR 100. You can work 964 hours a year, and Indian master's graduates can get a post-study visa of 1 year, renewable once.",
+ "scholarship_summary": "",
+ "visa_faq": [
+  {
+   "q": "How much is the France student visa fee for Indian students?",
+   "a": "Campus France quotes EUR 50 for the long-stay visa in countries that use the Etudes en France procedure, which includes India. The Campus France India fee is separate, INR 20,000 from 1 August 2026. Confirm the visa fee on France-Visas when you book."
+  },
+  {
+   "q": "How much money do I need to show for a France student visa?",
+   "a": "Campus France India says EUR 877.50 a month for applications from 1 August 2026, up from EUR 615. Service-public.fr quotes EUR 891.8 a month for the residence permit stage, so plan for the higher figure."
+  },
+  {
+   "q": "What is the Campus France fee in India?",
+   "a": "The Etudes en France fee is INR 20,000 from 1 August 2026, up from INR 18,500. You pay it after Campus France validates your file."
+  },
+  {
+   "q": "How many hours can an international student work in France?",
+   "a": "Up to 964 hours a year, which is 60% of the legal work year, without prior authorisation. You need a valid VLS-TS validated by OFII or a residence permit."
+  },
+  {
+   "q": "Do I have to do anything with OFII or the prefecture after I arrive?",
+   "a": "Yes. Within three months of arrival you validate your VLS-TS online and pay a EUR 100 fee. It then works as your residence permit for the first year."
+  },
+  {
+   "q": "Can Indian students stay and work in France after a Master's?",
+   "a": "A post-study visa gives one year, renewable once, for two years in total, and you must apply at VFS India within four years of the Master's. A separate 5-year short-stay visa exists for Master's graduates, but it does not allow work."
+  }
+ ],
+ "scholarship_faq": [
+  {
+   "q": "What scholarships can Indian students get for France?",
+   "a": "The Eiffel scholarship pays EUR 1,200 a month at Master's level, and your French university must nominate you by 6 January 2027. The Charpak Exchange scholarship pays EUR 860 a month but its calls are not open this year."
+  }
+ ]
+}

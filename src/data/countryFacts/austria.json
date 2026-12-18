@@ -1,0 +1,186 @@
+{
+ "country": "austria",
+ "checked": "2026-12-19",
+ "visa": {
+  "name": "Residence permit - Student (Aufenthaltsbewilligung Studierender), then Visa D to enter",
+  "application_fee": {
+   "value": "EUR 218 from 1 January 2026, per OeAD. The Austrian Embassy New Delhi page still shows EUR 120; confirm at your appointment.",
+   "source": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme",
+   "quote": "For applications one application fee of EUR 218 applies. The complete fee must be paid when the application is submitted."
+  },
+  "other_charges": [
+   {
+    "label": "Funds, student health insurance (ÖGK) after arrival, 2026",
+    "value": "EUR 78.84 a month",
+    "source": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme",
+    "quote": "The monthly insurance premium is EUR 78.84 [as of 2026]."
+   }
+  ],
+  "funds": [
+   {
+    "label": "Funds, student under 24, 2026",
+    "value": "EUR 722.58 a month",
+    "source": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme",
+    "quote": "Students under 24 years of age: EUR 722.58/month Students as of the age of 24: EUR 1,308.39/month"
+   },
+   {
+    "label": "Funds, student aged 24 or over, 2026",
+    "value": "EUR 1,308.39 a month",
+    "source": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme",
+    "quote": "Students as of the age of 24: EUR 1,308.39/month"
+   },
+   {
+    "label": "Period to be proven",
+    "value": "12 months in advance (so about EUR 8,671 under 24, EUR 15,701 aged 24+)",
+    "source": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme",
+    "quote": "You have to prove these funds for twelve months in advance."
+   },
+   {
+    "label": "Rent above this amount must be proven extra",
+    "value": "EUR 386.43 a month (2026)",
+    "source": "https://www.oesterreich.gv.at/de/themen/bildung_und_ausbildung/hochschulen/universitaet/1/1/Seite.160201",
+    "quote": "Unterkunftskosten, die 386,43 Euro/Monat (Stand 2026) übersteigen"
+   }
+  ],
+  "processing_time": {
+   "value": "Decision period 90 days, extended by a further 90 days if documents are missing; apply at least 3 months (ideally 6) before entry",
+   "source": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme",
+   "quote": "The decision period for the “Residence Permit-Student” is 90 days, but is extended by a further 90 days"
+  },
+  "work_while_studying": {
+   "value": "Up to 20 hours a week, with an employer work permit granted without a labour market check",
+   "source": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme",
+   "quote": "Holders of a \"Residence Permit – Student\" will be able to get a work permit for working for up to 20 hours/week ."
+  },
+  "language_test": {
+   "value": "Set by the university or programme, not by the permit",
+   "source": "https://www.bmeia.gv.at/en/austrian-embassy-new-delhi/travels-to-austria/studying-in-austria",
+   "quote": ""
+  },
+  "documents": [
+   {
+    "item": "Proof of admission to a university or other eligible institution",
+    "source": "https://www.oesterreich.gv.at/de/themen/bildung_und_ausbildung/hochschulen/universitaet/1/1/Seite.160201"
+   },
+   {
+    "item": "Proof of means: EUR 722.58 (under 24) or EUR 1,308.39 (24+) per month, up to 12 months ahead",
+    "source": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme"
+   },
+   {
+    "item": "Health insurance covering all risks (travel insurance alone is not enough for residence)",
+    "source": "https://www.oesterreich.gv.at/de/themen/bildung_und_ausbildung/hochschulen/universitaet/1/1/Seite.160201"
+   },
+   {
+    "item": "Proof of accommodation",
+    "source": "https://www.oesterreich.gv.at/de/themen/bildung_und_ausbildung/hochschulen/universitaet/1/1/Seite.160201"
+   },
+   {
+    "item": "Legalised originals plus one photocopy set; certified German translations for non-German documents",
+    "source": "https://www.bmeia.gv.at/en/austrian-embassy-new-delhi/travels-to-austria/studying-in-austria"
+   }
+  ],
+  "steps": [
+   "Get admitted (or conditional admission if there is an entrance exam)",
+   "Apply in person at the Austrian Embassy in New Delhi for the residence permit, at least 3 months before entry",
+   "Wait for the decision in India; the Austrian residence authority decides",
+   "Apply for Visa D within 3 months of the approval notice, travel, collect the permit in Austria and register within 3 working days"
+  ],
+  "refusal_reasons": [],
+  "changes": [
+   {
+    "what": "Application fee EUR 218 for applications from this date",
+    "effective": "1 January 2026",
+    "source": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme"
+   },
+   {
+    "what": "2027 funds figures not yet published; the amounts above are for 2026.",
+    "effective": "2027",
+    "source": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme"
+   }
+  ]
+ },
+ "extra_visas": [],
+ "scholarships": [
+  {
+   "name": "Ernst Mach Grant, worldwide",
+   "provider": "OeAD (Austrian Agency for Education and Internationalisation)",
+   "level": [
+    "PhD",
+    "Post-grad researchers"
+   ],
+   "amount": "Monthly amount not stated on the pages read",
+   "covers": "Stay of 1 to 9 months at an Austrian university; no extensions",
+   "eligibility": "Young researchers from all disciplines and all countries except Austria, age limit 35; page lists PhD students, postgraduates and post-docs. Master's students are not named.",
+   "deadline": "1 December 2026 (closed); next call expected for later years",
+   "cycle": "2027/28 academic year",
+   "url": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant",
+   "http": 200,
+   "quote": "young researchers from all disciplines and countries (except Austria)"
+  },
+  {
+   "name": "Ernst Mach Grant for studying at an Austrian University of Applied Sciences",
+   "provider": "OeAD",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "Monthly rate not stated on the pages read",
+   "covers": "4 to 10 months at an Austrian Fachhochschule as an exchange scholar; you pay for insurance, travel and visa costs",
+   "eligibility": "Bachelor's (at least 4 semesters done) or master's students at a university in a 'defined country of origin'; accepted by the FH first; age 35 or under. India not confirmed on the list.",
+   "deadline": "1 February 2027, 23:59 CET",
+   "cycle": "2027/28 academic year",
+   "url": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant/faq-ernst-mach-grant-fachhochschule",
+   "http": 200,
+   "quote": "February 1st, 2027, 23:59 (CET), for stays in the 2027/28 academic year"
+  },
+  {
+   "name": "Helmut Veith Stipend (women in informatics)",
+   "provider": "TU Wien Informatics",
+   "level": [
+    "PG"
+   ],
+   "amount": "EUR 6,000 a year for up to two years, plus tuition fee waiver",
+   "covers": "Stipend and tuition waiver",
+   "eligibility": "Female students admitted to listed English-taught master's programmes in informatics; nationality rules not stated",
+   "deadline": "30 November (year not stated on the page)",
+   "cycle": "Latest shown, year not stated",
+   "url": "https://informatics.tuwien.ac.at/study-services/scholarships/",
+   "http": 200,
+   "quote": "This stipend is exclusively addressed to female students."
+  }
+ ],
+ "visa_summary": "Indian students apply for an Austrian student residence permit in person at the Austrian Embassy in New Delhi. The fee is EUR 218 from 1 January 2026 according to OeAD, though the embassy's own page still shows EUR 120, so confirm it at your appointment. You must show 12 months of funds: EUR 722.58 a month under 24, or EUR 1,308.39 a month at 24 or over. The decision can take 90 days, so apply 3 to 6 months ahead.",
+ "scholarship_summary": "",
+ "visa_faq": [
+  {
+   "q": "What is the Austria student visa fee?",
+   "a": "The OeAD lists an application fee of EUR 218 for student residence permit applications from 1 January 2026. The Austrian Embassy in New Delhi still lists EUR 120 on its page, so confirm the amount with the embassy before paying."
+  },
+  {
+   "q": "How much money do I need for the Austria student visa?",
+   "a": "For 2026 you must show EUR 722.58 a month if you are under 24 and EUR 1,308.39 a month if you are 24 or older, for up to 12 months ahead. Rent above EUR 386.43 a month and your health insurance must be shown on top."
+  },
+  {
+   "q": "How long does the Austria student visa take?",
+   "a": "The decision period is 90 days, and it extends by another 90 days if documents are missing. Apply at least 3 months before you travel, ideally 6."
+  },
+  {
+   "q": "Where do I apply for the Austria student visa from India?",
+   "a": "In person at the Austrian Embassy in New Delhi. After the residence permit is approved, you apply for a Visa D within 3 months, then collect the permit in Austria."
+  },
+  {
+   "q": "How much does it cost to study in Austria?",
+   "a": "Non-EU students at public universities pay EUR 726.72 per semester in tuition, plus about EUR 26.20 per semester for the student union. Universities of applied sciences and private universities set their own fees."
+  },
+  {
+   "q": "Can I work on an Austria student visa?",
+   "a": "Yes, up to 20 hours a week. Your employer must get a work permit first, and it is granted without a labour market check."
+  }
+ ],
+ "scholarship_faq": [
+  {
+   "q": "Is there a scholarship for Indian students in Austria?",
+   "a": "The main OeAD options are the Ernst Mach Grants, which are mainly for researchers and for exchange stays at universities of applied sciences. We could not confirm India is eligible for the FH grant, and the worldwide grant targets doctoral and postdoctoral researchers. University awards exist, for example TU Wien's Helmut Veith Stipend for women in informatics."
+  }
+ ]
+}

@@ -1,0 +1,437 @@
+{
+ "country": "germany",
+ "checked": "2026-12-19",
+ "visa": {
+  "name": "National visa (D visa) for study, section 16b",
+  "application_fee": {
+   "value": "EUR 75 (INR 7,600) for applicants 18 and over; EUR 37.50 (INR 3,800) under 18. Paid in INR at the exchange rate on the appointment day; non-refundable.",
+   "source": "https://india.diplo.de/in-en/service/2755482-2755482",
+   "quote": "The visa fee is 7600 inr / 75,-- EUR for applicants over 18 years of age and 3800 inr / 37,50 EUR for applicants under the age of 18"
+  },
+  "other_charges": [
+   {
+    "label": "VFS service fee",
+    "value": "Charged by VFS on top of the visa fee",
+    "source": "https://india.diplo.de/in-en/service/2755482-2755482",
+    "quote": "Our external service provider will charge an additional service fee."
+   },
+   {
+    "label": "Blocked account bank fees (paid to provider, not the mission)",
+    "value": "Paid in addition to the blocked amount; amount depends on provider",
+    "source": "https://www.auswaertiges-amt.de/en/sperrkonto/388600",
+    "quote": "In addition to the amount blocked in the account, you have to pay the requisite banking fees."
+   },
+   {
+    "label": "Tuition for private universities",
+    "value": "First two semesters of tuition must be paid before the visa",
+    "source": "https://india.diplo.de/in-en/service/2546328-2546328",
+    "quote": "the first two semesters of tuition fees have to be paid."
+   },
+   {
+    "label": "Appointment route",
+    "value": "Apply first on the Consular Service Portal (CSP), then book the on-site appointment through the link at the end. VFS Global handles bookings for students needing an APS certificate; students at institutions awarding non-German degrees apply at the Embassy or a Consulate. You cannot choose.",
+    "source": "https://india.diplo.de/in-en/service/2546328-2546328",
+    "quote": "if you intend to study for a German bachelor or master degree for which you require an APS certificate ... you will have an appointment at VFS."
+   }
+  ],
+  "funds": [
+   {
+    "label": "Blocked account (Sperrkonto), first year, students",
+    "value": "EUR 11,904 for 2026 (EUR 992 a month for 12 months). No more than EUR 992 a month can be withdrawn.",
+    "source": "https://india.diplo.de/in-en/service/2756350",
+    "quote": "currently amounting to 11,904.—EUR and with a blocking confirmation stating that no more than 992.—EUR per month can be withdrawn."
+   },
+   {
+    "label": "Other accepted proof of funds",
+    "value": "Verpflichtungserklaerung from a sponsor in Germany; German/EU scholarship; education loan shown alongside. An Indian affidavit does not replace a VE or blocked account.",
+    "source": "https://india.diplo.de/in-en/service/2546328-2546328",
+    "quote": "We do not accept the Indian “Affidavit” of support as a replacement for an official sponsorship letter (VE) or blocked account."
+   },
+   {
+    "label": "Education loan",
+    "value": "Counts in addition to the blocked account, no set loan amount",
+    "source": "https://india.diplo.de/in-en/service/2546328-2546328",
+    "quote": "An education loan is additional to the blocked account."
+   }
+  ],
+  "processing_time": {
+   "value": "Several months, depending on the visa category. The missions do not answer status queries in the first three months.",
+   "source": "https://india.diplo.de/in-en/service/2546328-2546328",
+   "quote": "Depending on the category of your national visa application, processing may take several months."
+  },
+  "work_while_studying": {
+   "value": "Up to 140 working days a year; part-time days of 4 hours or less count as half days (so up to 280 half days); or 20 hours a week in semester. Student jobs at the university are not counted.",
+   "source": "https://www.gesetze-im-internet.de/englisch_aufenthg/englisch_aufenthg.html",
+   "quote": "entitles the holder to employment of up to a total of 140 working days per year"
+  },
+  "post_study_work": {
+   "value": "Residence permit of up to 18 months to look for a job after successfully completing a degree in Germany; subsistence must be secured.",
+   "source": "https://www.gesetze-im-internet.de/englisch_aufenthg/englisch_aufenthg.html",
+   "quote": "the temporary residence permit is granted for a period of up to 18 months."
+  },
+  "language_test": {
+   "value": "Preparatory course in German: B1 German; in English: B2 English. Direct bachelor or master: generally C1, German or English. Duolingo, PTE and TOEFL Home Edition not accepted in India. University exemption letters not accepted.",
+   "source": "https://india.diplo.de/in-en/service/2756350",
+   "quote": "If you intend to enter degree studies (Bachelor or Master) right away, generally the required level of knowledge is C1"
+  },
+  "documents": [
+   {
+    "item": "Passport issued within 10 years, 2 blank pages",
+    "source": "https://india.diplo.de/in-en/service/2756350"
+   },
+   {
+    "item": "10th and 12th mark sheets (bachelor) or previous degree and semester mark sheets (master/PhD)",
+    "source": "https://india.diplo.de/in-en/service/2756350"
+   },
+   {
+    "item": "APS certificate for most Indian-educated applicants (exemptions: PhD, EU/German scholarship, non-German degree, international school certificate)",
+    "source": "https://india.diplo.de/in-en/service/2756350"
+   },
+   {
+    "item": "Admission letter from full-time degree programme or Studienkolleg",
+    "source": "https://india.diplo.de/in-en/service/2756350"
+   },
+   {
+    "item": "Motivation letter and tabular CV",
+    "source": "https://india.diplo.de/in-en/service/2756350"
+   },
+   {
+    "item": "Proof of funds: Sperrkonto EUR 11,904, or VE, or scholarship",
+    "source": "https://india.diplo.de/in-en/service/2756350"
+   },
+   {
+    "item": "Proof of first-year tuition payment for private universities",
+    "source": "https://india.diplo.de/in-en/service/2756350"
+   },
+   {
+    "item": "Compulsory health insurance valid from arrival",
+    "source": "https://india.diplo.de/in-en/service/2756350"
+   },
+   {
+    "item": "Language certificate (C1 for direct degree studies)",
+    "source": "https://india.diplo.de/in-en/service/2756350"
+   }
+  ],
+  "steps": [
+   "Get the admission letter and, if required, the APS certificate.",
+   "Open a blocked account and fund it with EUR 11,904; get health insurance.",
+   "Create the application on the Consular Service Portal and answer the questionnaire truthfully.",
+   "Upload documents, then book the appointment from the link at the end (VFS or Embassy/Consulate depending on category).",
+   "Attend with originals; pay the fee in INR.",
+   "After arrival register your address and apply for the residence permit at the foreigners authority."
+  ],
+  "refusal_reasons": [
+   {
+    "reason": "Incomplete documentation or refusing to appear for a visa interview",
+    "source": "https://india.diplo.de/in-en/service/2756350"
+   },
+   {
+    "reason": "False information or false documents: refusal and possible entry ban",
+    "source": "https://india.diplo.de/in-en/service/2755482-2755482"
+   },
+   {
+    "reason": "Questionnaire answers that do not match your situation: process must be deleted and restarted",
+    "source": "https://india.diplo.de/in-en/service/2756350"
+   },
+   {
+    "reason": "Using a university language-exemption letter instead of a recognised English certificate",
+    "source": "https://india.diplo.de/in-en/service/2546328-2546328"
+   }
+  ],
+  "changes": [
+   {
+    "what": "Blocked account for students set at EUR 992 a month (EUR 11,904 a year).",
+    "effective": "2024-09-01",
+    "source": "https://india.diplo.de/in-en/service/2546328-2546328"
+   },
+   {
+    "what": "No 2027 blocked-account figure announced yet. The amount follows student support (BAföG) rates, and a BAföG amendment was before the Bundestag in October 2026.",
+    "effective": "unconfirmed",
+    "source": "https://www.auswaertiges-amt.de/en/sperrkonto/388600"
+   },
+   {
+    "what": "Remonstration (appeal to the mission) abolished in India; refusal letters state only a court action in Berlin.",
+    "effective": "2024-01-01",
+    "source": "https://india.diplo.de/in-en/service/2755482-2755482"
+   },
+   {
+    "what": "Indian nationals no longer need an airport transit visa at German airports.",
+    "effective": "2026-06-02",
+    "source": "https://india.diplo.de/in-en/service/2633540-2633540"
+   }
+  ]
+ },
+ "extra_visas": [
+  {
+   "name": "Ausbildung (vocational training) visa, section 16a",
+   "application_fee": {
+    "value": "EUR 75 (INR 7,600) for applicants 18 and over; EUR 37.50 (INR 3,800) under 18. Paid in INR at the exchange rate on the appointment day; non-refundable.",
+    "source": "https://india.diplo.de/in-en/service/2755482-2755482",
+    "quote": "The visa fee is 7600 inr / 75,-- EUR for applicants over 18 years of age and 3800 inr / 37,50 EUR for applicants under the age of 18"
+   },
+   "other_charges": [
+    {
+     "label": "VFS service fee",
+     "value": "Charged by VFS on top of the visa fee",
+     "source": "https://india.diplo.de/in-en/service/2755482-2755482",
+     "quote": "Our external service provider will charge an additional service fee."
+    }
+   ],
+   "funds": [
+    {
+     "label": "Minimum funds rule",
+     "value": "No fixed amount on the mission's Ausbildung checklist: the signed training contract and health insurance are the proof. The visa to search for a training place needs living costs for its full length.",
+     "source": "https://india.diplo.de/in-en/service/2755806-2755806",
+     "quote": "You would also have to have sufficient funds to cover your living expenses for the duration of the visa, which is a maximum of nine months."
+    }
+   ],
+   "processing_time": {
+    "value": "Not published for Ausbildung; national visas generally take several months. Employer pre-approvals can shorten it.",
+    "source": "https://india.diplo.de/in-en/service/2546328-2546328",
+    "quote": "processing may take several months."
+   },
+   "post_study_work": {
+    "value": "Residence permit of up to 18 months to look for work after successfully completing qualified vocational training in Germany",
+    "source": "https://www.gesetze-im-internet.de/englisch_aufenthg/englisch_aufenthg.html",
+    "quote": "successfully completed quality vocational training in the federal territory as part of a stay under section 16a"
+   },
+   "language_test": {
+    "value": "German A2 minimum for vocational training, B1 for medical professions. Proof can be a recognised certificate or written confirmation from the training company or school. Search-for-training-place visa: B1, age up to 35, school leaving certificate allowing university entry, maximum nine months.",
+    "source": "https://india.diplo.de/in-en/service/2755806-2755806",
+    "quote": "German at least on an A2 level is necessary, for medical professions at least level B1."
+   },
+   "documents": [
+    {
+     "item": "Signed training contract plus confirmation it is registered with the chamber (IHK/HWK) for in-company training",
+     "source": "https://india.diplo.de/in-en/service/2755806-2755806"
+    },
+    {
+     "item": "German language proof (A2/B1)",
+     "source": "https://india.diplo.de/in-en/service/2755806-2755806"
+    },
+    {
+     "item": "Motivation letter",
+     "source": "https://india.diplo.de/in-en/service/2755806-2755806"
+    },
+    {
+     "item": "10th and 12th mark sheets",
+     "source": "https://india.diplo.de/in-en/service/2755806-2755806"
+    },
+    {
+     "item": "Health insurance valid from start of employment, plus travel insurance for the gap",
+     "source": "https://india.diplo.de/in-en/service/2755806-2755806"
+    }
+   ],
+   "steps": [
+    "Sign a training contract with a German employer or school.",
+    "Employer registers the contract with the competent chamber.",
+    "Prove A2 German (B1 for medical).",
+    "Apply on the Consular Service Portal under 'Visa for basic or advanced vocational training', book the appointment, attend.",
+    "After arrival register and apply for residence permit."
+   ],
+   "refusal_reasons": [
+    {
+     "reason": "Incomplete documents or refusing the interview",
+     "source": "https://india.diplo.de/in-en/service/2755806-2755806"
+    }
+   ],
+   "changes": [],
+   "summary": "For paid vocational training with a signed German training contract. Same €75 visa fee. The mission's checklist asks for German at A2 (B1 for medical professions) and sets no fixed blocked amount: the contract and health insurance are the proof."
+  },
+  {
+   "name": "Opportunity Card (Chancenkarte), section 20a",
+   "application_fee": {
+    "value": "EUR 75 (INR 7,600) for applicants 18 and over; EUR 37.50 (INR 3,800) under 18. Paid in INR at the exchange rate on the appointment day; non-refundable.",
+    "source": "https://india.diplo.de/in-en/service/2755482-2755482",
+    "quote": "The visa fee is 7600 inr / 75,-- EUR for applicants over 18 years of age and 3800 inr / 37,50 EUR for applicants under the age of 18"
+   },
+   "other_charges": [
+    {
+     "label": "VFS service fee",
+     "value": "Charged by VFS on top of the visa fee",
+     "source": "https://india.diplo.de/in-en/service/2755482-2755482",
+     "quote": "Our external service provider will charge an additional service fee."
+    }
+   ],
+   "funds": [
+    {
+     "label": "Monthly funds proof",
+     "value": "EUR 1,091 a month (about EUR 13,092 for 12 months), shown by blocked account or a declaration of support from someone living in Germany",
+     "source": "https://india.diplo.de/in-en/service/2756118-2756118",
+     "quote": "You need to show proof of currently at least 1,091,-- EUR per month to cover your living expenses."
+    }
+   ],
+   "processing_time": {
+    "value": "Not published for the Opportunity Card; national visas generally take several months.",
+    "source": "https://india.diplo.de/in-en/service/2546328-2546328",
+    "quote": "processing may take several months."
+   },
+   "work_while_studying": {
+    "value": "Holders may work up to 20 hours a week and do trial employment for up to two weeks",
+    "source": "https://www.gesetze-im-internet.de/englisch_aufenthg/englisch_aufenthg.html",
+    "quote": "to pursue employment of up to 20 hours per week"
+   },
+   "post_study_work": {
+    "value": "Card is issued for up to one year to look for a job; can be extended by up to two years with a binding job offer for skilled work",
+    "source": "https://www.gesetze-im-internet.de/englisch_aufenthg/englisch_aufenthg.html",
+    "quote": "granted for an initial period of up to one year"
+   },
+   "language_test": {
+    "value": "Points route: basic German or English at B2 or higher required. Points for German levels and English C1. Skilled-worker route (recognised degree/training, anabin H+): no points needed.",
+    "source": "https://www.gesetze-im-internet.de/englisch_aufenthg/englisch_aufenthg.html",
+    "quote": "demonstrates at least basic knowledge of the German language, or ... English language skills corresponding at least to Level B2"
+   },
+   "documents": [
+    {
+     "item": "Passport",
+     "source": "https://india.diplo.de/in-en/service/2756118-2756118"
+    },
+    {
+     "item": "Proof of EUR 1,091 a month",
+     "source": "https://india.diplo.de/in-en/service/2756118-2756118"
+    },
+    {
+     "item": "Health insurance from date of entry",
+     "source": "https://india.diplo.de/in-en/service/2756118-2756118"
+    },
+    {
+     "item": "Degree with all semester mark sheets, anabin H+ or ZAB statement of comparability; confirmation of on-site study for Indian degrees",
+     "source": "https://india.diplo.de/in-en/service/2756118-2756118"
+    },
+    {
+     "item": "CV, work-experience letters, German/English certificates (PTE, Duolingo, TOEFL online not accepted in India)",
+     "source": "https://india.diplo.de/in-en/service/2756118-2756118"
+    }
+   ],
+   "steps": [
+    "Check if you qualify as skilled professional (recognised degree) or by points.",
+    "On the Consular Service Portal complete the 'score counter' questionnaire.",
+    "Upload documents, book appointment, attend.",
+    "After arrival register and get the residence permit."
+   ],
+   "refusal_reasons": [],
+   "points": {
+    "value": "Minimum 6 points. Table by feature: qualification needing recognition measures 4; good German 3; sufficient German 2; elementary German 1; English C1 1; 5 years experience in last 7 = 3; 2 years in last 5 = 2; shortage occupation 1; age 35 or under 2; age 35-40 1; 6 months lawful stay in Germany in last 5 years 1; qualifying spouse applying together 1.",
+    "source": "https://www.gesetze-im-internet.de/englisch_aufenthg/englisch_aufenthg.html",
+    "quote": "The minimum number of points required is six."
+   },
+   "changes": [],
+   "summary": "A one-year visa to look for work in Germany, on points or with a recognised degree. You need €1,091 a month (€13,092 for a year) and basic German or B2 English, and you can work 20 hours a week while you search."
+  }
+ ],
+ "scholarships": [
+  {
+   "name": "Heinrich Boell Foundation scholarship (international students)",
+   "provider": "Heinrich Boell Foundation (funded by Federal Foreign Office)",
+   "level": [
+    "PG",
+    "PhD"
+   ],
+   "amount": "Master: EUR 992 a month base + health insurance up to EUR 100, optional tuition reimbursement up to EUR 10,000 a year. PhD: EUR 1,500 a month base.",
+   "covers": "Living allowance, health insurance, optional tuition and German course fees, family allowances",
+   "eligibility": "First degree abroad, apply before starting master's or PhD in Germany; priority to applicants from DAC countries not yet in Germany",
+   "deadline": "Spring 2027 round: 15 Jan to 1 Mar 2027; Fall 2027 round: 15 Jul to 1 Sep 2027",
+   "cycle": "2027",
+   "url": "https://www.boell.de/en/scholarships",
+   "http": 200,
+   "quote": "Priority goes to applicants from DAC countries who haven't yet moved to Germany when they apply."
+  },
+  {
+   "name": "Konrad Adenauer Foundation international scholarship",
+   "provider": "Konrad-Adenauer-Stiftung",
+   "level": [
+    "UG",
+    "PG",
+    "PhD"
+   ],
+   "amount": "Up to EUR 992 a month (bachelor, master, postgraduate); up to EUR 1,400 a month (doctoral)",
+   "covers": "Monthly stipend",
+   "eligibility": "Non-EU students; German B2; bachelor's after 2 semesters in Germany; master's in a 4-semester programme. From abroad only through participating KAS offices; page lists selection interviews with Korea and Tuerkiye offices for 2027, no India office named",
+   "deadline": "From inside Germany: 15 July each year, noon CET. India call found on kas.de closed 7 Feb 2024, so India route not confirmed open",
+   "cycle": "2027 selection (domestic); India call lapsed",
+   "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+   "http": 200,
+   "quote": "Only selected KAS offices participate each year"
+  },
+  {
+   "name": "Deutschlandstipendium",
+   "provider": "Federal government and private sponsors, awarded by each university",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "EUR 300 a month (EUR 150 federal, EUR 150 private sponsors)",
+   "covers": "Monthly stipend, at least two semesters",
+   "eligibility": "Students of all nationalities already enrolled or about to start at a state or state-approved German university; apply to the university; not for PhD",
+   "deadline": "Set by each university",
+   "cycle": "latest federal brochure",
+   "url": "https://www.bmftr.bund.de/SharedDocs/Publikationen/DE/FS/30655_Informationen_zum_Deutschlandstipendium_en.pdf?__blob=publicationFile&v=9",
+   "http": 200,
+   "quote": "First and higher semester students of all nationalities can apply directly to their university."
+  },
+  {
+   "name": "Friedrich Ebert Foundation scholarship",
+   "provider": "Friedrich-Ebert-Stiftung",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "Not verified on pages fetched",
+   "covers": "Not verified",
+   "eligibility": "Non-German students may apply but must already be studying in Germany; not a route from India",
+   "deadline": "Not verified; see fes.de/studienfoerderung",
+   "cycle": "latest page",
+   "url": "https://india.fes.de/about/fes-scholarship-programme.html",
+   "http": 200,
+   "quote": "They, however, need to study in Germany at the time of application."
+  },
+  {
+   "name": "Erasmus Mundus Joint Masters",
+   "provider": "European Union",
+   "level": [
+    "PG"
+   ],
+   "amount": "Full scholarships for best-ranked students; amount per programme",
+   "covers": "Participation costs plus contribution to travel, visa and living allowance",
+   "eligibility": "Bachelor's degree or final-year; apply directly to the consortium; not Germany-specific",
+   "deadline": "Usually October to January for courses starting the next academic year",
+   "cycle": "2027 intake (typical window)",
+   "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+   "http": 200,
+   "quote": "Students from all over the world are welcome"
+  }
+ ],
+ "visa_summary": "A German national student visa costs €75 (₹7,600), booked through the Consular Service Portal. For 2026 the blocked account (Sperrkonto) is €11,904, released to you at €992 a month. The German missions in India say decisions can take several months, so apply early. Ausbildung trainees and Opportunity Card (Chancenkarte) holders use different visas, covered below.",
+ "scholarship_summary": "",
+ "visa_faq": [
+  {
+   "q": "How much is the German student visa fee for Indians?",
+   "a": "EUR 75, charged as INR 7,600, for applicants aged 18 and over. VFS adds its own service fee. The visa fee is not refunded if you are refused."
+  },
+  {
+   "q": "How much money do I need in a blocked account for Germany in 2026?",
+   "a": "EUR 11,904 for a student, which is EUR 992 a month for 12 months. The German mission in India states this figure today. No 2027 figure has been announced."
+  },
+  {
+   "q": "Is the blocked account EUR 13,092?",
+   "a": "Not for students. EUR 13,092 equals 12 months at EUR 1,091, which is the monthly figure the mission gives for the Opportunity Card."
+  },
+  {
+   "q": "What is the Ausbildung visa cost?",
+   "a": "The visa fee is the same national visa fee, EUR 75 (INR 7,600), plus the VFS service fee. The mission's Ausbildung checklist lists no blocked-account amount, but you need a signed training contract and A2 German."
+  },
+  {
+   "q": "What does the Chancenkarte need?",
+   "a": "At least EUR 1,091 a month in proof of funds and health insurance. You qualify either with a recognised degree or training, or with 6 points from language, experience and age. It lets you work up to 20 hours a week while you look for a job."
+  },
+  {
+   "q": "How long does the Germany student visa take?",
+   "a": "The mission says it can take several months, and it does not answer status queries in the first three months. An older student checklist said 6 to 8 weeks, so plan for the longer time."
+  },
+  {
+   "q": "Can I work while studying in Germany and stay after?",
+   "a": "You can work up to 140 full days or 280 half days a year. After graduating you can get a permit of up to 18 months to find a job."
+  }
+ ],
+ "scholarship_faq": []
+}

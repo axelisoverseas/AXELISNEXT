@@ -88,7 +88,7 @@ export const serviceGroups = [
         body:
           'Sperrkonto opened through Fintiba or Expatrio, wire coordination, and the confirmation letter the mission asks for.',
         thirdParty:
-          'The blocked amount itself is your money, held in your name and released to you monthly after arrival. €13,092 for 2026.',
+          'The blocked amount itself is your money, held in your name and released to you monthly after arrival. €11,904 for 2026 (€992 a month), per the German missions in India.',
       },
     ],
   },

@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { Award, ArrowRight, CheckCircle, GraduationCap, Globe2, BookOpen } from 'lucide-react';
 import ScholarshipFinder from '@/components/ScholarshipFinder';
+import { COUNTRY_LANDING, SCHOLARSHIP_SLUGS } from '@/data/countryLanding';
 import { BorderBeam } from '@/components/ui/BorderBeam';
 import { TextEffect, TextEffectInView } from '@/components/ui/TextEffect';
 
@@ -53,6 +54,25 @@ export default function ScholarshipsPage() {
                     </div>
                 </div>
             </section>
+
+            {SCHOLARSHIP_SLUGS.length > 0 && (
+                <section className="sec-sm bg-white border-b border-slate-200">
+                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <h2 className="text-2xl font-bold text-[var(--color-navy)] mb-4">Scholarships by country, checked for the 2027 intake</h2>
+                        <ul className="flex flex-wrap gap-3">
+                            {SCHOLARSHIP_SLUGS.map((s) => (
+                                <li key={s}>
+                                    <Link href={`/scholarships/${s}`} className="inline-flex items-center gap-2 min-h-11 px-4 py-2 rounded-full border-2 border-[var(--color-rule)] bg-white font-semibold text-[var(--color-navy)] hover:border-[var(--color-axelis)]">
+                                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                                        <img src={`/flags/${COUNTRY_LANDING[s].flag}.svg`} alt="" width={20} height={15} className="rounded-sm" />
+                                        {COUNTRY_LANDING[s].name}
+                                    </Link>
+                                </li>
+                            ))}
+                        </ul>
+                    </div>
+                </section>
+            )}
 
             {/* Financial Highlights */}
  <section className="sec bg-white">
