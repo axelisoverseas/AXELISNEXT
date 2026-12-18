@@ -4,7 +4,7 @@ import { ArrowRight, CheckCircle, AlertTriangle } from 'lucide-react';
 import { SITE_URL, ORG_ID } from '@/lib/seo';
 import { COUNTRY_LANDING, VISA_SLUGS, SCHOLARSHIP_SLUGS, factsFor, checkedLabel } from '@/data/countryLanding';
 import {
-  Source, Breadcrumb, SectionShell, CharterCards, SessionCards, Faq, FinalCta, faqLd, breadcrumbLd,
+  Source, Breadcrumb, SectionShell, CharterCards, SessionCards, Faq, FinalCta, faqLd, breadcrumbLd, Rich, KeyFacts, RelatedLinks,
 } from '@/components/countryLanding/Parts';
 
 export const dynamicParams = false;
@@ -49,14 +49,19 @@ function numberRows(v) {
   return rows;
 }
 
-function NumbersTable({ rows }) {
+const KEY_ROW = /fee|funds|blocked account|maintenance|living costs|required amount|health surcharge|means/i;
+
+function NumbersTable({ rows, here }) {
   return (
-    <div className="rounded-2xl border-2 border-[var(--color-rule)] bg-white divide-y divide-[var(--color-rule)]">
+    <div className="rounded-2xl border-2 border-[var(--color-rule)] bg-white divide-y divide-[var(--color-rule)] overflow-hidden">
       {rows.map((r) => (
-        <div key={r.k} className="grid grid-cols-1 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] gap-1 md:gap-6 px-5 py-4 text-sm">
+        <div
+          key={r.k}
+          className={`grid grid-cols-1 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] gap-1 md:gap-6 px-5 md:px-6 py-5 text-base md:text-lg ${KEY_ROW.test(r.k) ? 'bg-[#FFFBEA] border-l-4 border-l-[#F5B700]' : ''}`}
+        >
           <p className="font-bold">{r.k}</p>
           <div>
-            <p className="text-[var(--color-navy)]/90">{r.value}</p>
+            <p className="text-[var(--color-navy)]/90 leading-relaxed"><Rich text={r.value} here={here} /></p>
             <Source url={r.source} />
           </div>
         </div>
@@ -65,20 +70,20 @@ function NumbersTable({ rows }) {
   );
 }
 
-function VisaBlock({ v }) {
+function VisaBlock({ v, here }) {
   const steps = v.steps || [];
   const docs = v.documents || [];
   return (
     <>
-      <NumbersTable rows={numberRows(v)} />
+      <NumbersTable rows={numberRows(v)} here={here} />
       {steps.length > 0 && (
         <>
-          <h3 className="text-xl font-bold mt-10 mb-4">Steps, in order</h3>
-          <ol className="space-y-3 max-w-3xl">
+          <h3 className="text-2xl font-bold mt-12 mb-5">Steps, in order</h3>
+          <ol className="space-y-4 max-w-4xl">
             {steps.map((s, i) => (
               <li key={s} className="flex gap-3">
-                <span className="shrink-0 w-7 h-7 rounded-full bg-[var(--color-axelis)] text-white text-sm font-bold flex items-center justify-center">{i + 1}</span>
-                <span className="text-[var(--color-navy)]/90 leading-relaxed pt-0.5">{s}</span>
+                <span className="shrink-0 w-9 h-9 rounded-full bg-[var(--color-axelis)] text-white text-base font-bold flex items-center justify-center">{i + 1}</span>
+                <span className="text-lg text-[var(--color-navy)]/90 leading-relaxed pt-1"><Rich text={s} here={here} /></span>
               </li>
             ))}
           </ol>
@@ -86,17 +91,17 @@ function VisaBlock({ v }) {
       )}
       {docs.length > 0 && (
         <>
-          <h3 className="text-xl font-bold mt-10 mb-4">Documents checklist</h3>
+          <h3 className="text-2xl font-bold mt-12 mb-5">Documents checklist</h3>
           <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-3 max-w-5xl">
             {docs.map((d) => (
-              <li key={d.item} className="flex gap-2.5 text-[var(--color-navy)]/90">
-                <CheckCircle size={17} aria-hidden="true" className="shrink-0 mt-0.5 text-[var(--color-axelis)]" />
-                <span>{d.item}</span>
+              <li key={d.item} className="flex gap-3 text-lg text-[var(--color-navy)]/90">
+                <CheckCircle size={22} aria-hidden="true" className="shrink-0 mt-1 text-[var(--color-axelis)]" />
+                <span><Rich text={d.item} here={here} /></span>
               </li>
             ))}
           </ul>
           {docs[0]?.source && (
-            <p className="mt-3 text-xs text-[var(--color-dim)]">Checklist from <Source url={docs[0].source} /></p>
+            <p className="mt-4 text-sm text-[var(--color-dim)]">Checklist from <Source url={docs[0].source} /></p>
           )}
         </>
       )}
@@ -119,6 +124,7 @@ export default async function StudentVisaPage({ params }) {
   const changes = v.changes || [];
   const extras = f.extra_visas || [];
   const hasScholarships = SCHOLARSHIP_SLUGS.includes(country);
+  const here = `/student-visa/${country}`;
 
   const ld = {
     '@context': 'https://schema.org',
@@ -153,7 +159,8 @@ export default async function StudentVisaPage({ params }) {
           <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight text-balance mb-6 max-w-4xl">
             {c.name} student visa from India: fees, funds and documents
           </h1>
-          <p className="text-lg md:text-xl text-[var(--color-navy)]/90 leading-relaxed max-w-3xl">{f.visa_summary}</p>
+          <p className="text-xl md:text-2xl text-[var(--color-navy)]/90 leading-relaxed max-w-4xl"><Rich text={f.visa_summary} here={here} /></p>
+          <KeyFacts facts={c.keyFacts} />
           <div className="mt-8 flex flex-col sm:flex-row gap-4">
             <Link href="/bookings" className="btn btn-primary btn-lg">
               Book a free visa call <ArrowRight size={18} aria-hidden="true" />
@@ -170,12 +177,12 @@ export default async function StudentVisaPage({ params }) {
         title={`What the ${c.name} student visa costs, and what it asks for`}
         intro="Each figure links to the official page it comes from. Fees are paid to the government or its visa centre, not to Axelis."
       >
-        <VisaBlock v={v} />
+        <VisaBlock v={v} here={here} />
       </SectionShell>
 
       {extras.map((x) => (
-        <SectionShell key={x.name} id={x.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')} title={x.name} intro={x.summary}>
-          <VisaBlock v={x} />
+        <SectionShell key={x.name} id={x.name.startsWith('Opportunity') ? 'opportunity-card' : x.name.startsWith('Ausbildung') ? 'ausbildung-visa' : x.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')} title={x.name} intro={x.summary}>
+          <VisaBlock v={x} here={here} />
         </SectionShell>
       ))}
 
@@ -185,9 +192,9 @@ export default async function StudentVisaPage({ params }) {
             {refusals.length > 0 && (
               <ul className="space-y-3">
                 {refusals.map((r) => (
-                  <li key={r.reason} className="flex gap-2.5">
-                    <AlertTriangle size={17} aria-hidden="true" className="shrink-0 mt-0.5 text-[var(--color-axelis)]" />
-                    <span className="text-[var(--color-navy)]/90">{r.reason} <Source url={r.source} /></span>
+                  <li key={r.reason} className="flex gap-3 rounded-xl bg-[#FFF4F2] border-2 border-[#F3C6BE] p-4">
+                    <AlertTriangle size={22} aria-hidden="true" className="shrink-0 mt-0.5 text-[#C2410C]" />
+                    <span className="text-lg text-[var(--color-navy)]/90"><Rich text={r.reason} here={here} /> <Source url={r.source} /></span>
                   </li>
                 ))}
               </ul>
@@ -195,9 +202,9 @@ export default async function StudentVisaPage({ params }) {
             {changes.length > 0 && (
               <ul className="space-y-3">
                 {changes.map((ch) => (
-                  <li key={ch.what} className="rounded-xl bg-[var(--color-tint)] border border-[var(--color-rule)] p-4 text-sm">
-                    <p className="font-bold">{ch.effective}</p>
-                    <p className="text-[var(--color-navy)]/90 mt-1">{ch.what}</p>
+                  <li key={ch.what} className="rounded-xl bg-[#FFFBEA] border-2 border-[#F5D872] p-5 text-base md:text-lg">
+                    {ch.effective && <p className="font-bold text-[#8A5A00] uppercase tracking-wide text-sm">{ch.effective}</p>}
+                    <p className="text-[var(--color-navy)]/90 mt-1"><Rich text={ch.what} here={here} /></p>
                     <Source url={ch.source} />
                   </li>
                 ))}
@@ -226,14 +233,16 @@ export default async function StudentVisaPage({ params }) {
 
       {(f.visa_faq || []).length > 0 && (
         <SectionShell id="faq" title={`${c.name} student visa questions`}>
-          <Faq items={f.visa_faq} />
-          <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
+          <Faq items={f.visa_faq} here={here} />
+          <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-lg font-semibold">
             <Link href={`/guide/${c.guide}`} className="text-[var(--color-axelis)] hover:underline">Study in {c.the}: full guide</Link>
             {hasScholarships && <Link href={`/scholarships/${country}`} className="text-[var(--color-axelis)] hover:underline">Scholarships in {c.the}</Link>}
             <Link href="/cost-index" className="text-[var(--color-axelis)] hover:underline">Cost index</Link>
           </div>
         </SectionShell>
       )}
+
+      <RelatedLinks here={here} />
 
       <FinalCta
         heading={`Get the ${c.name} visa file right the first time`}

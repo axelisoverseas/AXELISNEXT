@@ -4,7 +4,7 @@ import { ArrowRight, ExternalLink } from 'lucide-react';
 import { SITE_URL, ORG_ID } from '@/lib/seo';
 import { COUNTRY_LANDING, VISA_SLUGS, SCHOLARSHIP_SLUGS, factsFor, checkedLabel } from '@/data/countryLanding';
 import {
-  Breadcrumb, SectionShell, CharterCards, SessionCards, Faq, FinalCta, faqLd, breadcrumbLd,
+  Breadcrumb, SectionShell, CharterCards, SessionCards, Faq, FinalCta, faqLd, breadcrumbLd, Rich, RelatedLinks,
 } from '@/components/countryLanding/Parts';
 
 export const dynamicParams = false;
@@ -38,31 +38,31 @@ export async function generateMetadata({ params }) {
 
 const LEVEL = { UG: "Bachelor's", PG: "Master's", PhD: 'PhD', MBA: 'MBA' };
 
-function ScholarshipCard({ s }) {
+function ScholarshipCard({ s, here }) {
   return (
     <article className="rounded-2xl border-2 border-[var(--color-rule)] bg-white p-6 flex flex-col">
       <div className="flex flex-wrap gap-1.5 mb-3">
         {(s.level || []).map((l) => (
-          <span key={l} className="px-2.5 py-0.5 rounded-full bg-[var(--color-tint)] border border-[var(--color-rule)] text-xs font-semibold">
+          <span key={l} className="px-3 py-1 rounded-full bg-[var(--color-tint)] border border-[var(--color-rule)] text-sm font-semibold">
             {LEVEL[l] || l}
           </span>
         ))}
       </div>
-      <h3 className="text-lg font-bold leading-snug">{s.name}</h3>
-      <p className="text-sm text-[var(--color-dim)] mt-0.5">{s.provider}</p>
-      <p className="mt-3 text-xl font-extrabold text-[var(--color-axelis)] leading-snug">{s.amount}</p>
-      {s.covers && <p className="text-sm text-[var(--color-navy)]/85 mt-1">{s.covers}</p>}
-      <dl className="mt-4 space-y-2 text-sm">
+      <h3 className="text-xl font-bold leading-snug">{s.name}</h3>
+      <p className="text-base text-[var(--color-dim)] mt-1">{s.provider}</p>
+      <p className="mt-4 rounded-xl bg-[#FFF1B8] px-4 py-3 text-xl font-extrabold text-[var(--color-navy)] leading-snug">{s.amount}</p>
+      {s.covers && <p className="text-base text-[var(--color-navy)]/85 mt-2"><Rich text={s.covers} here={here} /></p>}
+      <dl className="mt-5 space-y-3 text-base">
         {s.eligibility && (
           <div>
             <dt className="font-semibold">Who can apply</dt>
-            <dd className="text-[var(--color-navy)]/85">{s.eligibility}</dd>
+            <dd className="text-[var(--color-navy)]/85"><Rich text={s.eligibility} here={here} /></dd>
           </div>
         )}
         {s.deadline && (
           <div>
             <dt className="font-semibold">Deadline</dt>
-            <dd className="text-[var(--color-navy)]/85">{s.deadline}{s.cycle ? ` (${s.cycle})` : ''}</dd>
+            <dd className="font-semibold text-[#8A5A00]">{s.deadline}{s.cycle ? ` (${s.cycle})` : ''}</dd>
           </div>
         )}
       </dl>
@@ -90,6 +90,7 @@ export default async function CountryScholarshipsPage({ params }) {
     { label: c.name },
   ];
   const hasVisa = VISA_SLUGS.includes(country);
+  const here = `/scholarships/${country}`;
 
   const ld = {
     '@context': 'https://schema.org',
@@ -143,7 +144,7 @@ export default async function CountryScholarshipsPage({ params }) {
           <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight text-balance mb-6 max-w-4xl">
             Scholarships for Indian students in {c.the}
           </h1>
-          <p className="text-lg md:text-xl text-[var(--color-navy)]/90 leading-relaxed max-w-3xl">{f.scholarship_summary}</p>
+          <p className="text-xl md:text-2xl text-[var(--color-navy)]/90 leading-relaxed max-w-4xl"><Rich text={f.scholarship_summary} here={here} /></p>
           <div className="mt-8 flex flex-col sm:flex-row gap-4">
             <Link href="/bookings" className="btn btn-primary btn-lg">
               Get your scholarship shortlist <ArrowRight size={18} aria-hidden="true" />
@@ -161,7 +162,7 @@ export default async function CountryScholarshipsPage({ params }) {
         intro="Each one links to the body that runs it. Amounts and deadlines are as published for the cycle shown; check the official page before you apply."
       >
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-          {list.map((s) => <ScholarshipCard key={s.name} s={s} />)}
+          {list.map((s) => <ScholarshipCard key={s.name} s={s} here={here} />)}
         </div>
       </SectionShell>
 
@@ -181,14 +182,16 @@ export default async function CountryScholarshipsPage({ params }) {
 
       {(f.scholarship_faq || []).length > 0 && (
         <SectionShell id="faq" title={`${c.name} scholarship questions`}>
-          <Faq items={f.scholarship_faq} />
-          <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
+          <Faq items={f.scholarship_faq} here={here} />
+          <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-lg font-semibold">
             <Link href={`/guide/${c.guide}`} className="text-[var(--color-axelis)] hover:underline">Study in {c.the}: full guide</Link>
             {hasVisa && <Link href={`/student-visa/${country}`} className="text-[var(--color-axelis)] hover:underline">{c.name} student visa</Link>}
             <Link href="/scholarships" className="text-[var(--color-axelis)] hover:underline">All scholarships</Link>
           </div>
         </SectionShell>
       )}
+
+      <RelatedLinks here={here} />
 
       <FinalCta
         heading={`Find out which ${c.name} scholarships you can actually win`}

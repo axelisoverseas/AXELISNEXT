@@ -40,6 +40,7 @@ const MENU = [
         items: [
           { href: '/products', title: 'Student plans', blurb: 'Three charters, priced in full before you pay' },
           { href: '/ivy-league', title: 'Ivy League Charter', blurb: 'Brown to Yale, the big fee only if you get in' },
+          { href: '/student-visa', title: 'Student visa guides', blurb: 'Fees, funds and documents for 10 countries, with sources' },
           { href: '/france-alternance', title: 'France: study, then alternance', blurb: 'Year 2 paid apprenticeship, if an employer signs you' },
           { href: '/university-finder', title: 'Universities', blurb: '27,918 universities across 44 destinations' },
           { href: '/university-finder?tab=courses', title: 'Course finder', blurb: 'Search accredited programmes by subject and university' },

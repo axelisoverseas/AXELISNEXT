@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { ArrowRight, ExternalLink, CheckCircle } from 'lucide-react';
+import { Rich, RelatedLinks, KeyFacts } from '@/components/countryLanding/Parts';
 import { SITE_URL, ORG_ID } from '@/lib/seo';
 import { cashfreeLinks } from '@/data/cashfreeLinks';
 import {
@@ -83,6 +84,7 @@ export default function FranceAlternancePage() {
             India it usually starts in year 2, and only with a signed contract. Here is the route,
             with the real numbers and the conditions.
           </p>
+          <KeyFacts facts={[['€1,005.60', 'Apprentice minimum pay a month, age 21 to 25'], ['€1,897.35', 'Minimum pay a month from age 26'], ['Paid for you', 'Year 2 tuition with a signed contract (CVEC about €105 still applies)'], ['€877.50', 'Visa funds a month from 1 Aug 2026']]} />
           <div className="mt-8 flex flex-col sm:flex-row gap-4">
             <Link href="/bookings" className="btn btn-primary btn-lg">
               Book a free France call <ArrowRight size={18} aria-hidden="true" />
@@ -99,13 +101,13 @@ export default function FranceAlternancePage() {
 
       <section className="relative sec-sm border-b border-[var(--color-rule)]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-2xl md:text-3xl font-bold tracking-tight mb-6">How the route works</h2>
+          <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6">How the route works</h2>
           <ol className="grid grid-cols-1 md:grid-cols-2 gap-5">
             {FRANCE_STEPS.map((s, i) => (
               <li key={s.title} className="rounded-2xl border-2 border-[var(--color-rule)] bg-white p-6">
-                <p className="text-sm font-bold text-[var(--color-axelis)] mb-1">Step {i + 1}</p>
-                <h3 className="text-lg font-bold mb-2">{s.title}</h3>
-                <p className="text-sm text-[var(--color-navy)]/85 leading-relaxed">{s.body}</p>
+                <p className="text-base font-bold text-[var(--color-axelis)] mb-1">Step {i + 1}</p>
+                <h3 className="text-xl font-bold mb-2">{s.title}</h3>
+                <p className="text-lg text-[var(--color-navy)]/85 leading-relaxed"><Rich text={s.body} here="/france-alternance" /></p>
               </li>
             ))}
           </ol>
@@ -114,12 +116,12 @@ export default function FranceAlternancePage() {
 
       <section className="relative sec-sm border-b border-[var(--color-rule)]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-2xl md:text-3xl font-bold tracking-tight mb-6">The numbers</h2>
+          <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6">The numbers</h2>
           <div className="rounded-2xl border-2 border-[var(--color-rule)] bg-white divide-y divide-[var(--color-rule)]">
             {FRANCE_NUMBERS.map(([k, v]) => (
-              <div key={k} className="grid grid-cols-1 md:grid-cols-2 gap-1 md:gap-6 px-5 py-4 text-sm">
+              <div key={k} className="grid grid-cols-1 md:grid-cols-2 gap-1 md:gap-6 px-5 md:px-6 py-5 text-base md:text-lg">
                 <p className="font-bold">{k}</p>
-                <p className="text-[var(--color-navy)]/85">{v}</p>
+                <p className="text-[var(--color-navy)]/90"><Rich text={v} here="/france-alternance" /></p>
               </div>
             ))}
           </div>
@@ -133,12 +135,12 @@ export default function FranceAlternancePage() {
 
       <section className="relative sec-sm border-b border-[var(--color-rule)]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-2xl md:text-3xl font-bold tracking-tight mb-6">Who this works for</h2>
+          <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6">Who this works for</h2>
           <ul className="space-y-3 max-w-3xl">
             {FRANCE_CONDITIONS.map((c) => (
-              <li key={c} className="flex gap-2.5 text-[var(--color-navy)]/90">
-                <CheckCircle size={17} aria-hidden="true" className="shrink-0 mt-0.5 text-[var(--color-axelis)]" />
-                <span>{c}</span>
+              <li key={c} className="flex gap-3 text-lg text-[var(--color-navy)]/90">
+                <CheckCircle size={22} aria-hidden="true" className="shrink-0 mt-1 text-[var(--color-axelis)]" />
+                <span><Rich text={c} here="/france-alternance" /></span>
               </li>
             ))}
           </ul>
@@ -152,7 +154,7 @@ export default function FranceAlternancePage() {
 
       <section id="fees" className="relative sec-sm scroll-mt-24 border-b border-[var(--color-rule)]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-2xl md:text-3xl font-bold tracking-tight mb-2">What Axelis charges</h2>
+          <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-2">What Axelis charges</h2>
           <p className="text-[var(--color-navy)]/85 max-w-3xl mb-6">
             No separate France price. Your charter depends on the school. The fee covers admission and
             the visa only: French law forbids charging an apprentice for an apprenticeship contract, and
@@ -195,12 +197,12 @@ export default function FranceAlternancePage() {
 
       <section id="faq" className="relative sec-sm scroll-mt-24">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-2xl md:text-3xl font-bold tracking-tight mb-6">Questions about alternance</h2>
+          <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6">Questions about alternance</h2>
           <div className="space-y-5">
             {FRANCE_FAQ.map((f) => (
               <div key={f.q}>
-                <h3 className="font-bold mb-1.5">{f.q}</h3>
-                <p className="text-[var(--color-navy)]/85 leading-relaxed">{f.a}</p>
+                <h3 className="text-xl font-bold mb-2">{f.q}</h3>
+                <p className="text-lg text-[var(--color-navy)]/85 leading-relaxed"><Rich text={f.a} here="/france-alternance" /></p>
               </div>
             ))}
           </div>
@@ -209,6 +211,7 @@ export default function FranceAlternancePage() {
           </Link>
         </div>
       </section>
+      <RelatedLinks here="/france-alternance" />
     </main>
   );
 }

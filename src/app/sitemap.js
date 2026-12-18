@@ -75,6 +75,7 @@ export default function sitemap() {
     ...CORE.map(([path, freq, priority, updatedOn]) => entry(path, freq, priority, updatedOn)),
     ...programs.map((p) => entry(`/certifications/${p.slug}`, 'weekly', 0.85)),
     ...GUIDE_SLUGS.map((slug) => entry(`/guide/${slug}`, 'monthly', 0.8)),
+    entry('/student-visa', 'monthly', 0.9, '2026-12-19'),
     ...VISA_SLUGS.map((c) => entry(`/student-visa/${c}`, 'monthly', 0.85, '2026-12-19')),
     ...SCHOLARSHIP_SLUGS.map((c) => entry(`/scholarships/${c}`, 'monthly', 0.85, '2026-12-19')),
     // The cost index: original priced data, so it carries the date it was
