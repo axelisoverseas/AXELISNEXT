@@ -6,6 +6,7 @@ import { OFFICE_SLUGS } from '../data/offices';
 import { CITY_SLUGS } from '../data/cityPages';
 import { ARTICLE_SLUGS } from '../data/answers';
 import { HINDI_SLUGS } from '../data/hindiAnswers';
+import { VISA_SLUGS, SCHOLARSHIP_SLUGS } from '../data/countryLanding';
 import { SITE_URL } from '@/lib/seo';
 
 // Every URL here must be indexable and self-canonical: no /portal (a demo
@@ -74,6 +75,8 @@ export default function sitemap() {
     ...CORE.map(([path, freq, priority, updatedOn]) => entry(path, freq, priority, updatedOn)),
     ...programs.map((p) => entry(`/certifications/${p.slug}`, 'weekly', 0.85)),
     ...GUIDE_SLUGS.map((slug) => entry(`/guide/${slug}`, 'monthly', 0.8)),
+    ...VISA_SLUGS.map((c) => entry(`/student-visa/${c}`, 'monthly', 0.85, '2026-12-19')),
+    ...SCHOLARSHIP_SLUGS.map((c) => entry(`/scholarships/${c}`, 'monthly', 0.85, '2026-12-19')),
     // The cost index: original priced data, so it carries the date it was
     // priced rather than inheriting a build date.
     entry('/cost-index', 'monthly', 0.9, '2026-07-20'),

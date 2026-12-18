@@ -246,7 +246,7 @@ export const servicePromises = [
       'Obtaining the blocking confirmation the mission requires',
     ],
     notIncluded: [
-      'The blocked amount itself, €13,092 for 2026. This is your money, held in your name, released to you monthly after you arrive',
+      'The blocked amount itself, €11,904 for 2026 (€992 a month) for a student visa. This is your money, held in your name, released to you monthly after you arrive',
       'The provider’s own setup and monthly maintenance fees',
       'Currency conversion and bank transfer charges',
     ],

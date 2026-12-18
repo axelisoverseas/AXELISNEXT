@@ -1,0 +1,130 @@
+{
+ "country": "ireland",
+ "checked": "2026-12-19",
+ "visa": {
+  "name": "Long-stay D study visa (Stamp 2)",
+  "application_fee": {
+   "value": "€60 single entry, €100 multiple entry",
+   "source": "https://www.educationinireland.com/en/plan-your-study-abroad/student-visas",
+   "quote": "A single journey visa costs €60"
+  },
+  "other_charges": [
+   {
+    "label": "IRP registration fee after arrival",
+    "value": "€300, by card",
+    "source": "https://www.educationinireland.com/en/plan-your-study-abroad/student-visas",
+    "quote": "Inclusion Fee: €300 (paid by credit/debit card) to register your permission in Ireland."
+   }
+  ],
+  "funds": [
+   {
+    "label": "Funds for initial stay",
+    "value": "€10,000",
+    "source": "https://www.educationinireland.com/en/plan-your-study-abroad/student-visas",
+    "quote": "Evidence that you have enough funds (€10,000) to maintain yourself for the initial part of your stay."
+   }
+  ],
+  "work_while_studying": {
+   "value": "20 hours a week in term time; up to 40 hours 1 June to 30 September and 15 December to 15 January",
+   "source": "https://www.educationinireland.com/en/living-in-ireland/while-you-re-in-ireland/working-in-ireland/",
+   "quote": "Part time (up to 20 hours) during term time"
+  },
+  "post_study_work": {
+   "value": "Stamp 1G graduate permission: 12 months, extendable by 12 more months under conditions (max 24); up to 40 hours a week",
+   "source": "https://www.educationinireland.com/en/living-in-ireland/while-you-re-in-ireland/working-in-ireland/",
+   "quote": "Graduates may work up to 40 hours per week for 12 months"
+  },
+  "language_test": {
+   "value": "Evidence of English ability unless the course is taught in English",
+   "source": "https://www.educationinireland.com/en/plan-your-study-abroad/student-visas",
+   "quote": "Evidence of English-language ability, unless the course is in English"
+  },
+  "documents": [
+   {
+    "item": "Letter of acceptance for a full-time course of at least 15 hours a week",
+    "source": "https://www.educationinireland.com/en/plan-your-study-abroad/student-visas"
+   },
+   {
+    "item": "Evidence of English ability unless course is in English",
+    "source": "https://www.educationinireland.com/en/plan-your-study-abroad/student-visas"
+   },
+   {
+    "item": "Proof course fees paid in full",
+    "source": "https://www.educationinireland.com/en/plan-your-study-abroad/student-visas"
+   },
+   {
+    "item": "Proof of €10,000 funds",
+    "source": "https://www.educationinireland.com/en/plan-your-study-abroad/student-visas"
+   },
+   {
+    "item": "Private medical insurance",
+    "source": "https://www.educationinireland.com/en/plan-your-study-abroad/student-visas"
+   },
+   {
+    "item": "Explanation of gaps in education",
+    "source": "https://www.educationinireland.com/en/plan-your-study-abroad/student-visas"
+   },
+   {
+    "item": "Confirmation of intent to return home",
+    "source": "https://www.educationinireland.com/en/plan-your-study-abroad/student-visas"
+   }
+  ],
+  "steps": [
+   "Get a place on a full-time course at a recognised Irish institution",
+   "Pay course fees and gather the documents",
+   "Apply for the long-stay D visa and pay the fee",
+   "After arrival, register for the Irish Residence Permit (IRP) and pay €300"
+  ],
+  "refusal_reasons": [],
+  "changes": []
+ },
+ "extra_visas": [],
+ "scholarships": [
+  {
+   "name": "Government of Ireland International Education Scholarship (GOI-IES)",
+   "provider": "Higher Education Authority (HEA)",
+   "level": [
+    "PG",
+    "PhD"
+   ],
+   "amount": "€10,000 stipend for one year, plus full fee waiver from the host institution (2026 call terms)",
+   "covers": "Stipend and tuition/registration waiver for one year of master's, PG diploma (NFQ 9) or PhD",
+   "eligibility": "Domicile outside EU/EEA, Switzerland and UK; offer from an eligible Irish HEI; not Russian or Belarusian",
+   "deadline": "2026 call closed 12 March 2026; 2027 call not yet announced",
+   "cycle": "2026/27 call shown (latest); 2027 call pending",
+   "url": "https://hea.ie/policy/internationalisation/goi-ies/",
+   "http": 200,
+   "quote": "Information on the 2027 call will be published on this webpage in due course."
+  }
+ ],
+ "visa_summary": "An Irish long-stay study visa costs €60 (single entry) or €100 (multiple entry), and after you arrive you pay €300 to register for your Irish Residence Permit. You need a full-time course, tuition paid in full, €10,000 for your first months and private medical insurance. You can work 20 hours a week in term and, after graduating, stay 12 months on Stamp 1G, extendable by 12 more if you qualify.",
+ "scholarship_summary": "",
+ "visa_faq": [
+  {
+   "q": "How much is the Ireland student visa fee from India?",
+   "a": "The long-stay D study visa costs €60 for a single journey and €100 for multiple journeys, per the Education in Ireland site. After arrival you pay €300 to register for the Irish Residence Permit."
+  },
+  {
+   "q": "How much money do I need to show for an Ireland student visa?",
+   "a": "You need to show €10,000 to maintain yourself for the initial part of your stay. You also need proof that your course fees are paid in full."
+  },
+  {
+   "q": "What documents do I need for the Ireland student visa?",
+   "a": "You need an acceptance letter for a full-time course, English ability proof, fee payment proof, €10,000 funds, private medical insurance, a gap explanation and proof you intend to return home."
+  },
+  {
+   "q": "Can I work while studying in Ireland?",
+   "a": "Yes, up to 20 hours a week in term time. You can work up to 40 hours from 1 June to 30 September and 15 December to 15 January."
+  },
+  {
+   "q": "Can I stay and work after my studies in Ireland?",
+   "a": "Graduates can get Stamp 1G for 12 months, extendable by a further 12 months under conditions, with up to 40 hours a week."
+  }
+ ],
+ "scholarship_faq": [
+  {
+   "q": "Is there a government scholarship for Indian students in Ireland?",
+   "a": "The Government of Ireland International Education Scholarship gives €10,000 plus a fee waiver for one year of master's or PhD study. The 2026 call closed on 12 March 2026 and the 2027 call has not been announced yet."
+  }
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "country": "usa",
+ "checked": "2026-12-19",
+ "visa": {
+  "name": "F-1 student visa (academic students; M-1 for vocational)",
+  "application_fee": {
+   "value": "USD 185 visa application fee, non-refundable",
+   "source": "https://ga.usembassy.gov/student-visas/",
+   "quote": "please pay the following nonrefundable visa application fees: $185 for Student (F-1 /M-1) and Exchange Visitor (J-1) visas."
+  },
+  "other_charges": [
+   {
+    "label": "SEVIS I-901 fee (F-1/M-1)",
+    "value": "USD 350, paid online before your interview",
+    "source": "https://www.ice.gov/sevis/i901",
+    "quote": "I-901 SEVIS Fee F or M visa applicants (full payment) | $350"
+   }
+  ],
+  "funds": [],
+  "processing_time": {
+   "value": null,
+   "source": "",
+   "quote": "Not verified: the official wait-time page (travel.state.gov) blocked automated access."
+  },
+  "work_while_studying": {
+   "value": "On-campus: up to 20 hours a week while school is in session, with DSO approval. Off-campus only after one full academic year and only in limited cases.",
+   "source": "https://studyinthestates.dhs.gov/students/work/working-in-the-united-states",
+   "quote": "you may not work more than 20 hours per week when school is in session."
+  },
+  "post_study_work": {
+   "value": "OPT is 12 months after the programme; STEM-degree holders can apply for a further 24-month STEM OPT extension. Unemployment cap 90 days on initial OPT, 150 days total with the extension.",
+   "source": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-extension-for-stem-students-stem-opt",
+   "quote": "may apply for a 24-month extension of their post-completion optional practical training (OPT)."
+  },
+  "language_test": {
+   "value": null,
+   "source": "",
+   "quote": "Not verified: no single US government English-test rule found on the official pages loaded; each school sets its own."
+  },
+  "documents": [
+   {
+    "item": "Form I-20 issued by the US school, shown at the visa interview",
+    "source": "https://is.usembassy.gov/study-exchange/"
+   },
+   {
+    "item": "SEVIS I-901 fee payment (needs the I-20)",
+    "source": "https://is.usembassy.gov/study-exchange/"
+   }
+  ],
+  "steps": [
+   "Get admitted and receive Form I-20 from the US school.",
+   "Pay the SEVIS I-901 fee.",
+   "Complete the DS-160 and pay the visa application (MRV) fee.",
+   "Book the interview at the US Embassy or Consulate in your country of residence or nationality.",
+   "Set all social media profiles to public before the interview and attend in person."
+  ],
+  "refusal_reasons": [],
+  "changes": [
+   {
+    "what": "F, M and J applicants must set all social media profiles to public for vetting.",
+    "effective": "Announced 18 June 2025",
+    "source": "https://www.state.gov/releases/office-of-the-spokesperson/2025/06/announcement-of-expanded-screening-and-vetting-for-visa-applicants"
+   },
+   {
+    "what": "Interview waiver narrowed; nearly all nonimmigrant applicants, including students, now generally need an in-person interview.",
+    "effective": "1 October 2025 (per US Embassy Costa Rica notice of the State Dept update)",
+    "source": "https://cr.usembassy.gov/interview-waiver-update-september-18-2025/"
+   }
+  ],
+  "extra_notes": [
+   {
+    "label": "Social media rule",
+    "value": "Applicants for F visas must adjust social media privacy settings to public or open.",
+    "source": "https://in.usembassy.gov/visas/",
+    "quote": "adjust the privacy setting on all social media accounts to “public” or “open”"
+   },
+   {
+    "label": "Interview location",
+    "value": "Apply at the US Embassy or Consulate in your country of residence or nationality.",
+    "source": "https://in.usembassy.gov/visas/",
+    "quote": "should schedule their visa interview appointments at the U.S. Embassy or Consulate in their country of residence or nationality."
+   },
+   {
+    "label": "Interview required",
+    "value": "Waiver now limited; most applicants need an in-person interview.",
+    "source": "https://cr.usembassy.gov/interview-waiver-update-september-18-2025/",
+    "quote": "will generally require an in-person interview with a consular officer except"
+   },
+   {
+    "label": "Fee non-refundable",
+    "value": "Visa application fees cannot be refunded or transferred.",
+    "source": "https://in.usembassy.gov/visas/",
+    "quote": "Visa application fees are non-refundable and non-transferable."
+   }
+  ]
+ },
+ "extra_visas": [],
+ "scholarships": [
+  {
+   "name": "Fulbright-Nehru Doctoral Research Fellowships",
+   "provider": "USIEF (United States-India Educational Foundation)",
+   "level": [
+    "PhD"
+   ],
+   "amount": "Monthly stipend (figure not published on page)",
+   "covers": "J-1 visa support, monthly stipend, accident and sickness insurance; 6 to 9 months of research in the US",
+   "eligibility": "PhD registered at an Indian institution on or before 1 Nov 2025",
+   "deadline": "1 July 2026 (closed)",
+   "cycle": "2027-28 (latest cycle shown; closed)",
+   "url": "https://usief.org.in/fulbright-fellowships/fellowships-for-indian-citizen/fulbright-nehru-doctoral-research-fellowships/",
+   "http": 200,
+   "quote": "Applicant must be registered for Ph.D. at an Indian institution on or before November 1, 2025."
+  },
+  {
+   "name": "Hubert H. Humphrey Fellowship",
+   "provider": "USIEF / US Department of State",
+   "level": [
+    "PG"
+   ],
+   "amount": "Not stated as a figure",
+   "covers": "Tuition and fees, monthly maintenance allowance, travel, insurance; non-degree mid-career programme starting Aug 2027",
+   "eligibility": "At least five years full-time professional experience; bachelor's degree; public service record",
+   "deadline": "9 July 2026 (closed)",
+   "cycle": "2027-28 (closed)",
+   "url": "https://usief.org.in/fulbright-fellowships/fellowships-for-indian-citizen/hubert-h-humphrey-fellowship-program/",
+   "http": 200,
+   "quote": "Must have at least five years of full-time professional experience prior to August 2026."
+  },
+  {
+   "name": "AAUW International Fellowships",
+   "provider": "American Association of University Women",
+   "level": [
+    "PG",
+    "PhD"
+   ],
+   "amount": "USD 20,000 (master's) / USD 25,000 (doctorate)",
+   "covers": "Stipend for first master's or doctoral study in a STEM field",
+   "eligibility": "Women who are non-US citizens, STEM programme, full-time, minimum 3.5 GPA on 4.0",
+   "deadline": "17 September 2026, 5:00 pm ET (closed)",
+   "cycle": "2027-28 (closed)",
+   "url": "https://www.aauw.org/resources/programs/fellowships-grants/aauw-international-fellowships/",
+   "http": "200 via fetch tool (plain curl got 403)",
+   "quote": "carry a stipend of $20,000 for a master’s degree and $25,000 for a doctorate degree."
+  },
+  {
+   "name": "J N Tata Endowment loan scholarship",
+   "provider": "J N Tata Endowment",
+   "level": [
+    "PG",
+    "PhD"
+   ],
+   "amount": "Amount not verified on the pages loaded",
+   "covers": "Loan scholarship for higher studies overseas (not US-specific)",
+   "eligibility": "Indian citizen, not older than 45 on 30 June 2026, at least 60% in earlier studies",
+   "deadline": "5 Jan to 29 March 2026 (closed); next window not published",
+   "cycle": "Fall 2026 to Spring 2027 programmes (latest shown)",
+   "url": "https://jntataendowment.org/",
+   "http": 200,
+   "quote": "Candidates should be Indian citizen."
+  },
+  {
+   "name": "Knight-Hennessy Scholars (single university: Stanford)",
+   "provider": "Stanford University",
+   "level": [
+    "PG",
+    "PhD"
+   ],
+   "amount": "Funding amount not verified on the page loaded",
+   "covers": "Graduate study at Stanford with leadership programme",
+   "eligibility": "Graduate applicants worldwide; also needs a Stanford degree-programme application",
+   "deadline": "6 Oct 2026, 1:00 pm PT (closed); 2028 cohort opens summer 2027",
+   "cycle": "2027 cohort (closed)",
+   "url": "https://knight-hennessy.stanford.edu/admission/preparing-your-applications/application-deadlines",
+   "http": 200,
+   "quote": "The Knight-Hennessy Scholars application deadline is October 6, 2026, 1:00pm Pacific Time."
+  }
+ ],
+ "visa_summary": "A US F-1 student visa costs USD 185 (the visa application fee), plus the USD 350 SEVIS I-901 fee you pay before your interview. Since October 2025 nearly every student needs an in-person interview, and since June 2025 F, M and J applicants must set their social media profiles to public. On campus you can work up to 20 hours a week; after graduating, OPT gives 12 months of work, plus 24 more for STEM degrees.",
+ "scholarship_summary": "",
+ "visa_faq": [
+  {
+   "q": "How much does a US student visa cost for Indian students?",
+   "a": "The visa application fee is USD 185, and the SEVIS I-901 fee is USD 350, so USD 535 in total before any other charge. We could not confirm an official rupee figure, so check the US Embassy India payment page on the day you pay."
+  },
+  {
+   "q": "Do I need to set my social media to public for a US student visa?",
+   "a": "Yes. The State Department said in June 2025 that F, M and J applicants must set their social media profiles to public, and the US Embassy India visa page repeats it."
+  },
+  {
+   "q": "Can I get a US student visa without an interview?",
+   "a": "Almost never. Since 1 October 2025 nearly all nonimmigrant applicants, including students, generally need an in-person interview. Apply at the US Embassy or Consulate in your country of residence or nationality."
+  },
+  {
+   "q": "Can an international student work in the USA?",
+   "a": "On campus you can work up to 20 hours a week while classes are running. Off-campus work is only allowed after one full academic year and in limited cases."
+  },
+  {
+   "q": "How long can I work after a US degree?",
+   "a": "OPT gives 12 months after your programme. If your degree is in a STEM field you can apply for a further 24-month STEM OPT extension."
+  },
+  {
+   "q": "Is there a visa integrity fee for US student visas?",
+   "a": "A visa integrity fee was written into US law in 2025. As of 19 December 2026 we could not confirm on an official page whether US posts in India are collecting it, so check the US Embassy India visa page before you pay."
+  }
+ ],
+ "scholarship_faq": []
+}

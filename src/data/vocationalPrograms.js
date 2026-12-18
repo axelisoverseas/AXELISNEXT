@@ -77,10 +77,10 @@ export const thirdPartyCosts = [
   },
   {
     item: 'Blocked account (Sperrkonto)',
-    amount: '€13,092 for 2026',
+    amount: '€13,092 (€1,091 a month) on an Opportunity Card',
     payableTo: 'Fintiba, Expatrio or your chosen provider',
     note:
-      'This is YOUR money, not a fee. It is held in your name and released to you monthly after you arrive in Germany. Providers charge a small setup and monthly maintenance fee on top. Ausbildung candidates who are paid a training wage may need a reduced amount or none at all, depending on the contract.',
+      'This is YOUR money, not a fee. It is held in your name and released to you monthly after you arrive in Germany. Providers charge a small setup and monthly maintenance fee on top. For the Ausbildung visa itself, the German mission’s checklist sets no fixed blocked amount: the signed training contract and health insurance are the proof.',
     required: false,
     isDeposit: true,
   },
