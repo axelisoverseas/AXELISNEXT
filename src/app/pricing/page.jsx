@@ -136,7 +136,48 @@ export default function PricingPage() {
             <h2 className="text-2xl md:text-3xl font-bold tracking-tight text-balance mb-2">{g.title}</h2>
             <p className="text-[var(--color-navy)]/85 max-w-3xl mb-6">{g.intro}</p>
 
-            <div className="overflow-x-auto rounded-2xl border-2 border-[var(--color-rule)] bg-white">
+            {/* Phones: one card per row, so the pay link is never off-screen. */}
+            <ul className="md:hidden space-y-3">
+              {g.rows.map((r) => (
+                <li key={r.id} className="rounded-2xl border-2 border-[var(--color-rule)] bg-white p-4">
+                  <div className="flex items-baseline justify-between gap-3">
+                    <Link href={r.page} className="font-bold hover:text-[var(--color-axelis)]">
+                      {r.name}
+                    </Link>
+                    <span className="text-right whitespace-nowrap">
+                      <span className="font-bold tabular-nums text-[var(--color-axelis)]">{r.priceText}</span>
+                      {r.gst && <span className="block text-xs text-[var(--color-dim)]">{r.gst}</span>}
+                    </span>
+                  </div>
+                  {r.later && <p className="mt-2 text-sm text-[var(--color-navy)]/85">{r.later}</p>}
+                  {r.refund && <p className="mt-1 text-xs text-[var(--color-dim)]">{r.refund}</p>}
+                  {r.disclosure && (
+                    <details className="mt-2">
+                      <summary className="text-xs text-[var(--color-axelis)] cursor-pointer">Read before paying</summary>
+                      <p className="mt-2 text-xs text-[var(--color-navy)]/85 leading-relaxed">{r.disclosure}</p>
+                    </details>
+                  )}
+                  <div className="mt-3">
+                    {r.payUrl ? (
+                      <a
+                        href={r.payUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 font-semibold text-[var(--color-axelis)]"
+                      >
+                        Pay on Cashfree <ExternalLink size={13} aria-hidden="true" />
+                      </a>
+                    ) : (
+                      <Link href={r.page} className="inline-flex items-center gap-1.5 font-semibold">
+                        {r.price === 0 ? 'Start' : 'Details'} <ArrowRight size={13} aria-hidden="true" />
+                      </Link>
+                    )}
+                  </div>
+                </li>
+              ))}
+            </ul>
+
+            <div className="hidden md:block overflow-x-auto rounded-2xl border-2 border-[var(--color-rule)] bg-white">
               <table className="w-full text-sm">
                 <thead>
                   <tr className="text-left text-xs uppercase tracking-wider text-[var(--color-dim)] border-b border-[var(--color-rule)]">
