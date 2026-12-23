@@ -71,8 +71,8 @@ export function Reveal({ children, delay = 0, className = '' }) {
   return <div ref={ref} className={className}>{children}</div>;
 }
 
-/** Four steps as full-screen slides, driven by scroll or by the step buttons. */
-export function RouteStory({ steps }) {
+/** Steps as full-screen slides, driven by scroll or by the step buttons. The France page uses the defaults. */
+export function RouteStory({ steps, id = 'route', title = 'How the route works', height }) {
   const ref = useRef(null);
   const [now, setNow] = useState(0);
   const track = () => ref.current.offsetHeight - window.innerHeight;
@@ -86,11 +86,11 @@ export function RouteStory({ steps }) {
     window.scrollTo({ top: top + track() * ((i + 0.5) / steps.length), behavior: 'smooth' });
   };
   return (
-    <section id="route" ref={ref} aria-labelledby="route-h" className={`relative bg-white ${s.route}`}>
+    <section id={id} ref={ref} aria-labelledby={`${id}-h`} className={`relative bg-white ${s.route}`} style={height ? { '--route-h': height, '--step-min': '56px' } : undefined}>
       <div className={`${s.stage}`}>
         <div className={s.stageInner}>
           <div className={`${s.stageHead} mb-8`}>
-            <h2 id="route-h" className="text-3xl md:text-4xl font-black tracking-tight">How the route works</h2>
+            <h2 id={`${id}-h`} className="text-3xl md:text-4xl font-black tracking-tight">{title}</h2>
           </div>
           <ol className={s.steps}>
             {steps.map((st, i) => (
@@ -169,31 +169,41 @@ const QUESTIONS = [
   { q: 'Can you fund year 2 as well, if no employer signs you?', no: 'No one can promise a contract, so year 2 needs a backup budget or a loan.' },
 ];
 
-/** Five yes/no questions. Nothing is stored or sent. */
-export function FitCheck() {
+const FRANCE_FIT = {
+  match: 'You match the main conditions',
+  stop: 'Alternance does not fit yet',
+  gaps: 'Possible, with gaps to close',
+  ok: 'The employer and the school still decide. On the call we look at programmes that accept apprentices in year 2.',
+  note: null,
+  href: '/bookings',
+  cta: 'Book a free France call',
+};
+
+/** Yes/no questions. Nothing is stored or sent. The France page uses the defaults. */
+export function FitCheck({ questions = QUESTIONS, text = FRANCE_FIT }) {
   const [answers, setAnswers] = useState([]);
   const head = useRef(null);
   const moved = useRef(false);
   const n = answers.length;
-  const done = n === QUESTIONS.length;
+  const done = n === questions.length;
   useEffect(() => { if (moved.current) head.current?.focus({ preventScroll: true }); }, [n]);
   const set = (next) => { moved.current = true; setAnswers(next); };
-  const gaps = QUESTIONS.filter((_, i) => answers[i] === false);
+  const gaps = questions.filter((_, i) => answers[i] === false);
   const verdict = gaps.length === 0
-    ? 'You match the main conditions'
-    : gaps.some((g) => g.stop) ? 'Alternance does not fit yet' : 'Possible, with gaps to close';
+    ? text.match
+    : gaps.some((g) => g.stop) ? text.stop : text.gaps;
   return (
     <div className="rounded-3xl border-2 border-[var(--color-rule)] bg-white p-6 md:p-8 min-h-[22rem] flex flex-col">
       <div className="flex gap-1.5" aria-hidden="true">
-        {QUESTIONS.map((x, i) => <span key={x.q} className={`h-1.5 flex-1 rounded-full transition-colors duration-300 ${i < n ? 'bg-[var(--color-axelis)]' : 'bg-[var(--color-rule)]'}`} />)}
+        {questions.map((x, i) => <span key={x.q} className={`h-1.5 flex-1 rounded-full transition-colors duration-300 ${i < n ? 'bg-[var(--color-axelis)]' : 'bg-[var(--color-rule)]'}`} />)}
       </div>
       {!done ? (
         <div key={n} className={`${s.q} flex flex-1 flex-col`}>
           <div className="mt-4 flex min-h-11 items-center justify-between">
-            <p className="text-base font-bold text-[var(--color-dim)]">Question {n + 1} of {QUESTIONS.length}</p>
+            <p className="text-base font-bold text-[var(--color-dim)]">Question {n + 1} of {questions.length}</p>
             {n > 0 && <button type="button" onClick={() => set(answers.slice(0, -1))} className={`min-h-11 px-2 text-base font-bold text-[var(--color-axelis)] hover:underline cursor-pointer ${FOCUS}`}>Back</button>}
           </div>
-          <h3 ref={head} tabIndex={-1} className="mt-2 text-2xl md:text-3xl font-black tracking-tight leading-snug text-balance outline-none">{QUESTIONS[n].q}</h3>
+          <h3 ref={head} tabIndex={-1} className="mt-2 text-2xl md:text-3xl font-black tracking-tight leading-snug text-balance outline-none">{questions[n].q}</h3>
           <div className="mt-auto pt-8 grid grid-cols-2 gap-3">
             <button type="button" onClick={() => set([...answers, true])} className={`btn btn-primary btn-lg justify-center cursor-pointer ${FOCUS}`}><Check size={20} aria-hidden="true" /> Yes</button>
             <button type="button" onClick={() => set([...answers, false])} className={`btn btn-secondary btn-lg justify-center cursor-pointer ${FOCUS}`}><X size={20} aria-hidden="true" /> No</button>
@@ -203,10 +213,11 @@ export function FitCheck() {
         <div className={`${s.q} flex flex-1 flex-col`}>
           <h3 ref={head} tabIndex={-1} className="mt-6 text-2xl md:text-3xl font-black tracking-tight leading-snug outline-none">{verdict}</h3>
           {gaps.length === 0
-            ? <p className="mt-3 text-lg leading-relaxed text-[var(--color-navy)]/90">The employer and the school still decide. On the call we look at programmes that accept apprentices in year 2.</p>
+            ? <p className="mt-3 text-lg leading-relaxed text-[var(--color-navy)]/90">{text.ok}</p>
             : <ul className="mt-4 space-y-3">{gaps.map((g) => <li key={g.q} className="rounded-xl bg-[var(--color-tint)] px-4 py-3 text-base md:text-lg leading-relaxed">{g.no}</li>)}</ul>}
+          {text.note && <p className="mt-4 text-base leading-relaxed text-[var(--color-dim)]">{text.note}</p>}
           <div className="mt-auto pt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
-            <Link href="/bookings" className={`btn btn-primary btn-lg ${FOCUS}`}>Book a free France call <ArrowRight size={18} aria-hidden="true" /></Link>
+            <Link href={text.href} className={`btn btn-primary btn-lg ${FOCUS}`}>{text.cta} <ArrowRight size={18} aria-hidden="true" /></Link>
             <button type="button" onClick={() => set([])} className={`inline-flex min-h-11 items-center gap-2 font-bold text-[var(--color-axelis)] hover:underline cursor-pointer ${FOCUS}`}><RotateCcw size={17} aria-hidden="true" /> Start again</button>
           </div>
         </div>

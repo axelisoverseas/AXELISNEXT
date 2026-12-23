@@ -147,3 +147,24 @@ export const PHDPAYS_FAQ = [
     a: 'Many students need 8 to 12 months from the first check to travel. Some scholarships open only once a year.',
   },
 ];
+
+// The self-check on the page. Same conditions as PHDPAYS_FIT, asked one at a
+// time. It is not the PhD Fit Audit, and it must never read like a promise.
+export const PHDPAYS_FIT_QUESTIONS = [
+  { q: 'Do you have a master’s degree, or a written date for your result?', no: 'Most salaried posts in Europe ask for a master’s. With a bachelor’s, a university has to confirm in writing that it takes yours.', stop: true },
+  { q: 'Have you done a thesis, or lab, field or project work?', no: 'Supervisors look for research work first. Add one project you can show before you apply.' },
+  { q: 'Do you have a topic, or a clear area you want to work in?', no: 'Pick one area and read recent papers in it. Your list of posts depends on it.' },
+  { q: 'Is your English test taken or booked?', no: 'Book the test before you start, so your score is ready when a post opens.' },
+  { q: 'Can you give it about 8 hours a week?', no: 'You write your own proposal and send your own emails, so start when you have the time.' },
+  { q: 'Will you write your own proposal?', no: 'We comment on your proposal and correct it, but we never write it. You have to defend it in the interview.', stop: true },
+];
+
+export const PHDPAYS_FIT_TEXT = {
+  match: 'You look ready for a proper check',
+  stop: 'Not yet',
+  gaps: 'Possible, with gaps to close',
+  ok: 'Your answers match the basic conditions. The next step is the PhD Fit Audit, where two people score your file.',
+  note: 'This is a quick self-check. Nothing you tap is saved, and it does not tell you whether a university will accept you.',
+  href: '/bookings',
+  cta: 'Book a free call',
+};
