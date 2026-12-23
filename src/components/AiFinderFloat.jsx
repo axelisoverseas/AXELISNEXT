@@ -42,13 +42,16 @@ export default function AiFinderFloat({ audience = "student", bottom = 24 }) {
   const c = COPY[audience] || COPY.student;
 
   // One nudge per visit, a few seconds in; never again once closed or used.
+  // Not on /phdpays: it would cover the self-check, and it shortlists taught courses. The button stays.
+  const quiet = pathname === "/phdpays";
   useEffect(() => {
     let t;
+    if (quiet) return undefined;
     try {
       if (!sessionStorage.getItem("axiHello")) t = setTimeout(() => setHello(true), 5000);
     } catch (e) {}
     return () => clearTimeout(t);
-  }, []);
+  }, [quiet]);
   function dismissHello() {
     setHello(false);
     try { sessionStorage.setItem("axiHello", "1"); } catch (e) {}
@@ -103,7 +106,7 @@ export default function AiFinderFloat({ audience = "student", bottom = 24 }) {
         </div>
       )}
 
-      {hello && !open && (
+      {hello && !quiet && !open && (
         <div
           style={{
             position: "fixed", right: 24, bottom: bottom + 70, zIndex: 60, maxWidth: 270,

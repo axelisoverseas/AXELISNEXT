@@ -44,7 +44,7 @@
   .step { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: center; }
 }
 @media (min-width: 1024px) and (min-height: 600px) and (prefers-reduced-motion: no-preference) and (scripting: enabled) {
-  .route { height: 380vh; }
+  .route { height: var(--route-h, 380vh); }
   .stage { position: sticky; top: 0; height: 100vh; overflow: hidden; padding: 0; }
   .stageInner { max-width: none; padding: 0; }
   .steps { position: absolute; inset: 0; display: block; }
@@ -58,11 +58,14 @@
   .on .copy { opacity: 1; transform: translateY(-50%); transition: opacity .45s ease-out .2s, transform .45s ease-out .2s; }
   .stageHead { position: absolute; z-index: 2; top: clamp(1.5rem, 6vh, 4rem); left: max(2rem, calc(50vw - 576px + 2rem)); width: 40vw; }
   .stepper { position: absolute; z-index: 2; bottom: clamp(1.5rem, 7vh, 4.5rem); left: max(2rem, calc(50vw - 576px + 2rem)); display: flex; gap: .5rem; }
-  .stepper button { min-width: 76px; min-height: 44px; display: grid; align-content: center; gap: 8px; text-align: left; font-size: 14px; font-weight: 700; color: var(--color-dim); cursor: pointer; }
+  .stepper button { min-width: var(--step-min, 76px); min-height: 44px; display: grid; align-content: center; gap: 8px; text-align: left; font-size: 14px; font-weight: 700; color: var(--color-dim); cursor: pointer; }
   .stepper button::before { content: ''; height: 4px; border-radius: 4px; background: var(--color-rule); transition: background-color .3s; }
   .stepper button[aria-current] { color: var(--color-navy); }
   .stepper button[data-done]::before { background: var(--color-axelis); }
 }
+
+/* Below this width the Follow us button sits where the step buttons end, so lift them clear of it. */
+@media (min-width: 1024px) and (max-width: 1279px) { .stepper { bottom: 5.25rem; } }
 
 /* Year 2 pay */
 .bar { height: 14px; border-radius: 999px; background: rgba(255, 255, 255, .16); overflow: hidden; }
