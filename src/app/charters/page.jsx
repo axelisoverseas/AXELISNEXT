@@ -1,4 +1,5 @@
 import React from 'react';
+import PageHero from '@/components/PageHero';
 import Link from 'next/link';
 import { ArrowRight, Check, X, FileText, Scale, Undo2 } from 'lucide-react';
 
@@ -57,19 +58,20 @@ export default function ChartersPage() {
   return (
     <div className="bg-white">
       {/* ---------- Hero ---------- */}
-      <section className="sec-lg border-b border-[var(--color-rule)] bg-gradient-to-b from-[var(--color-tint)] to-white">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <p className="label">Student plans</p>
-          <h1 className="mt-3 text-3xl font-bold tracking-tight text-[var(--color-navy)] sm:text-4xl text-balance">
+      <PageHero photo="/photos/photo-1455390582262-044cdead277a-1600.jpg" at="50% 60%">
+          <p className="label text-[#9EC0FF] mb-4">Student plans</p>
+          <h1 className="text-4xl md:text-5xl xl:text-6xl font-extrabold text-white tracking-tight text-balance mb-6">
             Every promise, in writing, before you pay.
           </h1>
-          <p className="mt-5 leading-relaxed text-[var(--color-dim)] measure">
+          <p className="text-lg leading-relaxed text-white/90">
             Three plans. For each one: what we do for you, what you pay and when, exactly when
             your money comes back, and when it does not. This is the same agreement you accept
             at checkout, written so you can read it in five minutes.
           </p>
-
-          <div className="mt-10 grid gap-5 md:grid-cols-3">
+      </PageHero>
+      <section className="border-b border-[var(--color-rule)] bg-[var(--color-tint)] py-12">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div className="grid gap-5 md:grid-cols-3">
             {PLANS.map((p) => (
               <div
                 key={p.key}

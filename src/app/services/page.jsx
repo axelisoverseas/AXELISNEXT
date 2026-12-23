@@ -1,4 +1,6 @@
 import React from 'react';
+import PageHero from '@/components/PageHero';
+import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, CheckCircle, Info } from 'lucide-react';
 import { serviceGroups, servicesPromise } from '../../data/studentServices';
@@ -7,6 +9,12 @@ import TrustBand from '../../components/TrustBand';
 import ServiceCheckout from '../../components/ServiceCheckout';
 import DocumentUpload from '../../components/DocumentUpload';
 import { GST_NOTE } from '../../data/cashfreeLinks';
+
+const GROUP_PHOTOS = {
+  documents: '/photos/photo-1450101499163-c8848c66ca85-1600.jpg',
+  visa: '/photos/phdpays/go.jpg',
+  language: '/photos/photo-1606326608606-aa0b62935f2b-1600.jpg',
+};
 
 export const metadata = {
   title: 'Apostille, Translation & Visa Filing Services',
@@ -20,21 +28,19 @@ export default function ServicesPage() {
   return (
     <main className="min-h-screen text-[var(--color-navy)]">
       {/* HERO */}
- <section className="relative pt-28 lg:pt-32 pb-14 overflow-hidden border-b border-[var(--color-rule)]">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <p className="text-sm font-semibold uppercase tracking-wider text-[var(--color-axelis)] mb-4">
+ <PageHero photo="/photos/photo-1522202176988-66273c2fd55f-1600.jpg" at="50% 40%">
+          <p className="text-sm font-semibold uppercase tracking-wider text-[var(--color-axelis-light,#9EC0FF)] mb-4">
             Student Services
           </p>
-          <h1 className="text-4xl md:text-6xl font-extrabold text-[var(--color-navy)] tracking-tight text-balance mb-6 max-w-4xl">
+          <h1 className="text-4xl md:text-5xl xl:text-6xl font-extrabold text-white tracking-tight text-balance mb-6">
             The pieces, without the whole programme.
           </h1>
-          <p className="text-lg md:text-xl text-[var(--color-navy)]/90 leading-relaxed max-w-3xl">
+          <p className="text-lg md:text-xl text-white/90 leading-relaxed max-w-3xl">
             Everything here runs inside our charters, and every one of them can be bought on its
             own. If you only need documents apostilled, or only need German to A2, you do not have
             to enrol in anything.
           </p>
-        </div>
-      </section>
+      </PageHero>
 
       {/* PROMISE */}
  <section className="relative py-10 border-b border-[var(--color-rule)]">
@@ -54,10 +60,19 @@ export default function ServicesPage() {
       {serviceGroups.map((g) => (
  <section key={g.id} id={g.id} className="relative sec-sm scroll-mt-24 border-b border-[var(--color-rule)]">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 className="text-2xl md:text-3xl font-bold text-[var(--color-navy)] tracking-tight text-balance mb-2">
-              {g.title}
-            </h2>
-            <p className="text-[var(--color-navy)]/85 max-w-3xl mb-8">{g.intro}</p>
+            <div className="mb-8 grid gap-6 md:grid-cols-[1fr_20rem] md:items-center">
+              <div>
+                <h2 className="text-2xl md:text-4xl font-bold text-[var(--color-navy)] tracking-tight text-balance mb-3">
+                  {g.title}
+                </h2>
+                <p className="text-lg text-[var(--color-navy)]/85">{g.intro}</p>
+              </div>
+              {GROUP_PHOTOS[g.id] && (
+                <div className="relative aspect-[16/9] overflow-hidden rounded-2xl">
+                  <Image src={GROUP_PHOTOS[g.id]} alt="" fill sizes="(min-width: 768px) 320px, 100vw" className="object-cover" />
+                </div>
+              )}
+            </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 items-start">
               {g.services.map((s) => (

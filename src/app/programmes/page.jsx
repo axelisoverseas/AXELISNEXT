@@ -1,4 +1,5 @@
 import React from 'react';
+import PageHero from '@/components/PageHero';
 import Link from 'next/link';
 import {
   ArrowRight, Clock, Users, GraduationCap, FileCheck,
@@ -99,25 +100,17 @@ export default function ProgrammesPage() {
   return (
     <div className="min-h-screen bg-white">
       {/* Hero */}
-      <section className="sec-lg border-b border-[var(--color-rule)] bg-gradient-to-b from-[var(--color-tint)] to-white">
-        <div className="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
-          <img
-            src="/brand/axelis-mark-navy.svg"
-            alt="Axelis Overseas"
-            width={48}
-            height={48}
-            className="mx-auto mb-6 h-12 w-auto"
-          />
-          <p className="label">Skill programmes</p>
-          <h1 className="mt-3 text-4xl font-extrabold leading-[1.06] tracking-tight text-[var(--color-navy)] sm:text-5xl lg:text-6xl">
+      <PageHero photo="/photos/photo-1552664730-d307ca884978-1600.jpg" at="40% 50%">
+          <p className="label text-[#9EC0FF] mb-4">Skill programmes</p>
+          <h1 className="text-4xl md:text-5xl xl:text-6xl font-extrabold text-white tracking-tight text-balance mb-6">
             Taught programmes, assessed and certified.
           </h1>
-          <p className="measure mx-auto mt-5 text-lg leading-relaxed text-[var(--color-dim)]">
+          <p className="text-lg leading-relaxed text-white/90">
             {SKILL_PROGRAMMES.length} programmes with a published curriculum, countable contact hours,
             an assessment against stated criteria, and a certificate with an ID anyone can
             check. Fees and refund terms are published before you pay.
           </p>
-          <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Link href="#programmes" className="btn btn-primary btn-lg">
               See all {SKILL_PROGRAMMES.length} programmes
               <ArrowRight size={18} aria-hidden="true" />
@@ -126,8 +119,7 @@ export default function ProgrammesPage() {
               Information for lenders
             </Link>
           </div>
-        </div>
-      </section>
+      </PageHero>
 
       {/* What makes these financeable */}
       <section className="sec">
