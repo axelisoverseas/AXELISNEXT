@@ -22,6 +22,9 @@
  *    Executive MBA application coaching, PhD & Fellowship applications, and
  *    our Global Career Launch programme"
  *
+ * The PhD & Fellowship programme was retired in December 2026, when PhDPays
+ * (/phdpays) replaced it. Four families remain.
+ *
  * Nothing here invents a new product. Each one is the same programme,
  * described by the attributes a credit team actually assesses. Where a field
  * is not yet true, it is marked `verified: false` and it does not render as a
@@ -86,7 +89,7 @@ export const EMPANELMENT_CHECKLIST = [
 ];
 
 /**
- * The five families, restated as programmes.
+ * The four families, restated as programmes.
  *
  * `financeable` records WHY each one reads as a course rather than a service,
  * because that sentence is the one a credit officer needs.
@@ -133,7 +136,7 @@ export const SKILL_PROGRAMMES = [
     external:
       'Students sit the Goethe-Institut, TestDaF or DELF/DALF examination independently. Axelis prepares for those examinations and does not issue them.',
     financeable:
-      'The strongest of the five by some distance. CEFR is an international framework, 480 contact hours are countable and verifiable against a timetable, the faculty is named, and the assessment maps to third-party examinations. No reasonable reading calls this a consultancy fee.',
+      'The strongest of the four by some distance. CEFR is an international framework, 480 contact hours are countable and verifiable against a timetable, the faculty is named, and the assessment maps to third-party examinations. No reasonable reading calls this a consultancy fee.',
     fee: 180000,
     feeNote: 'GST-inclusive. Taxable value \u20b91,52,542.37 plus CGST \u20b913,728.82 and SGST \u20b913,728.82.',
     feeSource: 'Set at \u20b91,80,000 inclusive of 18% GST, which is \u20b9375 per contact hour across 480 hours.',
@@ -178,34 +181,12 @@ export const SKILL_PROGRAMMES = [
     credential: 'Axelis Certificate of Completion, awarded on assessment',
     external: null,
     financeable:
-      'Fixed duration, evening cohort, assessed deliverables, and a professional-development audience. Structurally the closest of the five to the test-prep and professional-course merchants Bajaj already finances.',
+      'Fixed duration, evening cohort, assessed deliverables, and a professional-development audience. Structurally the closest of the four to the test-prep and professional-course merchants Bajaj already finances.',
     fee: 125000,
     feeSource: 'Priced from Executive MBA Application Coaching in the existing catalogue',
     icon: 'Briefcase',
     treatment: 'tinted',
     priority: 3,
-  },
-  {
-    slug: 'phd-fellowship-applications',
-    family: 'PhD & Fellowship applications',
-    title: 'Research Proposal and Fellowship Applications',
-    strapline: 'Research writing, supervisor outreach and funded-place applications.',
-    level: 'Master’s graduates and early researchers',
-    weeks: 16,
-    contactHours: 56,
-    mode: 'Live online cohort with supervised research-writing sessions',
-    cohortSize: 'Capped at 10',
-    assessment: 'A full research proposal, a literature positioning note and a supervisor outreach portfolio, marked against academic criteria.',
-    outcome: 'A submittable research proposal and a funding application set for DAAD, Erasmus Mundus, Chevening, Fulbright-Nehru or Vanier.',
-    credential: 'Axelis Certificate of Completion, awarded on proposal assessment',
-    external: null,
-    financeable:
-      'Academic research-writing training with a substantial assessed output. The proposal is the student’s own work, produced under supervision.',
-    fee: 110000,
-    feeSource: 'Priced from the PhD & Research Proposal Certificate in the existing catalogue',
-    icon: 'Microscope',
-    treatment: 'outline',
-    priority: 4,
   },
   {
     slug: 'global-career-launch',
@@ -227,7 +208,7 @@ export const SKILL_PROGRAMMES = [
     feeSource: 'Unchanged from the listed Global Career Launch programme',
     icon: 'Plane',
     treatment: 'tinted',
-    priority: 5,
+    priority: 4,
   },
 ];
 

@@ -4,12 +4,11 @@ const priceRange = `${formatINR(catalogueStats.priceFloor)} to ${formatINR(catal
 
 export const metadata = {
   title: 'Certification Programmes, Refund-Backed, EMI',
-  description: `Axelis end-to-end certification programmes, ${priceRange}, concierge tiers carrying a written refund commitment. Application coaching, language certification, Executive MBA prep, PhD and fellowship applications, and Global Career Launch. EMI available.`,
+  description: `Axelis end-to-end certification programmes, ${priceRange}, concierge tiers carrying a written refund commitment. Application coaching, language certification, Executive MBA prep and Global Career Launch. EMI available.`,
   keywords: [
     'study abroad certification', 'application coaching certificate',
     'German CEFR B1 course India', 'French CEFR B1 course India',
-    'Executive MBA application coaching', 'PhD application coaching India',
-    'fellowship application support', 'SOP writing course',
+    'Executive MBA application coaching', 'SOP writing course',
     'student visa interview coaching', 'study abroad course EMI',
     'Axelis certifications', 'overseas education certification programmes',
   ],
@@ -25,7 +24,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Axelis Certification Programmes. Concierge Tiers Refund-Backed',
-    description: `Application coaching, languages to CEFR B1, Executive MBA and PhD support. ${priceRange}. EMI available.`,
+    description: `Application coaching, languages to CEFR B1 and Executive MBA support. ${priceRange}. EMI available.`,
   },
 };
 

@@ -84,7 +84,7 @@ export const TIERS = [
 // ---------------------------------------------------------------------------
 // The catalogue.
 //
-// [RULING 12] Every programme under ₹2,00,000 is off the catalogue. The three
+// [RULING 12] Every programme under ₹2,00,000 is off the catalogue. The two
 // Concierge programmes are all that is listed: they are what appears in the
 // tile grid, the tier sections, the sitemap, `catalogueStats` and the
 // Cancellation & Refund Policy's Section 1.
@@ -97,6 +97,10 @@ export const TIERS = [
 // To relist one: move its object from `unlistedPrograms` into `programs`.
 // To hard-delete instead: drop `unlistedPrograms` entirely and add a redirect
 // per slug to `/certifications` in next.config.mjs.
+//
+// Dec 2026: the PhD & Fellowship Concierge (₹2,50,000) and the PhD & Research
+// Proposal Certificate (₹1,10,000) were deleted. PhDPays replaced both, so
+// next.config.mjs redirects their pages to /phdpays.
 //
 // `family` maps each one to the five families named in the Bajaj email.
 // ---------------------------------------------------------------------------
@@ -135,40 +139,6 @@ export const programs = [
       pct: 25,
       promise: 'One internship interview within six months of arrival, or 25% of the fee refunded.',
       condition: '1 internship interview within 6 months of arrival not delivered',
-    },
-  },
-  {
-    slug: 'phd-fellowship-concierge',
-    image: '/photos/photo-1541339907198-e08756dedf3f-1600.jpg',
-    imageAlt: 'Graduates throwing their caps in the air',
-    title: 'PhD & Fellowship Concierge',
-    tier: 'concierge',
-    family: 'PhD & Fellowship applications',
-    price: 250000,
-    duration: '15 months',
-    format: 'One dedicated counsellor + research supervisor',
-    cohortSize: 'Capped at 8 per intake',
-    certificate: 'Axelis Certified. PhD & Fellowship Concierge',
-    summary:
-      'Funded-PhD and fellowship applications run end to end, from proposal through supervisor placement to visa.',
-    description:
-      'Funded doctoral places turn on a proposal a supervisor wants to take on and a funding application that lands in the same cycle. Fifteen months with both a counsellor and a research supervisor covering proposal development, supervisor placement, fellowship applications, and the visa file. If we miss it, the refund is written into the contract.',
-    outcomes: [
-      'A research proposal developed with an academic supervisor',
-      'Supervisor outreach through to a confirmed placement conversation',
-      'Fellowship and studentship applications submitted in cycle',
-      'Visa file and arrival logistics handled',
-    ],
-    syllabus: [
-      { title: 'Months 1 to 4: proposal', detail: 'Literature positioning, method, and feasibility.' },
-      { title: 'Months 4 to 8: supervisors', detail: 'Outreach, calls, and refining to their group’s work.' },
-      { title: 'Months 8 to 12: funding', detail: 'Fellowship, studentship and council applications.' },
-      { title: 'Months 12 to 15: visa and landing', detail: 'Offer, visa file, and arrival.' },
-    ],
-    guarantee: {
-      pct: 40,
-      promise: 'Three supervisor callbacks, or 40% of the fee refunded.',
-      condition: '3 supervisor callbacks not delivered',
     },
   },
   {
@@ -555,34 +525,6 @@ export const unlistedPrograms = [
       { title: 'Essay architecture', detail: 'Goals, gap, and school fit without the boilerplate.' },
       { title: 'Recommender strategy', detail: 'Choosing and briefing recommenders who will write specifics.' },
       { title: 'Interview simulation', detail: 'Two recorded panel-style mocks with written assessment.' },
-    ],
-  },
-  {
-    slug: 'phd-research-proposal',
-    image: '/photos/photo-1532094349884-543bc11b234d-1600.jpg',
-    imageAlt: 'Laboratory glassware arranged on a bench',
-    title: 'PhD & Research Proposal Certificate',
-    tier: 'advanced',
-    family: 'PhD & Fellowship applications',
-    price: 110000,
-    duration: '16 weeks',
-    format: '1:1 supervision, weekly',
-    cohortSize: '1:1',
-    certificate: 'Axelis Certified. Research Proposal',
-    summary:
-      'Write a research proposal and supervisor approach that gets a reply from the people you want to work with.',
-    description:
-      'A PhD application is won or lost on the proposal and the first email to a prospective supervisor. Sixteen weeks of weekly supervision producing a defensible proposal, a literature positioning, and a supervisor outreach sequence that reads as though you have read their work, because you will have.',
-    outcomes: [
-      'A complete research proposal in your field’s conventions',
-      'A shortlist of supervisors with a tailored approach for each',
-      'An academic CV and writing sample ready to send',
-    ],
-    syllabus: [
-      { title: 'Finding the gap', detail: 'Positioning against current literature, not around it.' },
-      { title: 'Proposal architecture', detail: 'Question, method, feasibility, and contribution.' },
-      { title: 'Supervisor outreach', detail: 'Identifying, reading, and approaching the right people.' },
-      { title: 'Funding alignment', detail: 'Matching the proposal to available studentships.' },
     ],
   },
 

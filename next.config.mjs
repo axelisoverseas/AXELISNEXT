@@ -20,6 +20,9 @@ const nextConfig = {
       { source: '/blog/us-visa-guide', destination: '/guide/study-in-usa', permanent: true },
       { source: '/blog/part-time-work', destination: '/resources', permanent: true },
       { source: '/blog/education-loans', destination: '/financing', permanent: true },
+      // PhDPays replaced both PhD programmes in December 2026.
+      { source: '/certifications/phd-fellowship-concierge', destination: '/phdpays', permanent: true },
+      { source: '/certifications/phd-research-proposal', destination: '/phdpays', permanent: true },
       { source: '/mba-abroad', destination: '/certifications/executive-mba-concierge', permanent: true },
     ];
   },

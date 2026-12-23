@@ -63,7 +63,6 @@ export const cashfreeLinks = {
 
   // --- Certification programmes (/certifications) -------------------------
   'global-career-launch': { url: 'https://payments.cashfree.com/forms/axelis-global-career-launch-fee', amount: 200000, label: 'Global Career Launch' },
-  'phd-fellowship-concierge': { url: 'https://payments.cashfree.com/forms/axelis-phd-fellowship-fee', amount: 250000, label: 'PhD & Fellowship Concierge' },
   'executive-mba-concierge': { url: 'https://payments.cashfree.com/forms/axelis-executive-mba-fee', amount: 300000, label: 'Executive MBA Concierge' },
 
   // --- Student services (/services) ----------------------------------------
