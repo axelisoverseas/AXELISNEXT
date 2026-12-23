@@ -48,6 +48,13 @@ const WhatsAppWidget = () => {
     }
   }, [isOpen]);
 
+  // While the form is open, the AI finder button (AiFinderFloat) hides: it would sit on the Submit button
+  useEffect(() => {
+    if (!isOpen) return undefined;
+    document.documentElement.dataset.waOpen = '1';
+    return () => { delete document.documentElement.dataset.waOpen; };
+  }, [isOpen]);
+
   // Handle ESC key and click outside to close chat widget
   useEffect(() => {
     const handleEscKey = (event) => {

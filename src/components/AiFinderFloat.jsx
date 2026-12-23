@@ -75,12 +75,13 @@ export default function AiFinderFloat({ audience = "student", bottom = 24 }) {
   if (pathname && pathname.startsWith("/ai-finder")) return null;
 
   return (
-    <>
+    <div className="axf-root">
       <style>{`
         .axf-pulse::before { content: ""; position: absolute; inset: -4px; border-radius: 999px; border: 2px solid #3590F3;
           animation: axfPulse 2.4s ease-out infinite; }
         @keyframes axfPulse { 0% { transform: scale(.9); opacity: .9; } 80%, 100% { transform: scale(1.35); opacity: 0; } }
         @media (prefers-reduced-motion: reduce) { .axf-pulse::before { animation: none; display: none; } }
+        html[data-wa-open] .axf-root { visibility: hidden; }
         @media (max-width: 767px) { .axf-wait { visibility: hidden; } }
       `}</style>
 
@@ -158,6 +159,6 @@ export default function AiFinderFloat({ audience = "student", bottom = 24 }) {
           </span>
         )}
       </button>
-    </>
+    </div>
   );
 }
