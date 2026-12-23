@@ -5,6 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import dynamic from 'next/dynamic';
 import { usePathname } from 'next/navigation';
+import { enquiryPhone } from '../lib/enquiryPhone';
 
 const WhatsAppWidget = dynamic(() => import('./WhatsAppWidget'), { ssr: false });
 import {
@@ -160,6 +161,7 @@ const Navbar = () => {
     return () => window.removeEventListener('keydown', onKey);
   }, [openMenu]);
   const pathname = usePathname();
+  const phone = enquiryPhone(pathname, siteInfo.contact.phones[0]);
 
   const isActive = (path) => pathname === path;
 
@@ -203,7 +205,7 @@ const Navbar = () => {
           <div className="flex flex-wrap justify-center items-center gap-6 text-slate-300">
             <div className="flex items-center gap-2 hover:text-white transition-colors">
               <Phone aria-hidden="true" size={14} className="text-[var(--storm-electric)]" />
-              <span>{siteInfo.contact.phones[0]}</span>
+              <span>{phone}</span>
             </div>
             <div className="flex items-center gap-2 hover:text-white transition-colors">
               <Mail aria-hidden="true" size={14} className="text-[var(--storm-electric)]" />
@@ -522,7 +524,7 @@ const Navbar = () => {
             <div>
               <p className="text-xs font-semibold text-[var(--accent-on-dark)] mb-3">Connect With Us</p>
               <div className="flex flex-col gap-3 text-sm">
-                <a href={`tel:${siteInfo.contact.phones[0]}`} className="text-slate-300 hover:text-[var(--storm-electric)] flex items-center gap-2 min-h-[44px]"><Phone aria-hidden="true" size={14} /> {siteInfo.contact.phones[0]}</a>
+                <a href={`tel:${phone}`} className="text-slate-300 hover:text-[var(--storm-electric)] flex items-center gap-2 min-h-[44px]"><Phone aria-hidden="true" size={14} /> {phone}</a>
                 <a href={`mailto:${siteInfo.contact.emails[0]}`} className="text-slate-300 hover:text-[var(--storm-electric)] flex items-center gap-2 min-h-[44px]"><Mail aria-hidden="true" size={14} /> {siteInfo.contact.emails[0]}</a>
               </div>
             </div>

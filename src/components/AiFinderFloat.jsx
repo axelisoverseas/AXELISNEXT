@@ -52,6 +52,15 @@ export default function AiFinderFloat({ audience = "student", bottom = 24 }) {
     } catch (e) {}
     return () => clearTimeout(t);
   }, [quiet]);
+  // On a phone the button would sit on the page's own WhatsApp button, so there it waits for the first scroll past it.
+  const [past, setPast] = useState(false);
+  useEffect(() => {
+    if (!quiet) return undefined;
+    const onScroll = () => setPast(window.scrollY > window.innerHeight * 0.75);
+    onScroll();
+    addEventListener("scroll", onScroll, { passive: true });
+    return () => removeEventListener("scroll", onScroll);
+  }, [quiet]);
   function dismissHello() {
     setHello(false);
     try { sessionStorage.setItem("axiHello", "1"); } catch (e) {}
@@ -72,6 +81,7 @@ export default function AiFinderFloat({ audience = "student", bottom = 24 }) {
           animation: axfPulse 2.4s ease-out infinite; }
         @keyframes axfPulse { 0% { transform: scale(.9); opacity: .9; } 80%, 100% { transform: scale(1.35); opacity: 0; } }
         @media (prefers-reduced-motion: reduce) { .axf-pulse::before { animation: none; display: none; } }
+        @media (max-width: 767px) { .axf-wait { visibility: hidden; } }
       `}</style>
 
       {open && (
@@ -127,6 +137,7 @@ export default function AiFinderFloat({ audience = "student", bottom = 24 }) {
 
       <button
         type="button"
+        className={quiet && !past && !open ? "axf-wait" : undefined}
         onClick={() => { setSeen(true); dismissHello(); setOpen((o) => !o); }}
         aria-expanded={open}
         aria-label={open ? "Close the AI course finder" : `${c.title}: open Rishabh's AI counsellor`}
