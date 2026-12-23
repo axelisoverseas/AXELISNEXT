@@ -1,0 +1,84 @@
+/* France route page. Colours come from the globals.css tokens. */
+
+/* Reading progress and section dots */
+.progress { position: fixed; inset: 0 0 auto; height: 3px; z-index: 60; transform: scaleX(0); transform-origin: left; background: var(--color-accent-surface); pointer-events: none; }
+.dots { display: none; }
+@media (min-width: 1280px) {
+  .dots { position: fixed; right: 14px; top: 42%; transform: translateY(-50%); z-index: 40; display: grid; padding: 6px 2px; border-radius: 999px; background: rgba(255, 255, 255, .92); border: 1px solid var(--color-rule); }
+  .dots a { position: relative; display: grid; place-items: center; width: 28px; height: 26px; }
+  .dots a::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--color-slate-400); transition: transform .2s, background-color .2s; }
+  .dots a:hover::before { background: var(--color-navy); }
+  .dots a[aria-current]::before { background: var(--color-axelis); transform: scale(1.5); }
+  .dots span { position: absolute; right: 36px; white-space: nowrap; padding: 4px 10px; border-radius: 8px; background: var(--color-navy); color: #fff; font-size: 13px; font-weight: 700; opacity: 0; pointer-events: none; transition: opacity .2s; }
+  .dots a:hover span, .dots a:focus-visible span { opacity: 1; }
+}
+
+/* Hero */
+.hero { position: relative; isolation: isolate; overflow: hidden; background: var(--color-navy); color: #fff; }
+.heroPhoto { position: absolute; inset: 0; z-index: -1; }
+.heroPhoto img { object-fit: cover; object-position: 78% 50%; animation: settle 1.6s cubic-bezier(.2, .7, .2, 1) both; }
+.heroPhoto::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(16, 27, 69, .94) 0%, rgba(16, 27, 69, .86) 42%, rgba(16, 27, 69, .3) 78%, rgba(16, 27, 69, .25) 100%); }
+@keyframes settle { from { transform: scale(1.08); } to { transform: none; } }
+@media (max-width: 1023px) {
+  .heroPhoto::after { background: linear-gradient(180deg, rgba(16, 27, 69, .72), rgba(16, 27, 69, .92) 55%); }
+}
+
+@media (min-width: 1024px) {
+  /* Wider than the frame, so the tower clears the card on the right. */
+  .heroPhoto { right: auto; width: 128%; }
+  .heroPhoto::after { width: 78.125%; }
+}
+
+/* Reveal: only ever applied by script to things still below the fold */
+.wait { opacity: 0; transform: translateY(16px); }
+.show { opacity: 1; transform: none; transition: opacity .5s ease-out, transform .5s ease-out; }
+
+/* Route. Stacked cards by default; a pinned slide stage on large screens with motion and script. */
+.stage { padding-block: 3.5rem; }
+.stageInner { max-width: 72rem; margin-inline: auto; padding-inline: clamp(1rem, 3vw, 2rem); }
+.steps { display: grid; gap: 2.5rem; list-style: none; margin: 0; padding: 0; }
+.photo { position: relative; aspect-ratio: 3 / 2; border-radius: 20px; overflow: hidden; background: var(--color-tint-2); }
+.photo img { object-fit: cover; }
+.stepper { display: none; }
+@media (min-width: 700px) {
+  .step { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: center; }
+}
+@media (min-width: 1024px) and (min-height: 600px) and (prefers-reduced-motion: no-preference) and (scripting: enabled) {
+  .route { height: 380vh; }
+  .stage { position: sticky; top: 0; height: 100vh; overflow: hidden; padding: 0; }
+  .stageInner { max-width: none; padding: 0; }
+  .steps { position: absolute; inset: 0; display: block; }
+  .step { position: absolute; inset: 0; display: block; pointer-events: none; }
+  .copy { position: absolute; left: max(2rem, calc(50vw - 576px + 2rem)); top: 50%; width: min(38vw, 470px); transform: translateY(calc(-50% + 24px)); opacity: 0; transition: opacity .25s ease-in, transform .25s ease-in; }
+  .photo { position: absolute; inset: 0 0 0 50%; aspect-ratio: auto; border-radius: 0; clip-path: inset(100% 0 0 0); transition: clip-path .7s cubic-bezier(.65, 0, .2, 1); }
+  .photo img { transform: scale(1.12); transition: transform 1.2s cubic-bezier(.2, .7, .2, 1); }
+  .seen .photo { clip-path: inset(0); }
+  .seen .photo img { transform: none; }
+  .on { pointer-events: auto; }
+  .on .copy { opacity: 1; transform: translateY(-50%); transition: opacity .45s ease-out .2s, transform .45s ease-out .2s; }
+  .stageHead { position: absolute; z-index: 2; top: clamp(1.5rem, 6vh, 4rem); left: max(2rem, calc(50vw - 576px + 2rem)); width: 40vw; }
+  .stepper { position: absolute; z-index: 2; bottom: clamp(1.5rem, 7vh, 4.5rem); left: max(2rem, calc(50vw - 576px + 2rem)); display: flex; gap: .5rem; }
+  .stepper button { min-width: 76px; min-height: 44px; display: grid; align-content: center; gap: 8px; text-align: left; font-size: 14px; font-weight: 700; color: var(--color-dim); cursor: pointer; }
+  .stepper button::before { content: ''; height: 4px; border-radius: 4px; background: var(--color-rule); transition: background-color .3s; }
+  .stepper button[aria-current] { color: var(--color-navy); }
+  .stepper button[data-done]::before { background: var(--color-axelis); }
+}
+
+/* Year 2 pay */
+.bar { height: 14px; border-radius: 999px; background: rgba(255, 255, 255, .16); overflow: hidden; }
+.bar i { display: block; height: 100%; border-radius: inherit; transform-origin: left; transition: transform .6s cubic-bezier(.2, .7, .2, 1); }
+
+/* Fit check */
+.q { animation: slidein .28s ease-out both; }
+@keyframes slidein { from { opacity: 0; transform: translateX(18px); } to { opacity: 1; transform: none; } }
+
+/* FAQ */
+.faq summary { list-style: none; cursor: pointer; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary svg { transition: transform .2s; }
+.faq details[open] summary svg { transform: rotate(45deg); }
+
+@media (prefers-reduced-motion: reduce) {
+  .heroPhoto img, .q { animation: none; }
+  .show, .bar i, .faq summary svg { transition: none; }
+}
