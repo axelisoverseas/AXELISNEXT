@@ -183,7 +183,21 @@
     fetch(url).then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
       .then(function (x) {
         if (!x.ok) { $("status").className = "status err"; $("status").textContent = x.j.error || "Something went wrong. Please try again."; $("results").innerHTML = ""; resize(); return; }
-        render(kind, x.j);
+        var f = x.j.filters || {}, res = x.j.results || [];
+        var noCourse = kind === "finder" && f.subject && f.countries && f.countries.length &&
+          !res.some(function (r) { return r.courses && r.courses.length; });
+        if (!noCourse) { render(kind, x.j); return; }
+        // No course by that name in the chosen country: show the same subject elsewhere instead of unrelated universities.
+        return fetch(API + "/finder?q=" + encodeURIComponent((f.level ? f.level + " " : "") + f.subject) + "&audience=" + audience + "&v=" + encodeURIComponent(vid), window.AbortSignal && AbortSignal.timeout ? { signal: AbortSignal.timeout(8000) } : {})
+          .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+          .then(function (e) {
+            var hits = ((e && e.results) || []).filter(function (r) { return r.courses && r.courses.length; });
+            if (!hits.length) { render(kind, x.j); return; }
+            render(kind, { results: hits, count: hits.length, filters: {} });
+            $("status").textContent = "We don't have a “" + f.subject + "” course listed in " + f.countries.join(", ") + " yet. " +
+              hits.length + (hits.length === 1 ? " university offers" : " universities offer") + " it in other countries. A counsellor can check " + f.countries.join(", ") + " for you.";
+            resize();
+          });
       })
       .catch(function () { $("status").className = "status err"; $("status").textContent = "Couldn't reach the finder. Please try again in a minute."; resize(); })
       .finally(function () { btns.forEach(function (b) { b.disabled = false; }); });

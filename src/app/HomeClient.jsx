@@ -84,7 +84,7 @@ export default function Home({ universities, destinations }) {
               Three charters. <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--color-navy)] to-[var(--dawn-glow)]">Pick your path.</span>
             </h2>
             <p className="text-[var(--color-navy)]/85 text-base md:text-lg">
-              Global Admissions Charter (GAC) for paid global universities. Europe Public Charter (EPC) for tuition-free public Europe. Ivy League Charter (ILC) for the Ivy League, Ivy Plus, Public and Little Ivies. Every first fee refundable; the GST is not.
+              Global Admissions Charter (GAC) for paid global universities. Europe Public Charter (EPC) for tuition-free public Europe. Ivy League Charter (ILC) for the Ivy League, Ivy Plus, Public and Little Ivies. Every first fee is refundable, excluding GST.
             </p>
           </div>
 
@@ -101,7 +101,7 @@ export default function Home({ universities, destinations }) {
                 <span className="text-3xl font-extrabold text-[var(--color-navy)]">₹9,999</span>
               </div>
               <p className="text-[var(--color-navy)] text-sm">
-                Paid-tuition universities. <span className="text-emerald-700 font-semibold">₹9,999 refunded</span> once you are placed, or if no offer comes. The GST is not.
+                Paid-tuition universities. <span className="text-emerald-700 font-semibold">₹9,999 refunded</span> (excluding GST) once you are placed, or if no offer comes.
               </p>
               <span className="inline-flex items-center gap-2 text-[var(--color-axelis)] font-semibold text-sm mt-1 group-hover:underline">
                 See what&apos;s included
@@ -121,7 +121,7 @@ export default function Home({ universities, destinations }) {
                 <span className="text-3xl font-extrabold text-[var(--color-navy)]">₹19,999</span>
               </div>
               <p className="text-[var(--color-navy)] text-sm">
-                Public tuition-free Europe. <span className="text-emerald-700 font-semibold">₹19,999 refundable</span> if zero offers. The GST is not.
+                Public tuition-free Europe. <span className="text-emerald-700 font-semibold">₹19,999 refundable</span> (excluding GST) if zero offers.
               </p>
               <span className="inline-flex items-center gap-2 text-[var(--color-axelis)] font-semibold text-sm mt-1 group-hover:underline">
                 See what&apos;s included
@@ -141,7 +141,7 @@ export default function Home({ universities, destinations }) {
                 <span className="text-3xl font-extrabold text-[var(--color-navy)]">₹19,999</span>
               </div>
               <p className="text-[var(--color-navy)] text-sm">
-                Ivy League, Ivy Plus, Public and Little Ivies. <span className="text-emerald-700 font-semibold">₹19,999 refundable</span> if zero offers (the GST is not); the big fee only on one of those 49.
+                Ivy League, Ivy Plus, Public and Little Ivies. <span className="text-emerald-700 font-semibold">₹19,999 refundable</span> (excluding GST) if zero offers; the big fee only on one of those 49.
               </p>
               <span className="inline-flex items-center gap-2 text-[var(--color-axelis)] font-semibold text-sm mt-1 group-hover:underline">
                 See what&apos;s included
@@ -193,19 +193,20 @@ export default function Home({ universities, destinations }) {
           {/* Feature tier: 9 large cards */}
           <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-5 mb-10">
             {[
-              { name: 'United Kingdom', flag: '🇬🇧', plan: 'GAC', img: '/photos/photo-1513635269975-59663e0ac1ad-1200.jpg' },
-              { name: 'United States', flag: '🇺🇸', plan: 'GAC', img: '/photos/photo-1485871981521-5b1fd3805eee-1200.jpg' },
-              { name: 'Canada', flag: '🇨🇦', plan: 'GAC', img: '/photos/photo-1517935706615-2717063c2225-1200.jpg' },
-              { name: 'Ireland', flag: '🇮🇪', plan: 'GAC', img: '/photos/photo-1590089415225-401ed6f9db8e-1200.jpg' },
-              { name: 'Germany', flag: '🇩🇪', plan: 'EPC', img: '/photos/photo-1527866959252-deab85ef7d1b-1200.jpg' },
-              { name: 'Finland', flag: '🇫🇮', plan: 'EPC', img: '/photos/photo-1531366936337-7c912a4589a7-1200.jpg' },
-              { name: 'Australia', flag: '🇦🇺', plan: 'GAC', img: '/photos/photo-1506973035872-a4ec16b8e8d9-1200.jpg' },
-              { name: 'France', flag: '🇫🇷', plan: 'EPC', img: '/photos/photo-1502602898657-3e91760cbb34-1200.jpg' },
-              { name: 'Netherlands', flag: '🇳🇱', plan: 'EPC', img: '/photos/photo-1512470876302-972faa2aa9a4-1200.jpg' },
+              { name: 'United Kingdom', href: '/guide/study-in-uk', flag: '🇬🇧', plan: 'GAC', img: '/photos/photo-1513635269975-59663e0ac1ad-1200.jpg' },
+              { name: 'United States', href: '/guide/study-in-usa', flag: '🇺🇸', plan: 'GAC', img: '/photos/photo-1485871981521-5b1fd3805eee-1200.jpg' },
+              { name: 'Canada', href: '/guide/study-in-canada', flag: '🇨🇦', plan: 'GAC', img: '/photos/photo-1517935706615-2717063c2225-1200.jpg' },
+              { name: 'Ireland', href: '/guide/study-in-ireland', flag: '🇮🇪', plan: 'GAC', img: '/photos/photo-1590089415225-401ed6f9db8e-1200.jpg' },
+              { name: 'Germany', href: '/guide/study-in-germany', flag: '🇩🇪', plan: 'EPC', img: '/photos/photo-1527866959252-deab85ef7d1b-1200.jpg' },
+              { name: 'Finland', href: '/guide/study-in-finland', flag: '🇫🇮', plan: 'EPC', img: '/photos/photo-1531366936337-7c912a4589a7-1200.jpg' },
+              { name: 'Australia', href: '/guide/study-in-australia', flag: '🇦🇺', plan: 'GAC', img: '/photos/photo-1506973035872-a4ec16b8e8d9-1200.jpg' },
+              { name: 'France', href: '/guide/study-in-france', flag: '🇫🇷', plan: 'EPC', img: '/photos/photo-1502602898657-3e91760cbb34-1200.jpg' },
+              { name: 'Netherlands', href: '/guide/study-in-netherlands', flag: '🇳🇱', plan: 'EPC', img: '/photos/photo-1512470876302-972faa2aa9a4-1200.jpg' },
             ].map((d) => (
-              <article
+              <Link
                 key={d.name}
-                className="group relative aspect-[4/3] rounded-2xl overflow-hidden border border-white/15 hover:border-[var(--storm-electric)]/40 transition-colors"
+                href={d.href}
+                className="group relative block aspect-[4/3] rounded-2xl overflow-hidden border border-white/15 hover:border-[var(--storm-electric)]/40 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-axelis)] focus-visible:ring-offset-2"
               >
                 <img
                   src={d.img}
@@ -218,8 +219,8 @@ export default function Home({ universities, destinations }) {
                 <div className="absolute inset-x-0 bottom-0 p-4 md:p-5 flex items-end justify-between gap-3">
                   <div>
                     <div className="flex items-center gap-2 text-[10px] font-bold mb-1">
-                      <span className={d.plan === 'GAC' ? 'text-[var(--color-axelis)]' : 'text-[var(--color-axelis)]'}>{d.plan}</span>
-                      <span className="text-[var(--color-dim-dark)]">·</span>
+                      <span className="text-white">{d.plan}</span>
+                      <span className="text-white">·</span>
                       <span className="text-white">Plan</span>
                     </div>
                     <h3 className="text-white text-base md:text-lg font-bold leading-tight">
@@ -227,7 +228,7 @@ export default function Home({ universities, destinations }) {
                     </h3>
                   </div>
                 </div>
-              </article>
+              </Link>
             ))}
           </div>
 
@@ -242,30 +243,31 @@ export default function Home({ universities, destinations }) {
 
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3 md:gap-4">
             {[
-              { name: 'New Zealand', flag: '🇳🇿', plan: 'GAC', img: '/photos/photo-1469854523086-cc02fe5d8800-800.jpg' },
-              { name: 'Singapore', flag: '🇸🇬', plan: 'GAC', img: '/photos/photo-1565967511849-76a60a516170-800.jpg' },
-              { name: 'Italy', flag: '🇮🇹', plan: 'EPC', img: '/photos/photo-1525874684015-58379d421a52-800.jpg' },
-              { name: 'Spain', flag: '🇪🇸', plan: 'EPC', img: '/photos/photo-1509840841025-9088ba78a826-800.jpg' },
-              { name: 'Sweden', flag: '🇸🇪', plan: 'EPC', img: '/photos/photo-1509356843151-3e7d96241e11-800.jpg' },
-              { name: 'Norway', flag: '🇳🇴', plan: 'EPC', img: '/photos/photo-1601439678777-b2b3c56fa627-800.jpg' },
-              { name: 'Denmark', flag: '🇩🇰', plan: 'EPC', img: '/photos/photo-1513622470522-26c3c8a854bc-800.jpg' },
-              { name: 'Poland', flag: '🇵🇱', plan: 'EPC', img: '/photos/photo-1607427293702-036933bbf746-800.jpg' },
-              { name: 'Switzerland', flag: '🇨🇭', plan: 'GAC', img: '/photos/photo-1530122037265-a5f1f91d3b99-800.jpg' },
-              { name: 'Austria', flag: '🇦🇹', plan: 'EPC', img: '/photos/photo-1516550893923-42d28e5677af-800.jpg' },
-              { name: 'Belgium', flag: '🇧🇪', plan: 'EPC', img: '/photos/photo-1559113202-c916b8e44373-800.jpg' },
-              { name: 'Czech Republic', flag: '🇨🇿', plan: 'EPC', img: '/photos/photo-1519677100203-a0e668c92439-800.jpg' },
-              { name: 'Hungary', flag: '🇭🇺', plan: 'EPC', img: '/photos/photo-1565008576549-57569a49371d-800.jpg' },
-              { name: 'Portugal', flag: '🇵🇹', plan: 'EPC', img: '/photos/photo-1555881400-74d7acaacd8b-800.jpg' },
-              { name: 'Malta', flag: '🇲🇹', plan: 'GAC', img: '/photos/photo-1551801841-ecad875a5142-800.jpg' },
-              { name: 'UAE', flag: '🇦🇪', plan: 'GAC', img: '/photos/photo-1512453979798-5ea266f8880c-800.jpg' },
-              { name: 'Malaysia', flag: '🇲🇾', plan: 'GAC', img: '/photos/photo-1596422846543-75c6fc197f07-800.jpg' },
-              { name: 'South Korea', flag: '🇰🇷', plan: 'GAC', img: '/photos/photo-1517154421773-0529f29ea451-800.jpg' },
-              { name: 'Japan', flag: '🇯🇵', plan: 'GAC', img: '/photos/photo-1540959733332-eab4deabeeaf-800.jpg' },
-              { name: 'Hong Kong', flag: '🇭🇰', plan: 'GAC', img: '/photos/photo-1536599018102-9f803c140fc1-800.jpg' },
+              { name: 'New Zealand', href: '/guide/study-in-new-zealand', flag: '🇳🇿', plan: 'GAC', img: '/photos/photo-1469854523086-cc02fe5d8800-800.jpg' },
+              { name: 'Singapore', href: '/guide/study-in-singapore', flag: '🇸🇬', plan: 'GAC', img: '/photos/photo-1565967511849-76a60a516170-800.jpg' },
+              { name: 'Italy', href: '/guide/study-in-italy', flag: '🇮🇹', plan: 'EPC', img: '/photos/photo-1525874684015-58379d421a52-800.jpg' },
+              { name: 'Spain', href: '/guide/study-in-spain', flag: '🇪🇸', plan: 'EPC', img: '/photos/photo-1509840841025-9088ba78a826-800.jpg' },
+              { name: 'Sweden', href: '/guide/study-in-sweden', flag: '🇸🇪', plan: 'EPC', img: '/photos/photo-1509356843151-3e7d96241e11-800.jpg' },
+              { name: 'Norway', href: '/guide/study-in-norway', flag: '🇳🇴', plan: 'EPC', img: '/photos/photo-1601439678777-b2b3c56fa627-800.jpg' },
+              { name: 'Denmark', href: '/guide/study-in-denmark', flag: '🇩🇰', plan: 'EPC', img: '/photos/photo-1513622470522-26c3c8a854bc-800.jpg' },
+              { name: 'Poland', href: '/guide/study-in-poland', flag: '🇵🇱', plan: 'EPC', img: '/photos/photo-1607427293702-036933bbf746-800.jpg' },
+              { name: 'Switzerland', href: '/guide/study-in-switzerland', flag: '🇨🇭', plan: 'GAC', img: '/photos/photo-1530122037265-a5f1f91d3b99-800.jpg' },
+              { name: 'Austria', href: '/guide/study-in-austria', flag: '🇦🇹', plan: 'EPC', img: '/photos/photo-1516550893923-42d28e5677af-800.jpg' },
+              { name: 'Belgium', href: '/guide/study-in-belgium', flag: '🇧🇪', plan: 'EPC', img: '/photos/photo-1559113202-c916b8e44373-800.jpg' },
+              { name: 'Czech Republic', href: '/guide/study-in-czech-republic', flag: '🇨🇿', plan: 'EPC', img: '/photos/photo-1519677100203-a0e668c92439-800.jpg' },
+              { name: 'Hungary', href: '/guide/study-in-hungary', flag: '🇭🇺', plan: 'EPC', img: '/photos/photo-1565008576549-57569a49371d-800.jpg' },
+              { name: 'Portugal', href: '/guide/study-in-portugal', flag: '🇵🇹', plan: 'EPC', img: '/photos/photo-1555881400-74d7acaacd8b-800.jpg' },
+              { name: 'Malta', href: '/guide/study-in-malta', flag: '🇲🇹', plan: 'GAC', img: '/photos/photo-1551801841-ecad875a5142-800.jpg' },
+              { name: 'UAE', href: '/guide/study-in-uae', flag: '🇦🇪', plan: 'GAC', img: '/photos/photo-1512453979798-5ea266f8880c-800.jpg' },
+              { name: 'Malaysia', href: '/guide/study-in-malaysia', flag: '🇲🇾', plan: 'GAC', img: '/photos/photo-1596422846543-75c6fc197f07-800.jpg' },
+              { name: 'South Korea', href: '/guide/study-in-south-korea', flag: '🇰🇷', plan: 'GAC', img: '/photos/photo-1517154421773-0529f29ea451-800.jpg' },
+              { name: 'Japan', href: '/guide/study-in-japan', flag: '🇯🇵', plan: 'GAC', img: '/photos/photo-1540959733332-eab4deabeeaf-800.jpg' },
+              { name: 'Hong Kong', href: '/university-finder', flag: '🇭🇰', plan: 'GAC', img: '/photos/photo-1536599018102-9f803c140fc1-800.jpg' },
             ].map((d) => (
-              <article
+              <Link
                 key={d.name}
-                className="group relative aspect-[4/3] rounded-xl overflow-hidden border border-white/15 hover:border-[var(--storm-electric)]/40 transition-colors"
+                href={d.href}
+                className="group relative block aspect-[4/3] rounded-xl overflow-hidden border border-white/15 hover:border-[var(--storm-electric)]/40 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-axelis)] focus-visible:ring-offset-2"
               >
                 <img
                   src={d.img}
@@ -277,13 +279,13 @@ export default function Home({ universities, destinations }) {
                 <div className="absolute inset-0 bg-gradient-to-t from-[var(--storm-deep)] via-[var(--storm-deep)]/55 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-2.5 md:p-3">
                   <div className="flex items-center gap-1.5 text-[9px] font-bold mb-0.5">
-                    <span className={d.plan === 'GAC' ? 'text-[var(--color-axelis)]' : 'text-[var(--color-axelis)]'}>{d.plan}</span>
+                    <span className="text-white">{d.plan}</span>
                   </div>
                   <h3 className="text-white text-xs md:text-sm font-bold leading-tight">
                     {d.name} <span aria-hidden="true">{d.flag}</span>
                   </h3>
                 </div>
-              </article>
+              </Link>
             ))}
           </div>
 
