@@ -1,4 +1,7 @@
+import Image from 'next/image';
 import Link from 'next/link';
+import { COUNTRY_PHOTOS } from '@/data/countryPhotos';
+import PageHero from '@/components/PageHero';
 import { ArrowRight } from 'lucide-react';
 import { SITE_URL, ORG_ID } from '@/lib/seo';
 import { COUNTRY_LANDING, VISA_SLUGS, SCHOLARSHIP_SLUGS } from '@/data/countryLanding';
@@ -35,29 +38,32 @@ export default function StudentVisaIndex() {
   return (
     <main className="min-h-screen text-[var(--color-navy)]">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
-      <section className="relative pt-28 lg:pt-32 pb-12 border-b border-[var(--color-rule)]">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <Breadcrumb trail={trail} />
-          <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight text-balance mb-6 max-w-4xl">
+      <PageHero photo="/photos/photo-1436491865332-7a61a109cc05-1600.jpg" at="70% 50%">
+          <Breadcrumb trail={trail} light />
+          <h1 className="text-4xl md:text-5xl xl:text-6xl font-extrabold text-white tracking-tight text-balance mb-6">
             Student visa from India, country by country
           </h1>
-          <p className="text-xl md:text-2xl text-[var(--color-navy)]/90 leading-relaxed max-w-4xl">
+          <p className="text-lg md:text-xl text-white/90 leading-relaxed max-w-4xl">
             Visa fee, proof of funds, processing time and work rights for {VISA_SLUGS.length} countries. Every figure links
             to the government page it comes from, checked 19 December 2026.
           </p>
-        </div>
-      </section>
+      </PageHero>
       <section className="relative sec-sm">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
             {VISA_SLUGS.map((s) => {
               const c = COUNTRY_LANDING[s];
+              const [photo, place] = COUNTRY_PHOTOS[s];
               return (
                 <li key={s}>
                   <Link
                     href={`/student-visa/${s}`}
-                    className="group block h-full rounded-2xl border-2 border-[var(--color-rule)] bg-white p-6 hover:border-[var(--color-axelis)] transition-colors duration-200"
+                    className="group block h-full overflow-hidden rounded-2xl border-2 border-[var(--color-rule)] bg-white hover:border-[var(--color-axelis)] transition-colors duration-200"
                   >
+                    <div className="relative aspect-[16/9] overflow-hidden">
+                      <Image src={photo} alt={place} fill sizes="(min-width: 1024px) 360px, (min-width: 768px) 50vw, 100vw" className="object-cover motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:scale-105" />
+                    </div>
+                    <div className="p-6">
                     <div className="flex items-center gap-3 mb-4">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img src={`/flags/${c.flag}.svg`} alt="" width={36} height={27} className="rounded-sm border border-[var(--color-rule)]" />
@@ -77,6 +83,7 @@ export default function StudentVisaIndex() {
                     <p className="mt-5 inline-flex items-center gap-1.5 text-lg font-semibold text-[var(--color-axelis)]">
                       Fees, funds and documents <ArrowRight size={18} aria-hidden="true" />
                     </p>
+                    </div>
                   </Link>
                 </li>
               );

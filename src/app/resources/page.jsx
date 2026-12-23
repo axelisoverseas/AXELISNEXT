@@ -1,4 +1,5 @@
 import { Download } from 'lucide-react';
+import PageHero from '@/components/PageHero';
 import StudyAbroadGuides from '../../components/StudyAbroadGuides';
 import GuideLeadCapture from '../../components/GuideLeadCapture';
 import Link from 'next/link';
@@ -28,23 +29,16 @@ const GUIDES = [
 export default function ResourcesPage() {
   return (
     <div className="min-h-screen bg-white">
- <section className="relative overflow-hidden bg-gradient-to-b from-[var(--color-tint)] to-white px-6 pt-32 pb-16 text-[var(--color-navy)] border-b border-[var(--color-rule)]">
-        <div className="pointer-events-none absolute inset-0">
-          <div className="absolute -right-24 -top-24 h-80 w-80 rounded-full blur-3xl" style={{ background: 'rgba(53,144,243,0.18)' }} />
-        </div>
-        <div className="relative mx-auto max-w-6xl">
-          <span className="inline-block rounded-full px-4 py-1 text-sm font-semibold" style={{ background: 'rgba(53,144,243,0.12)', color: 'var(--color-axelis)' }}>
-            Free downloads
-          </span>
-          <h1 className="mt-5 max-w-3xl text-4xl font-bold leading-[1.05] tracking-tight sm:text-5xl">
+ <PageHero photo="/photos/photo-1481627834876-b7833e8f5570-1600.jpg" at="50% 50%">
+          <p className="text-sm font-semibold uppercase tracking-wider text-[#9EC0FF] mb-4">Free downloads</p>
+          <h1 className="text-4xl md:text-5xl xl:text-6xl font-extrabold text-white tracking-tight text-balance mb-6">
             Study-abroad guides & resources.
           </h1>
-          <p className="mt-4 max-w-2xl text-lg text-[var(--color-navy)]">
+          <p className="text-lg leading-relaxed text-white/90">
             Free guides for students and parents, from scholarships and cost of living to visa
             checklists and intake calendars.
           </p>
-        </div>
-      </section>
+      </PageHero>
 
  <section className="px-6 sec-sm ">
         <div className="mx-auto grid max-w-6xl grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">

@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import PageHero from '@/components/PageHero';
 import { CITY_PAGES, ROLLUP_CITIES, STATES, PAGE_THRESHOLD } from '@/data/cityPages';
 import { SITE_URL } from '@/lib/seo';
 
@@ -30,24 +31,25 @@ export default function StudyAbroadIndex() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListLd) }} />
-      <div className="bg-white pt-28 pb-16">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <nav aria-label="Breadcrumb" className="text-sm mb-8 text-[var(--color-dim)]">
-            <Link href="/" className="hover:text-[var(--color-navy)]">Home</Link>
+      <PageHero photo="/office/office-meeting.jpg" at="50% 42%" alt="Meeting room at the Axelis office in Bengaluru">
+          <nav aria-label="Breadcrumb" className="text-base mb-6 text-white/80">
+            <Link href="/" className="hover:text-white hover:underline">Home</Link>
             <span className="mx-2">/</span>
-            <span className="text-[var(--color-navy)]">Study abroad by city</span>
+            <span className="text-white">Study abroad by city</span>
           </nav>
 
-          <h1 className="text-3xl md:text-4xl font-bold text-[var(--color-navy)] tracking-tight mb-4">
+          <h1 className="text-4xl md:text-5xl xl:text-6xl font-extrabold text-white tracking-tight text-balance mb-6">
             Where Axelis counsels students
           </h1>
-          <p className="text-lg text-slate-700 leading-relaxed mb-8">
+          <p className="text-lg leading-relaxed text-white/90">
             Axelis has two offices, in <Link href="/offices/bengaluru" className="underline underline-offset-2">Bengaluru</Link>{' '}
             and <Link href="/offices/bilaspur" className="underline underline-offset-2">Bilaspur</Link>.
             Everywhere else is counselled online over Google Meet, with one counsellor from
             shortlist to arrival and the same published fee regardless of where you live.
           </p>
-
+      </PageHero>
+      <div className="bg-white py-14">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           {Object.keys(byState).sort().map((state) => (
             <section key={state} className="mb-8">
               <h2 className="text-lg font-bold text-[var(--color-navy)] mb-2 capitalize">{state}</h2>

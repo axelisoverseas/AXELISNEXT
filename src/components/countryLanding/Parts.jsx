@@ -20,16 +20,16 @@ export function Source({ url }) {
   );
 }
 
-export function Breadcrumb({ trail }) {
+export function Breadcrumb({ trail, light = false }) {
   return (
-    <nav aria-label="Breadcrumb" className="text-sm text-[var(--color-dim)] mb-6">
+    <nav aria-label="Breadcrumb" className={`mb-6 ${light ? 'text-base text-white/80' : 'text-sm text-[var(--color-dim)]'}`}>
       {trail.map((t, i) => (
         <span key={t.label}>
           {i > 0 && <span className="mx-1.5" aria-hidden="true">/</span>}
           {t.href ? (
-            <Link href={t.href} className="hover:text-[var(--color-navy)]">{t.label}</Link>
+            <Link href={t.href} className={light ? 'hover:text-white hover:underline' : 'hover:text-[var(--color-navy)]'}>{t.label}</Link>
           ) : (
-            <span className="text-[var(--color-navy)]">{t.label}</span>
+            <span className={light ? 'text-white' : 'text-[var(--color-navy)]'}>{t.label}</span>
           )}
         </span>
       ))}

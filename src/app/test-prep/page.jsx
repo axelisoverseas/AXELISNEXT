@@ -144,7 +144,7 @@ export default function TestPrepPage() {
             transition={{ duration: 0.7, ease: 'easeOut' }}
             className="text-4xl md:text-6xl font-extrabold text-white tracking-tight mb-6"
           >
-            Crack IELTS, TOEFL, PTE, SAT and more
+            Crack IELTS, TOEFL, PTE, SAT and more{' '}
             <br className="hidden md:block" />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-[var(--accent-on-dark)]">
               with tutors who&rsquo;ve actually done it.

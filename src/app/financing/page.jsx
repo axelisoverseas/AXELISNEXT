@@ -1,4 +1,5 @@
 import React from 'react';
+import PageHero from '@/components/PageHero';
 import Link from 'next/link';
 import { ArrowRight, CreditCard, Landmark, GraduationCap, ShieldCheck, Info } from 'lucide-react';
 import {
@@ -82,21 +83,19 @@ const TONE = {
 export default function FinancingPage() {
   return (
     <main className="min-h-screen text-[var(--color-navy)]">
- <section className="relative pt-28 lg:pt-32 pb-14 overflow-hidden border-b border-[var(--color-rule)]">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <p className="text-sm font-semibold uppercase tracking-wider text-[var(--color-axelis)] mb-4">
+ <PageHero photo="/photos/photo-1562774053-701939374585-1600.jpg" at="50% 50%">
+          <p className="text-sm font-semibold uppercase tracking-wider text-[var(--color-axelis-light,#9EC0FF)] mb-4">
             Financing
           </p>
-          <h1 className="text-4xl md:text-6xl font-extrabold text-[var(--color-navy)] tracking-tight text-balance mb-6 max-w-4xl">
+          <h1 className="text-4xl md:text-5xl xl:text-6xl font-extrabold text-white tracking-tight text-balance mb-6">
             Three ways to pay, kept separate on purpose.
           </h1>
-          <p className="text-lg md:text-xl text-[var(--color-navy)]/90 leading-relaxed max-w-3xl">
+          <p className="text-lg md:text-xl text-white/90 leading-relaxed max-w-3xl">
             Two of these fund your Axelis programme fee. The third funds your tuition and living
             costs abroad. They are different products from different providers, and we do not mix
             them.
           </p>
-        </div>
-      </section>
+      </PageHero>
 
  <section className="relative sec-sm">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">

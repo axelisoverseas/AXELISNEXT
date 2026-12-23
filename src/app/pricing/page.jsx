@@ -1,4 +1,5 @@
 import React from 'react';
+import PageHero from '@/components/PageHero';
 import Link from 'next/link';
 import { ArrowRight, ExternalLink } from 'lucide-react';
 import { priceGroups, allPriceRows, PRICE_LIST_CHECKED } from '@/data/priceList';
@@ -100,20 +101,19 @@ export default function PricingPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
 
       {/* HERO */}
-      <section className="relative pt-28 lg:pt-32 pb-12 overflow-hidden border-b border-[var(--color-rule)]">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <p className="text-sm font-semibold uppercase tracking-wider text-[var(--color-axelis)] mb-4">
+      <PageHero photo="/photos/photo-1488190211105-8b0e65b80b4e-1600.jpg" at="60% 50%">
+          <p className="text-sm font-semibold uppercase tracking-wider text-[var(--color-axelis-light,#9EC0FF)] mb-4">
             Price list
           </p>
-          <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight text-balance mb-6 max-w-4xl">
+          <h1 className="text-4xl md:text-5xl xl:text-6xl font-extrabold text-white tracking-tight text-balance mb-6">
             Every Axelis fee, on one page.
           </h1>
-          <p className="text-lg md:text-xl text-[var(--color-navy)]/90 leading-relaxed max-w-3xl">
+          <p className="text-lg md:text-xl text-white/90 leading-relaxed max-w-3xl">
             Each figure below is the whole Axelis fee for that item. Where a later fee exists, it is
             on the same row. Each payment link opens a hosted Cashfree form in the name of Axelis
             Overseas Education Pvt Ltd.
           </p>
-          <p className="mt-4 text-sm text-[var(--color-dim)]">
+          <p className="mt-4 text-base text-white/80">
             Prices and payment links checked {fmtDate(PRICE_LIST_CHECKED)}.
           </p>
           <nav aria-label="Price list sections" className="mt-8 flex flex-wrap gap-2">
@@ -121,14 +121,13 @@ export default function PricingPage() {
               <a
                 key={g.id}
                 href={`#${g.id}`}
-                className="text-sm font-semibold px-3 py-1.5 rounded-full border border-[var(--color-rule)] bg-white hover:text-[var(--color-axelis)]"
+                className="text-sm font-semibold px-3 py-1.5 rounded-full border border-white/40 bg-white/10 text-white hover:bg-white hover:text-[var(--color-navy)] transition-colors"
               >
                 {g.title}
               </a>
             ))}
           </nav>
-        </div>
-      </section>
+      </PageHero>
 
       {priceGroups.map((g) => (
         <section key={g.id} id={g.id} className="relative sec-sm scroll-mt-24 border-b border-[var(--color-rule)]">
