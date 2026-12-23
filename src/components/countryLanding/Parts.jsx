@@ -254,6 +254,7 @@ export function RelatedLinks({ here }) {
   const more = [
     ['/student-visa', 'All student visa guides'],
     ['/scholarships', 'All scholarships'],
+    ['/phdpays', 'PhDPays: funded PhDs abroad'],
     ['/france-alternance', 'France: study, then alternance'],
     ['/vocational', 'Ausbildung in Germany'],
     ['/pricing', 'Every Axelis fee'],

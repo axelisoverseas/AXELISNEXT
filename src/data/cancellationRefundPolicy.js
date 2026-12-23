@@ -12,7 +12,7 @@
 //              arithmetic is unchanged; only the partner name is generalised.
 //   [RULING 4] src/data/certificationPrograms.js is the canonical catalogue.
 //              Section 1 lists the programmes it publishes. Section 3's amounts
-//              follow. Per [RULING 12] that is the three Concierge programmes;
+//              follow. Per [RULING 12] that is the two Concierge programmes;
 //              the list auto-derives, so it tracks the catalogue by itself.
 //              No bundles exist yet, so bundle language is dropped from 1 and 3.
 //   [RULING 9] "Global Scholar Concierge" existed only in the source policy,

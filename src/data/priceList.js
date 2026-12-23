@@ -12,7 +12,7 @@
 // amount matched the figure below.
 //
 // Not listed on purpose, because each is unpriced, unapproved or on hold:
-// PhD Research Charter (launches 1 Jan 2027), France alternance, MBBS,
+// France alternance, MBBS,
 // semester-exchange programmes for colleges, the franchise, Dubai visas, and
 // per-student or part-payment forms.
 // ---------------------------------------------------------------------------
@@ -23,6 +23,7 @@ import { tracks } from './testPrepTracks';
 import { serviceGroups } from './studentServices';
 import { SKILL_PROGRAMMES } from './skillProgrammes';
 import { vocationalFees } from './vocationalPrograms';
+import { PHDPAYS_PLANS } from './phdpays';
 
 const inr = (n) => `₹${Number(n).toLocaleString('en-IN')}`;
 
@@ -117,6 +118,23 @@ export const priceGroups = [
         'Language, exam, APS, translation, blocked account and visa fees are paid to those bodies directly.',
       ),
     ],
+  },
+  {
+    id: 'phdpays',
+    title: 'PhDPays: funded PhDs abroad',
+    intro:
+      'Help applying to salaried and fully funded PhDs. You pay the start fee after our check and after you sign the agreement, so there is no payment link here.',
+    rows: PHDPAYS_PLANS.map((p) => ({
+      id: p.id,
+      name: `PhDPays ${p.name}: ${p.applications} applications`,
+      price: p.start,
+      priceText: inr(p.start),
+      gst: 'plus 18% GST',
+      later: `${inr(p.success)} plus GST success fee, only if you accept a funded offer: 30% within 7 days of accepting, 70% within 7 days of your visa.`,
+      refund: 'Start fee returned before GST if two rounds bring fewer than 3 positive replies each and you did your part. Half back if you leave before your country shortlist.',
+      page: '/phdpays',
+      payUrl: null,
+    })),
   },
   {
     id: 'counselling',
