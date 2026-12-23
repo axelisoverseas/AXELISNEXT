@@ -16,7 +16,7 @@ import {
 
 const URL = `${SITE_URL}/phdpays`;
 const inr = (n) => `₹${Number(n).toLocaleString('en-IN')}`;
-const WHATSAPP = `https://wa.me/919098522711?text=${encodeURIComponent('Hi, I want to check my profile for PhDPays.')}`;
+const WHATSAPP = `https://wa.me/918970224250?text=${encodeURIComponent('Hi, I want to check my profile for PhDPays.')}`;
 
 // Rebuilt hourly so the opening notice disappears on its own.
 export const revalidate = 3600;
@@ -107,7 +107,7 @@ export default function PhdPaysPage() {
           </p>
           {!open && (
             <p className="mt-6 inline-block rounded-xl bg-[var(--color-tint)] border-2 border-[var(--color-rule)] px-4 py-2.5 text-base font-semibold">
-              Enrolment opens on 1 January 2027. You can send us your profile now.
+              PhDPays opens on 1 January 2027. You can send us your profile now, and our team starts on files on Monday 4 January.
             </p>
           )}
           <KeyFacts facts={[['33', 'Countries we cover'], ['15, 25 or 50', 'Applications, each checked by a person'], [inr(PHDPAYS_PLANS[0].start), 'Lowest start fee, plus GST'], ['₹0', 'Success fee if you never accept a funded offer']]} />

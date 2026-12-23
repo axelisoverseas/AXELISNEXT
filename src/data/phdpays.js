@@ -15,8 +15,8 @@
 // from here.
 // ---------------------------------------------------------------------------
 
-/** Enrolment opens at midnight India time. The notice clears itself after. */
-export const PHDPAYS_OPENS = '2027-01-01T00:00:00+05:30';
+/** The page notice stays until the team starts on files, Monday 4 January. */
+export const PHDPAYS_OPENS = '2027-01-04T00:00:00+05:30';
 export const isPhdPaysOpen = () => Date.now() >= Date.parse(PHDPAYS_OPENS);
 
 export const PHDPAYS_PLANS = [

@@ -59,7 +59,7 @@ export const policySections = [
         // entries: "Foundation-tier programmes ()" once [RULING 12] landed.
         list: populatedTiers().map((t) => `${t.name}-tier programmes (${titlesFor(t.id).join(', ')})`),
       },
-      { p: 'It applies equally to the skill programmes published at overseeducation.com/programmes, which restate the same five programme families by their teaching structure:' },
+      { p: 'It applies equally to the skill programmes published at overseeducation.com/programmes, which restate the same programme families by their teaching structure:' },
       {
         list: SKILL_PROGRAMMES.map((sp) => `${sp.title} (${sp.family}), ${sp.weeks} weeks, ${sp.contactHours} contact hours`),
       },

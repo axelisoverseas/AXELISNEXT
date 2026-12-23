@@ -90,7 +90,7 @@ const CANONICAL = 'https://www.overseeducation.com/programmes';
 export const metadata = {
   title: 'Skill Programmes',
   description:
-    'Structured skill programmes with published curricula, contact hours, assessment and verifiable certificates. Language training to CEFR B1, application craft, research proposals and executive applications.',
+    'Structured skill programmes with published curricula, contact hours, assessment and verifiable certificates. Language training to CEFR B1, application craft and executive applications.',
   alternates: { canonical: CANONICAL },
   robots: { index: true, follow: true },
 };
@@ -163,7 +163,7 @@ export default function ProgrammesPage() {
         </div>
       </section>
 
-      {/* The five programmes */}
+      {/* The programmes */}
       <section id="programmes" className="sec border-y border-[var(--color-rule)] bg-[var(--color-tint)] scroll-mt-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
