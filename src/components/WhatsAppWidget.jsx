@@ -1,6 +1,8 @@
 import React, { useState, useEffect } from 'react';
+import { usePathname } from 'next/navigation';
 import { X, Send, Phone, Clock, Users } from 'lucide-react';
 import { storeLead } from '../services/leadService';
+import { enquiryPhone, isPhdPage } from '../lib/enquiryPhone';
 
 // WhatsApp SVG Icon Component
 const WhatsAppIcon = ({ size = 24, className = "" }) => (
@@ -16,6 +18,11 @@ const WhatsAppIcon = ({ size = 24, className = "" }) => (
 );
 
 const WhatsAppWidget = () => {
+  const pathname = usePathname();
+  const phone = enquiryPhone(pathname, '+91 9098522711');
+  const onPhdPage = isPhdPage(pathname);
+  const opener = onPhdPage ? 'Hi, I want to check my profile for PhDPays.' : 'Hey, I am interested in studying abroad';
+  const chatUrl = `https://wa.me/${phone.replace(/\D/g, '')}?text=${encodeURIComponent(opener)}`;
   const [isOpen, setIsOpen] = useState(false);
   const [isVisible, setIsVisible] = useState(true);
   const [message, setMessage] = useState('');
@@ -39,6 +46,13 @@ const WhatsAppWidget = () => {
         setStep('form');
       }
     }
+  }, [isOpen]);
+
+  // While the form is open, the AI finder button (AiFinderFloat) hides: it would sit on the Submit button
+  useEffect(() => {
+    if (!isOpen) return undefined;
+    document.documentElement.dataset.waOpen = '1';
+    return () => { delete document.documentElement.dataset.waOpen; };
   }, [isOpen]);
 
   // Handle ESC key and click outside to close chat widget
@@ -111,8 +125,7 @@ const WhatsAppWidget = () => {
       console.error('⚠️ Failed to capture WhatsApp widget interaction:', error);
     }
 
-    const whatsappUrl = `https://wa.me/919098522711?text=Hey%2C%20I%20am%20interested%20in%20studying%20abroad`;
-    window.open(whatsappUrl, '_blank');
+    window.open(chatUrl, '_blank');
     setMessage('');
     setIsOpen(false);
   };
@@ -307,7 +320,7 @@ const WhatsAppWidget = () => {
                       <Phone size={14} className="text-stone-900" />
                       <span className="text-xs font-bold text-stone-900 tracking-tight">Direct Contact</span>
                     </div>
-                    <p className="text-sm font-bold text-stone-950">+91 9098522711</p>
+                    <p className="text-sm font-bold text-stone-950">{phone}</p>
                     <div className="flex items-center space-x-4 mt-2 text-[11px] text-stone-900 font-medium">
                       <div className="flex items-center space-x-1">
                         <Clock size={12} />
@@ -345,7 +358,8 @@ const WhatsAppWidget = () => {
 
         {/* Floating Button */}
         <button
-          onClick={() => setIsOpen(!isOpen)}
+          // The form asks UG or PG, which doesn't fit a PhD enquiry, so /phdpays opens the chat directly
+          onClick={() => (onPhdPage ? window.open(chatUrl, '_blank', 'noopener') : setIsOpen(!isOpen))}
           className={`bg-green-500 hover:bg-green-600 text-white rounded-full p-4 shadow-e-2 hover:shadow-e-3 transition-all duration-300 transform hover:scale-110 ${
             isOpen ? 'rotate-180' : ''
           }`}

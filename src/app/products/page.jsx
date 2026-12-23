@@ -318,7 +318,7 @@ function ProductsContent() {
                     <span className="px-2 py-0.5 rounded-md bg-rose-50 border border-rose-200 text-rose-700 text-[10px] font-bold">50% OFF</span>
                   </div>
                   <div className="text-4xl md:text-5xl font-extrabold text-[var(--color-navy)] mb-2">₹9,999</div>
-                  <p className="text-[var(--color-navy)]/85 text-sm font-medium">Onboarding deposit, <span className="text-emerald-700 font-semibold">₹9,999 refundable</span>; the GST is not</p>
+                  <p className="text-[var(--color-navy)]/85 text-sm font-medium">Onboarding deposit, <span className="text-emerald-700 font-semibold">₹9,999 refundable</span> (excluding GST)</p>
                   <p className="text-[var(--color-navy)]/90 text-xs mt-1.5 leading-relaxed">
                     The ₹9,999 is refunded once your visa is granted, you have arrived, and you have paid your
                     university tuition in full, so a placed student pays Axelis no fee. Also refunded
@@ -418,7 +418,7 @@ function ProductsContent() {
                     <span className="px-2 py-0.5 rounded-md bg-[var(--dawn-glow)]/20 border border-[var(--color-axelis)]/30 text-[var(--color-axelis)] text-[10px] font-bold">50% OFF</span>
                   </div>
                   <div className="text-4xl md:text-5xl font-extrabold text-[var(--color-navy)] mb-2">₹19,999</div>
-                  <p className="text-[var(--color-navy)]/85 text-sm font-medium">Service fee, <span className="text-emerald-700 font-semibold">₹19,999 refundable</span> if zero offers received. The GST is not.</p>
+                  <p className="text-[var(--color-navy)]/85 text-sm font-medium">Service fee, <span className="text-emerald-700 font-semibold">₹19,999 refundable</span> (excluding GST) if zero offers received</p>
                   <p className="text-[var(--color-navy)]/90 text-xs mt-1.5 leading-relaxed">
                     Plus a <span className="text-[var(--color-axelis)] font-semibold">₹1,80,000 Success Fee</span>, payable only
                     if and when you accept an offer from a tuition-free public university. Total ₹1,99,999.
@@ -771,10 +771,10 @@ function ProductsContent() {
                   {l.title}
                 </Link>
                 <p className="mt-2 text-sm leading-relaxed text-[var(--color-dim)]">{l.body}</p>
-                <span className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-[var(--color-axelis)]">
+                <Link href={l.href} className="mt-1 inline-flex min-h-[44px] items-center gap-1.5 text-sm font-semibold text-[var(--color-axelis)] hover:underline underline-offset-4">
                   {l.cta}
                   <ArrowRight size={14} aria-hidden="true" />
-                </span>
+                </Link>
               </li>
             ))}
           </ul>
