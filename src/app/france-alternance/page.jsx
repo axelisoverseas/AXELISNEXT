@@ -74,18 +74,39 @@ const SECTIONS = [
   ['top', 'Start'],
   ['route', 'How it works'],
   ['year-2', 'Year 2, both ways'],
+  ['cities', 'Cities'],
   ['costs', 'What you pay'],
   ['fit', 'Check your fit'],
   ['fees', 'Axelis fees'],
   ['faq', 'Questions'],
 ];
 
-// Photos are Adobe Stock, licensed to Axelis. They show models, not Axelis students.
+// Photos of people, the hero, the Seine and the bridge are Adobe Stock, licensed to
+// Axelis. They show models, not Axelis students. The real places are openly
+// licensed: keep PHOTO_CREDITS below in step with them.
 const STEP_MEDIA = [
-  { tab: 'Study', img: `${IMG}/lecture-hall.jpg`, alt: 'Students taking notes in a lecture hall', at: '40% 50%' },
+  { tab: 'Study', img: `${IMG}/library-sainte-genevieve.jpg`, alt: 'The reading room of the Sainte-Geneviève library in Paris', at: '30% 50%' },
   { tab: 'Search', img: `${IMG}/student-laptop.jpg`, alt: 'A student working on a laptop outdoors', at: '62% 50%' },
-  { tab: 'Work', img: `${IMG}/office.jpg`, alt: 'A young professional in an office', at: '55% 50%' },
+  { tab: 'Work', img: `${IMG}/la-defense.jpg`, alt: 'La Défense, the business district west of Paris', at: '22% 50%' },
   { tab: 'Stay', img: `${IMG}/graduate.jpg`, alt: 'A graduate holding a degree certificate', at: '45% 50%' },
+];
+
+const PLACES = [
+  { img: 'sorbonne-square', city: 'Paris', what: 'Place de la Sorbonne', alt: 'Place de la Sorbonne in Paris, with trees and the chapel', big: true },
+  { img: 'lyon-3-campus', city: 'Lyon', what: 'Université Lyon 3, Manufacture des Tabacs', alt: 'Courtyard garden of the Lyon 3 university campus' },
+  { img: 'bordeaux-sunset', city: 'Bordeaux', what: 'Place de la Bourse at sunset', alt: 'Two people in the mist at Place de la Bourse, Bordeaux' },
+  { img: 'lille-night', city: 'Lille', what: 'The Grand-Place at night', alt: 'Lit buildings on the Grand-Place in Lille at night', wide: true },
+];
+
+// [photo, author, file page, licence, licence page]. Resized; cropped by the layout.
+const COMMONS = 'https://commons.wikimedia.org/wiki/File:';
+const CC = 'https://creativecommons.org/licenses';
+const PHOTO_CREDITS = [
+  ['Sainte-Geneviève library', 'Marie-Lan Nguyen', `${COMMONS}Salle_de_lecture_Bibliotheque_Sainte-Genevieve_n01.jpg`, 'CC BY 2.0 FR', `${CC}/by/2.0/fr/deed.en`],
+  ['La Défense', 'Guilhem Vellut', `${COMMONS}Parvis_@_Grande_Arche_@_La_D%C3%A9fense_@_Paris_(35053652091).jpg`, 'CC BY 2.0', `${CC}/by/2.0`],
+  ['Place de la Sorbonne', 'Guilhem Vellut', `${COMMONS}Place_de_la_Sorbonne,_Paris_27_March_2017.jpg`, 'CC BY 2.0', `${CC}/by/2.0`],
+  ['Lyon 3', 'Sebleouf', `${COMMONS}Universit%C3%A9_Lyon_3_-_Cour_sud_Manufacture_des_Tabacs_(avr_2022).jpg`, 'CC BY-SA 4.0', `${CC}/by-sa/4.0`],
+  ['Bordeaux', 'Nikopol (Phillip Maiwald)', `${COMMONS}Bordeaux_place_de_la_bourse_sunset_and_fog_with_girls.jpg`, 'CC BY 3.0', `${CC}/by/3.0`],
 ];
 
 const COSTS = [
@@ -180,8 +201,31 @@ export default function FranceAlternancePage() {
         </div>
       </section>
 
+      {/* Real places */}
+      <section id="cities" className="relative sec-sm">
+        <div className={WRAP}>
+          <Reveal>
+            <h2 className={H2}>Four French student cities</h2>
+            <p className="mt-4 max-w-3xl text-lg md:text-xl leading-relaxed text-[var(--color-navy)]/90">
+              Your school decides your city. Ask us which ones have programmes for your degree.
+            </p>
+          </Reveal>
+          <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:auto-rows-[17rem]">
+            {PLACES.map((p) => (
+              <li key={p.img} className={`relative isolate min-h-64 rounded-3xl overflow-hidden ${p.big ? 'sm:col-span-2 lg:row-span-2 sm:min-h-80' : ''} ${p.wide ? 'sm:col-span-2' : ''}`}>
+                <Image src={`${IMG}/${p.img}.jpg`} alt={p.alt} fill sizes={p.big || p.wide ? '(min-width: 1152px) 560px, 100vw' : '(min-width: 1024px) 280px, (min-width: 640px) 50vw, 100vw'} className="object-cover -z-10" />
+                <div className="absolute inset-x-0 bottom-0 bg-[linear-gradient(0deg,rgba(16,27,69,.92)_35%,transparent)] px-5 pb-5 pt-16 text-white">
+                  <h3 className="text-2xl font-black tracking-tight text-white">{p.city}</h3>
+                  <p className="text-base">{p.what}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       {/* Costs */}
-      <section id="costs" className="relative sec-sm">
+      <section id="costs" className="relative sec-sm bg-[var(--color-tint)]">
         <div className={WRAP}>
           <Reveal><h2 className={H2}>What you pay before any salary</h2></Reveal>
           <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
@@ -207,7 +251,7 @@ export default function FranceAlternancePage() {
       </section>
 
       {/* Fit */}
-      <section id="fit" className="relative sec-sm bg-[var(--color-tint)]">
+      <section id="fit" className="relative sec-sm">
         <div className={`${WRAP} grid gap-10 lg:grid-cols-2 lg:gap-14 lg:items-start`}>
           <Reveal>
             <h2 className={H2}>Does this route fit you?</h2>
@@ -230,7 +274,7 @@ export default function FranceAlternancePage() {
       </section>
 
       {/* Fees */}
-      <section id="fees" className="relative sec-sm">
+      <section id="fees" className="relative sec-sm bg-[var(--color-tint)]">
         <div className={WRAP}>
           <Reveal>
             <h2 className={H2}>What Axelis charges</h2>
@@ -271,7 +315,7 @@ export default function FranceAlternancePage() {
       </section>
 
       {/* FAQ */}
-      <section id="faq" className={`relative sec-sm bg-[var(--color-tint)] ${s.faq}`}>
+      <section id="faq" className={`relative sec-sm ${s.faq}`}>
         <div className={`${WRAP} grid gap-8 lg:grid-cols-[1fr_1.9fr]`}>
           <h2 className={H2}>Questions about alternance</h2>
           <div className="rounded-3xl border-2 border-[var(--color-rule)] bg-white divide-y divide-[var(--color-rule)]">
@@ -301,6 +345,18 @@ export default function FranceAlternancePage() {
         </div>
       </section>
       <RelatedLinks here={HERE} />
+      <details className={`${WRAP} pb-10 text-base text-[var(--color-dim)]`}>
+        <summary className="inline-flex min-h-11 items-center cursor-pointer font-bold hover:underline">Photo credits</summary>
+        <ul className="mt-1 space-y-1">
+          {PHOTO_CREDITS.map(([what, by, page, lic, licUrl]) => (
+            <li key={what}>
+              <a href={page} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">{what}</a>, {by},{' '}
+              <a href={licUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">{lic}</a>, resized and cropped
+            </li>
+          ))}
+          <li>Lille: public domain (CC0). Other photos: Adobe Stock; the people are models. Showing a place does not mean Axelis represents that university.</li>
+        </ul>
+      </details>
     </main>
   );
 }
