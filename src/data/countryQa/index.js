@@ -1,5 +1,5 @@
-// Per-country Q&A facts. Slugs match "study-in-<slug>". Every fact was checked against
-// the page it cites on 31 December 2026; edit the JSON files directly from here on.
+// Per-country Q&A facts. Slugs match "study-in-<slug>". Each fact carries the page it
+// was read from and the words found there (31 December 2026). Edit the JSON files directly.
 import quk from './uk.json';
 import qusa from './usa.json';
 import qcanada from './canada.json';

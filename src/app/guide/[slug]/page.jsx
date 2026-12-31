@@ -254,6 +254,22 @@ export default async function CountryGuidePage({ params }) {
 
           <Section q={`How does the student visa for ${name} work?`}>
             {visaRows.length > 0 ? <FactRows rows={visaRows} here={here} /> : <Prose>{data.visaNotes}</Prose>}
+            {visaRows.length > 0 && !(landing && VISA_SLUGS.includes(landing)) && (
+              <>
+                {(vf.steps || []).length > 0 && (
+                  <>
+                    <h3 className="text-xl font-bold text-[var(--color-navy)] mt-6 mb-2">Steps, in order</h3>
+                    <ol className="list-decimal pl-6 space-y-1">{vf.steps.map((x) => <li key={x}>{x}</li>)}</ol>
+                  </>
+                )}
+                {(vf.documents || []).length > 0 && (
+                  <>
+                    <h3 className="text-xl font-bold text-[var(--color-navy)] mt-6 mb-2">Documents</h3>
+                    <ul className="list-disc pl-6 space-y-1">{vf.documents.map((x) => <li key={x.item}>{x.item} <Source url={x.source} /></li>)}</ul>
+                  </>
+                )}
+              </>
+            )}
             {(() => {
               const k = landingFor(slug);
               const links = [];

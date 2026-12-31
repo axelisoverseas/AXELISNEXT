@@ -129,7 +129,11 @@
    "quote": "80% within 5 weeks"
   },
   "age_limit": null,
-  "success_rate": null,
+  "success_rate": {
+   "value": "59% in 2025. Immigration New Zealand decided 7,235 student visa applications from India made outside New Zealand, approved 4,276 and declined 2,838. The average for all countries was 83%.",
+   "source": "https://www.immigration.govt.nz/study/for-education-providers/data-and-processing-times-for-international-student-visas/offshore-student-visa-application-decision-data/overseas-student-visa-application-decisions-for-2025/",
+   "quote": "India 7235 4276 59% 2838 39%"
+  },
   "work_while_studying": {
    "value": "Up to 25 hours a week if your visa conditions allow, and full time in scheduled holidays for eligible courses",
    "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",

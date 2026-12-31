@@ -66,7 +66,7 @@ export function visaQuestions(d, { name, short }) {
       ok(v.success_rate) && fact(v.success_rate),
       ok(v.common_refusal_reasons) && fact(v.common_refusal_reasons, 'What gets files refused'),
     ], ok(v.success_rate) ? null
-      : `We found no official ${short} approval rate for Indian students, so treat any percentage you are quoted with care. What decides a file is whether it meets the published requirements.`),
+      : `We do not have an official ${short} approval rate for Indian students to show you. If someone quotes you a percentage, ask which government page it comes from. What decides a file is whether it meets the published requirements.`),
     item('visa-age', `Is there an age limit for the ${short} student visa?`, [ok(v.age_limit) && fact(v.age_limit)]),
     item('visa-spouse', `Can you bring your spouse to ${name} on a student visa?`, [ok(sp) && fact(sp)]),
   ].filter(Boolean);

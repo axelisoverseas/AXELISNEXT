@@ -37,10 +37,10 @@ export async function generateMetadata({ params }) {
 }
 
 const ROUND = {
-  open: ['Open now', 'bg-[#E7F6EC] text-[#166534] border-[#A7DDB8]'],
+  open: ['Open on 31 Dec 2026', 'bg-[#E7F6EC] text-[#166534] border-[#A7DDB8]'],
   opens: ['Opens January 2027', 'bg-[#E7F6EC] text-[#166534] border-[#A7DDB8]'],
   standing: ['Runs with admission or every year', 'bg-[var(--color-tint)] text-[var(--color-navy)] border-[var(--color-rule)]'],
-  closed: ['This round has closed', 'bg-[#FFF4F2] text-[#9A3412] border-[#F3C6BE]'],
+  closed: ['Closed on 31 Dec 2026', 'bg-[#FFF4F2] text-[#9A3412] border-[#F3C6BE]'],
 };
 
 const LEVEL = { UG: "Bachelor's", PG: "Master's", PhD: 'PhD', MBA: 'MBA' };

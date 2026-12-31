@@ -100,7 +100,11 @@
    "source": "https://www.gov.uk/guidance/immigration-rules/appendix-student",
    "quote": "The applicant must be at least 16 years old"
   },
-  "success_rate": null,
+  "success_rate": {
+   "value": "94% for Indian main applicants in the year to September 2026: 69,855 sponsored study visas issued and 4,097 refused. A further 2,221 applications were withdrawn. The percentage is our sum from the Home Office decision data.",
+   "source": "https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables",
+   "quote": "Entry clearance visa outcomes dataset, Sep 2026, Data_Vis_D02: India, Sponsored study, Main Applicant: Issued 69855, Refused 4097, Withdrawn 2221"
+  },
   "spouse": {
    "value": "Only some students can bring a partner or children: government-sponsored students on courses over 6 months, or full-time postgraduate students (9 months or more) on a PhD, other doctorate or research-based higher degree. A normal taught master's does not qualify.",
    "source": "https://www.gov.uk/student-visa/family-members",
