@@ -1,0 +1,218 @@
+{
+ "country": "spain",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "60, 90 or 120 ECTS credits (about 1 to 2 years)",
+   "source": "https://boe.es/buscar/act.php?id=BOE-A-2021-15781",
+   "quote": "Másteres de 60, 90 y 120 créditos"
+  },
+  "tuition": [
+   {
+    "label": "Public: Complutense Madrid, non-EU non-resident (2025-26)",
+    "value": "EUR 84.07 per credit, EUR 5,044 for 60 credits",
+    "source": "https://www.ucm.es/masteranalisispolitico-ucm/matricula-del-master",
+    "quote": "pagaran 84,07 euros por crédito. Total 5.044 euros"
+   },
+   {
+    "label": "Public: Carlos III Madrid, non-EU, MSc Materials",
+    "value": "EUR 5,044.20 for the first year of 60 ECTS",
+    "source": "https://www.uc3m.es/master/materials-science-engineering",
+    "quote": "NON EU STUDENTS (€84.07/ECTS)"
+   }
+  ],
+  "entry": {
+   "value": "A bachelor's equal to a Spanish Grado. A non-European degree needs no homologation, but the university checks its level, and it must give access to postgraduate study in India. The law does not say whether a 3-year Indian degree is enough; each university decides.",
+   "source": "https://boe.es/buscar/act.php?id=BOE-A-2021-15781",
+   "quote": "sin necesidad de homologación del título, pero sí de comprobación"
+  },
+  "language": {
+   "value": "Master's in English at Carlos III: B2 English (IELTS 5.5 to 6.5, TOEFL iBT, Cambridge FCE and others). Master's in Spanish: DELE or SIELE proof.",
+   "source": "https://www.uc3m.es/postgraduate/language-requirements",
+   "quote": "IELTS : 5.5–6.5"
+  },
+  "english_taught": {
+   "value": "Yes, some public master's are taught fully in English, for example the Carlos III MBA.",
+   "source": "https://uc3m.es/master/mba",
+   "quote": "program delivered in English"
+  },
+  "mba": {
+   "value": "Carlos III (public) full-time MBA: 11 months, 60 credits, in English.",
+   "source": "https://uc3m.es/master/mba",
+   "quote": "The MBA is an 11-month, full-time program delivered in English"
+  }
+ },
+ "after_12th": {
+  "entry": {
+   "value": "Class 12 CBSE can be homologated to the Spanish Bachiller. Indian students then usually get a UNEDasiss accreditation, often with subject tests (PCE). Each university sets its own criteria. No foundation year is stated as compulsory.",
+   "source": "https://unedasiss.uned.es/faqs",
+   "quote": "solicitar la HOMOLOGACIÓN de sus estudios al título de bachiller español"
+  },
+  "tuition": [
+   {
+    "label": "Public: Carlos III Madrid bachelor's, non-EU, 60 credits",
+    "value": "EUR 6,822.60 to 8,186.40 a year",
+    "source": "https://www.uc3m.es/ss/Satellite/Grado/en/TextoMixta/1371213879017/Fees_for_non_European_Union_students",
+    "quote": "8.186,40 €"
+   }
+  ],
+  "language": null
+ },
+ "free": {
+  "answer": "No. Non-EU students who are not residents pay tuition at public universities, for example EUR 84.07 per master's credit at Complutense.",
+  "source": "https://www.ucm.es/masteranalisispolitico-ucm/matricula-del-master",
+  "quote": "pagaran 84,07 euros por crédito"
+ },
+ "without_ielts": {
+  "answer": "For English-taught master's at Carlos III, other B2 proofs count, such as TOEFL iBT, Cambridge First, Linguaskill or Aptis. Rules differ by university.",
+  "source": "https://www.uc3m.es/postgraduate/language-requirements",
+  "quote": "Common European Framework (Languages): Level B2"
+ },
+ "medicine": {
+  "answer": "Possible mainly at private universities. University of Navarra (private) teaches part of its medical degree in English. Plan on Spanish for public medical schools.",
+  "source": "https://en.unav.edu/web/degree-in-medicine/much-more-than-a-degree/international-program-in-medicine",
+  "quote": "taught entirely in English",
+  "snippet": true
+ },
+ "nursing": null,
+ "accommodation": {
+  "label": "Room in a shared flat (Universitat Politècnica de Catalunya estimate)",
+  "value": "EUR 450 to 650 a month, plus a large first-month deposit",
+  "source": "https://www.upc.edu/sri/en/mobility_office/students-mobility-office/incomings/studying-at-the-upc/copy_of_cost-of-living-and-prices",
+  "quote": "Rent: €450 - €650 depending on the city"
+ },
+ "spouse": {
+  "value": "Yes. A spouse or partner and minor children can get a visa. They apply after the student has the visa, and the visa gives them no work permit.",
+  "source": "https://www.exteriores.gob.es/Consulados/mumbai/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx",
+  "quote": "The spouse or unmarried partner."
+ },
+ "visa": {
+  "name": "National (type D) study visa for stays over 90 days",
+  "application_fee": {
+   "value": "₹8,920 (Mumbai consulate, from 1 July 2025). The service centre charges extra.",
+   "source": "https://exteriores.gob.es/Consulados/mumbai/en/Consulado/Documents/VISA%20FEES%2001072025.pdf",
+   "quote": "National Visa Rs. 8,920"
+  },
+  "funds": [
+   {
+    "label": "Student, 100% of IPREM",
+    "value": "EUR 600 a month (2025 figure on the consulate page)",
+    "source": "https://www.exteriores.gob.es/Consulados/mumbai/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx",
+    "quote": "minimum amount for the applicant is 600 euros per month"
+   },
+   {
+    "label": "First family member / each extra one",
+    "value": "EUR 450 a month / EUR 300 a month",
+    "source": "https://www.exteriores.gob.es/Consulados/mumbai/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx",
+    "quote": "450 euros per month for the first family member"
+   }
+  ],
+  "processing_time": {
+   "value": "Legal limit 1 month from the day after you apply; longer if an interview or more documents are asked. Apply at least 2 months before the course starts.",
+   "source": "https://www.exteriores.gob.es/Consulados/mumbai/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx",
+   "quote": "legal period for reaching a decision is of 1 month"
+  },
+  "age_limit": null,
+  "success_rate": null,
+  "work_while_studying": {
+   "value": "Up to 30 hours a week",
+   "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099",
+   "quote": "no podrá ser superior a las treinta horas semanales"
+  },
+  "post_study": {
+   "value": "Residence permit of up to 24 months (not extendable) to look for a job or start a business, after a degree at level 6 or higher.",
+   "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-10074",
+   "quote": "período máximo improrrogable de veinticuatro meses"
+  },
+  "language_test": null,
+  "documents": [
+   {
+    "item": "National visa application form and photo",
+    "source": "https://www.exteriores.gob.es/Consulados/mumbai/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx"
+   },
+   {
+    "item": "Passport with 2 blank pages",
+    "source": "https://www.exteriores.gob.es/Consulados/mumbai/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx"
+   },
+   {
+    "item": "Acceptance letter with start date, end date and total cost",
+    "source": "https://www.exteriores.gob.es/Consulados/mumbai/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx"
+   },
+   {
+    "item": "Proof that enrolment or tuition fees are paid",
+    "source": "https://www.exteriores.gob.es/Consulados/mumbai/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx"
+   },
+   {
+    "item": "Proof of funds; sponsor letter, PAN and 6 months of bank statements if sponsored",
+    "source": "https://www.exteriores.gob.es/Consulados/mumbai/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx"
+   },
+   {
+    "item": "Health insurance from a company authorised in Spain",
+    "source": "https://www.exteriores.gob.es/Consulados/mumbai/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx"
+   },
+   {
+    "item": "Police clearance, apostilled and translated into Spanish (adults, stays over 180 days)",
+    "source": "https://www.exteriores.gob.es/Consulados/mumbai/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx"
+   },
+   {
+    "item": "Medical certificate, apostilled and translated (stays over 180 days)",
+    "source": "https://www.exteriores.gob.es/Consulados/mumbai/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx"
+   },
+   {
+    "item": "Proof of address in the consulate's area",
+    "source": "https://www.exteriores.gob.es/Consulados/mumbai/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx"
+   },
+   {
+    "item": "Visa fee payment",
+    "source": "https://www.exteriores.gob.es/Consulados/mumbai/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx"
+   }
+  ],
+  "steps": [
+   "Get admission and pay the enrolment fee",
+   "Get police clearance and medical certificate apostilled and translated",
+   "Book a BLS centre appointment at least 2 months before the course",
+   "Submit documents and fee",
+   "After arrival, apply for the TIE card within 1 month if the course is over 6 months"
+  ],
+  "apply_where": {
+   "value": "BLS visa application centre, by appointment, under the consulate (Mumbai) or embassy (New Delhi) for your area",
+   "source": "https://www.exteriores.gob.es/Consulados/mumbai/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx",
+   "quote": "Applications must be submitted at any BLS VAC with prior appointment"
+  },
+  "common_refusal_reasons": null
+ },
+ "scholarships": [
+  {
+   "name": "UC3M tuition scholarships 2027-28 (call AM01-27/28)",
+   "provider": "Universidad Carlos III de Madrid (public)",
+   "level": [
+    "PG"
+   ],
+   "amount": "Varies by master's programme",
+   "covers": "Tuition fees (up to 190 awards)",
+   "eligibility": "New master's students at UC3M who apply for admission and pay the application fee before 19 April 2027. Not every master's offers them.",
+   "deadline": "19 April 2027 (opened 2 December 2026)",
+   "cycle": "2027-28",
+   "round": "open",
+   "url": "https://www.uc3m.es/postgraduate/scholarships/main/2027",
+   "quote": "from 2 December 2026 to 19 April 2027",
+   "indian_eligibility_quote": "conditions for access to the official courses established in article 18"
+  },
+  {
+   "name": "la Caixa INPhINIT Doctoral Fellowships, Incoming 2027",
+   "provider": "la Caixa Foundation",
+   "level": [
+    "PhD"
+   ],
+   "amount": null,
+   "covers": "PhD fellowship in STEM at excellence research centres in Spain or Portugal (30 places)",
+   "eligibility": "Any nationality; less than 4 years of research experience; English proof",
+   "deadline": "12 January 2027, 2pm Peninsular Spain",
+   "cycle": "2027",
+   "round": "open",
+   "url": "https://www.crg.eu/es/node/23039",
+   "quote": "apply before January 12, 2027",
+   "indian_eligibility_quote": "fellowships for researchers of any nationality"
+  }
+ ]
+}

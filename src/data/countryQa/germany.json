@@ -1,0 +1,195 @@
+{
+ "country": "germany",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "Master programmes funded by DAAD run 10 to 24 months. No single official statement of standard length was opened.",
+   "source": "https://web.archive.org/web/2026/https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50026200",
+   "quote": "intended for visits of between 10 and 24 months"
+  },
+  "tuition": [
+   {
+    "label": "Public universities (most states)",
+    "value": "No tuition fee. A semester contribution is still payable.",
+    "source": "https://www.deutschland.de/en/topic/knowledge/universities-in-germany",
+    "quote": "they do not charge tuition fees"
+   },
+   {
+    "label": "Baden-Wuerttemberg public universities, non-EU",
+    "value": "EUR 1,500 per semester",
+    "source": "https://www.uni-heidelberg.de/en/study/international-studies/studying-heidelberg/financing-your-studies",
+    "quote": "tuition fee of EUR 1500 per semester for Bachelor’s and consecutive Master’s"
+   },
+   {
+    "label": "Technical University of Munich, non-EU Master, from winter 2027/28",
+    "value": "EUR 4,600 or 6,800 per semester",
+    "source": "https://www.tum.de/en/studies/fees/tuition",
+    "quote": "for Master’s programs: 4,600 or 6,800 euros"
+   }
+  ],
+  "entry": {
+   "value": "A degree that counts as equal to a German Bachelor. Depending on the course this must equal a 3, 3.5 or 4 year degree, so a 3-year Indian degree is not automatically accepted. Check your university and degree on anabin. Indians also need an APS certificate.",
+   "source": "https://www.uni-assist.de/en/how-to-apply/get-information/master/",
+   "quote": "equivalent to a German Bachelor's degree with a duration of 3, 3.5"
+  },
+  "language": {
+   "value": "For direct entry to a degree the student visa generally needs level C1 in the language of study, German or English. B2 English is enough for a preparatory course taught in English.",
+   "source": "https://india.diplo.de/in-en/service/2756350",
+   "quote": "generally the required level of knowledge is C1"
+  },
+  "english_taught": {
+   "value": "Yes. Many courses can be done in English.",
+   "source": "https://india.diplo.de/in-en/service/2756350",
+   "quote": "many studies in Germany can be done in English"
+  },
+  "mba": {
+   "value": "Public university example: Pforzheim University MBA International Management, EUR 4,900 per semester from winter 2027/28 (EUR 4,600 before), plus EUR 180 registration per semester.",
+   "source": "https://businesspf.hs-pforzheim.de/studium/master/mba_international_management",
+   "quote": "4,900 € per semester"
+  }
+ },
+ "after_12th": {
+  "entry": {
+   "value": "Class 12 alone does not give direct entry. From winter 2026/27 you need at least 70% in Class 12 plus an APS certificate, then either a Studienkolleg (foundation course) or one successful year of an Indian Bachelor.",
+   "source": "https://aps-india.de/news/",
+   "quote": "minimum overall score of 70% of the maximum achievable marks"
+  },
+  "tuition": [
+   {
+    "label": "Public universities (most states)",
+    "value": "No tuition fee",
+    "source": "https://www.deutschland.de/en/topic/knowledge/universities-in-germany",
+    "quote": "they do not charge tuition fees"
+   },
+   {
+    "label": "Baden-Wuerttemberg, non-EU Bachelor",
+    "value": "EUR 1,500 per semester",
+    "source": "https://www.uni-heidelberg.de/en/study/international-studies/studying-heidelberg/financing-your-studies",
+    "quote": "tuition fee of EUR 1500 per semester for Bachelor’s"
+   }
+  ],
+  "language": {
+   "value": "Level C1 in the language of study for direct degree entry. B2 for an English preparatory course.",
+   "source": "https://india.diplo.de/in-en/service/2756350",
+   "quote": "generally the required level of knowledge is C1"
+  }
+ },
+ "free": {
+  "answer": "Yes at most public universities, which charge no tuition, but Baden-Wuerttemberg charges non-EU students EUR 1,500 per semester, TUM also charges, and living costs and semester fees are yours.",
+  "source": "https://www.deutschland.de/en/topic/knowledge/universities-in-germany",
+  "quote": "they do not charge tuition fees"
+ },
+ "without_ielts": {
+  "answer": "For the visa, German-taught courses accept certificates such as Goethe, telc or OSD, and English tests from IELTS or ALTE members (TOEFL is also named for other visas). Duolingo, PTE, TOEFL Home Edition and university exemption letters are not accepted in India.",
+  "source": "https://india.diplo.de/in-en/service/2756350",
+  "quote": "neither Duolingo tests nor Pearson PTE or TOEFL home edition"
+ },
+ "medicine": {
+  "answer": "Medicine is taught in German, not English, and needs C1 German. The standard course is 6 years and 3 months including the final exam. Public universities generally charge no tuition.",
+  "source": "https://www.gesetze-im-internet.de/_appro_2002/__1.html",
+  "quote": "sechs Jahre und drei Monate"
+ },
+ "nursing": {
+  "value": "Nursing training is in German. B1 is often enough to start, and B2 is required to take the final state exam. Trainees get a monthly training allowance.",
+  "source": "https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/5_Publikationen/Pflege/Flyer_Poster_etc/Flyer_PFlBV_Your_training_Your_rights_Your_success.pdf",
+  "quote": "German language skills at B2 level are required."
+ },
+ "accommodation": {
+  "label": "Student hall of residence, average monthly rent including extra costs",
+  "value": "EUR 512",
+  "source": "https://www.deutschland.de/en/topic/knowledge/studying-in-germany-seven-tips-to-get-you-started",
+  "quote": "The average monthly rent, including all additional costs, is €512"
+ },
+ "spouse": {
+  "value": "Possible but not automatic. A spouse can get a permit if both are at least 18, the spouse has basic German, the marriage existed when your study permit was granted and your stay is expected to exceed one year. Funds and housing rules also apply.",
+  "source": "https://www.gesetze-im-internet.de/englisch_aufenthg/englisch_aufenthg.html",
+  "quote": "if the marriage existed at the time said permit was granted"
+ },
+ "visa": {
+  "age_limit": null,
+  "success_rate": null
+ },
+ "scholarships": [
+  {
+   "name": "DAAD Study Scholarships, Master Studies for All Academic Disciplines",
+   "provider": "DAAD",
+   "level": [
+    "PG"
+   ],
+   "amount": "EUR 992 a month",
+   "covers": "Monthly payment and other listed benefits",
+   "eligibility": "Completed first degree, generally not more than 6 years old; not resident in Germany for more than 15 months",
+   "deadline": "Closed for 2027/28",
+   "cycle": "2027/28",
+   "round": "closed",
+   "url": "https://web.archive.org/web/2026/https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50026200",
+   "quote": "Scholarship payments of 992 euros a month",
+   "indian_eligibility_quote": "students, graduates, and researchers from South Asia"
+  },
+  {
+   "name": "DAAD Development-Related Postgraduate Courses (EPOS)",
+   "provider": "DAAD",
+   "level": [
+    "PG",
+    "PhD"
+   ],
+   "amount": "EUR 992 a month for Master students, EUR 1,400 for doctoral candidates from February 2026",
+   "covers": "Monthly payment for listed courses",
+   "eligibility": "At least two years of related work experience; degree normally not more than six years old",
+   "deadline": "Set by each course; apply to the course directly",
+   "cycle": "2027/28",
+   "round": "standing",
+   "url": "https://web.archive.org/web/20261215021717/https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50076777",
+   "quote": "monthly payments of 992 euros for graduates",
+   "indian_eligibility_quote": "India"
+  },
+  {
+   "name": "Deutschlandstipendium (Germany Scholarship)",
+   "provider": "German Federal Government with private sponsors, awarded by universities",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "EUR 300 a month",
+   "covers": "Top-up merit award",
+   "eligibility": "Students of any nationality at participating public and state-recognised universities",
+   "deadline": "Set by each university",
+   "cycle": "Annual, by university",
+   "round": "standing",
+   "url": "https://www.deutschlandstipendium.de/de/english-1700.html",
+   "quote": "300 euros per month for international top-class talent",
+   "indian_eligibility_quote": "students of all nationalities can apply directly to their university"
+  },
+  {
+   "name": "Heinrich Böll Foundation scholarship",
+   "provider": "Heinrich Böll Foundation, funded by the Federal Foreign Office",
+   "level": [
+    "PG",
+    "PhD"
+   ],
+   "amount": null,
+   "covers": "Monthly stipend for a master's or PhD; current rates are on the official page",
+   "eligibility": "First degree abroad, apply before starting master's or PhD in Germany; priority to applicants from DAC countries not yet in Germany",
+   "deadline": "15 January to 1 March 2027, then 15 July to 1 September 2027",
+   "cycle": "2027",
+   "url": "https://www.boell.de/en/scholarships",
+   "quote": "Priority goes to applicants from DAC countries who haven't yet moved to Germany when they apply.",
+   "round": "opens"
+  },
+  {
+   "name": "Erasmus Mundus Joint Masters",
+   "provider": "European Union",
+   "level": [
+    "PG"
+   ],
+   "amount": "Full scholarships for best-ranked students; amount per programme",
+   "covers": "Participation costs plus contribution to travel, visa and living allowance",
+   "eligibility": "Bachelor's degree or final year; apply directly to the consortium. Not specific to Germany.",
+   "deadline": "Usually October to January for courses starting the next academic year",
+   "cycle": "2027 intake (typical window)",
+   "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+   "quote": "Students from all over the world are welcome",
+   "round": "standing"
+  }
+ ]
+}

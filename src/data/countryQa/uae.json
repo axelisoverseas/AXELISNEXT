@@ -1,0 +1,269 @@
+{
+ "country": "uae",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "Usually 1 to 2 years. Example: BITS Pilani Dubai higher degrees (ME, MBA) run 2 years.",
+   "source": "http://www.bits-dubai.ac.ae/downloads/website/ADMISSION_BULLETIN.pdf",
+   "quote": "Normal duration of the above programmes is 2 years."
+  },
+  "tuition": [
+   {
+    "label": "UAE University (public), most engineering master's, per credit hour (30 to 33 credits)",
+    "value": "AED 2,400 a credit (about AED 72,000 to 80,000 in total)",
+    "source": "https://www.uaeu.ac.ae/en/dvcsae/student_account_office/program-and-housing-rates-graduate-students.shtml",
+    "quote": "Master of Science in Chemical Engineering 33 30 2400"
+   },
+   {
+    "label": "UAE University (public), Master in Business Analytics, per credit hour",
+    "value": "AED 3,660",
+    "source": "https://www.uaeu.ac.ae/en/dvcsae/student_account_office/program-and-housing-rates-graduate-students.shtml",
+    "quote": "Master in Business Analytics - 30 3660"
+   },
+   {
+    "label": "BITS Pilani Dubai (private campus), ME or MBA, per semester",
+    "value": "AED 16,800",
+    "source": "http://www.bits-dubai.ac.ae/downloads/website/ADMISSION_BULLETIN.pdf",
+    "quote": "ME /MBA Tuition Fees AED 16,800 per sem"
+   }
+  ],
+  "entry": {
+   "value": "A bachelor's degree. BITS Pilani Dubai MBA accepts a bachelor's of at least 3 years with 60%. Other universities differ.",
+   "source": "http://www.bits-dubai.ac.ae/downloads/website/ADMISSION_BULLETIN.pdf",
+   "quote": "Bachelor’s degree of minimum three years duration in any discipline"
+  },
+  "language": {
+   "value": "BITS Dubai higher degrees: your degree must have been in English, or you need TOEFL iBT 80 or IELTS 6.5.",
+   "source": "http://www.bits-dubai.ac.ae/downloads/website/ADMISSION_BULLETIN.pdf",
+   "quote": "must have a minimum TOEFL score of 550"
+  },
+  "english_taught": {
+   "value": "Many programmes are taught in English, including BITS Pilani Dubai.",
+   "source": "http://www.bits-dubai.ac.ae/downloads/website/ADMISSION_BULLETIN.pdf",
+   "quote": "English is the medium of instruction"
+  },
+  "mba": {
+   "value": "BITS Pilani Dubai MBA: 2 years, AED 16,800 per semester. UAE University also offers an MBA (36 credits).",
+   "source": "http://www.bits-dubai.ac.ae/downloads/website/ADMISSION_BULLETIN.pdf",
+   "quote": "ME /MBA Tuition Fees AED 16,800 per sem"
+  }
+ },
+ "after_12th": {
+  "entry": {
+   "value": "Class 12 (All India Senior School Certificate) is accepted for direct entry at BITS Pilani Dubai. Each university sets its own marks.",
+   "source": "http://www.bits-dubai.ac.ae/downloads/website/ADMISSION_BULLETIN.pdf",
+   "quote": "the All India Senior school certificate examination"
+  },
+  "tuition": [
+   {
+    "label": "BITS Pilani Dubai B.E. (private campus), per semester",
+    "value": "AED 27,750",
+    "source": "http://www.bits-dubai.ac.ae/downloads/website/ADMISSION_BULLETIN.pdf",
+    "quote": "B.E. Tuition Fee AED 27,750 per sem"
+   },
+   {
+    "label": "BITS Pilani Dubai BBA (private campus), per semester",
+    "value": "AED 18,750",
+    "source": "http://www.bits-dubai.ac.ae/downloads/website/ADMISSION_BULLETIN.pdf",
+    "quote": "BBA (Hons.) Tuition Fees AED 18,750 per sem"
+   }
+  ],
+  "language": {
+   "value": "BITS Dubai: only students from non-English-medium schools need TOEFL iBT 61 or IELTS 5.5.",
+   "source": "http://www.bits-dubai.ac.ae/downloads/website/ADMISSION_BULLETIN.pdf",
+   "quote": "TOEFL Score of 61 in an internet-based test or have an IELTS"
+  }
+ },
+ "free": {
+  "answer": "No. Universities charge tuition, including the public UAE University. Some scholarships cover it, for example at Khalifa University.",
+  "source": "https://www.uaeu.ac.ae/en/dvcsae/student_account_office/program-and-housing-rates-graduate-students.shtml",
+  "quote": "Fee per Credit Hour (AED)"
+ },
+ "without_ielts": {
+  "answer": "At BITS Pilani Dubai, students who studied in English medium do not need IELTS. Others need TOEFL or IELTS.",
+  "source": "http://www.bits-dubai.ac.ae/downloads/website/ADMISSION_BULLETIN.pdf",
+  "quote": "completed their qualifying examination from a Non-English medium school"
+ },
+ "medicine": {
+  "answer": "Yes, at private universities. Example: Gulf Medical University in Ajman offers a 6-year MD (it replaced MBBS), annual fee AED 155,000 including VAT, IELTS 6.0 needed.",
+  "source": "https://gmu.ac.ae/college-medicine/bachelor-of-medicine-and-bachelor-of-surgery-mbbs/",
+  "quote": "the annual tuition fee is AED 155,000 (inclusive of VAT)"
+ },
+ "nursing": null,
+ "accommodation": null,
+ "spouse": {
+  "value": "Family members of foreign students at UAE universities may stay in the UAE if the student can afford suitable housing.",
+  "source": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-studying-in-the-uae",
+  "quote": "Family members of foreign students studying at the UAE’s universities may stay"
+ },
+ "visa": {
+  "name": "Student residence visa (sponsored by the university or by a parent resident in the UAE)",
+  "application_fee": {
+   "value": "Dubai: residence permit AED 200, plus AED 10 Knowledge and AED 10 Innovation Dirham; AED 500 more if applied inside the country; delivery AED 20. Rises by AED 100 a year after two years. Medical test and insurance are extra.",
+   "source": "https://www.gdrfad.gov.ae/en/services/f52024e0-b812-11ed-5210-4cd98f768936",
+   "quote": "Residence permit fee: AED200"
+  },
+  "funds": [],
+  "processing_time": {
+   "value": "Dubai (GDRFA): about 48 hours for the residence permit service.",
+   "source": "https://www.gdrfad.gov.ae/en/services/f52024e0-b812-11ed-5210-4cd98f768936",
+   "quote": "48.0 Hour(s)"
+  },
+  "age_limit": null,
+  "success_rate": null,
+  "work_while_studying": null,
+  "post_study": {
+   "value": "Federal rules (ICP): a student may stay 180 days after completing studies. Dubai lists a 60-day grace period after the permit expires or is cancelled.",
+   "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e64",
+   "quote": "allowed to remain in the UAE for 180 days after the completion"
+  },
+  "language_test": {
+   "value": "The visa lists no language test. Universities set English rules.",
+   "source": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-studying-in-the-uae",
+   "quote": "you must submit a certificate issued by the university"
+  },
+  "documents": [
+   {
+    "item": "Recent colour photo with white background",
+    "source": "https://www.gdrfad.gov.ae/en/services/f52024e0-b812-11ed-5210-4cd98f768936"
+   },
+   {
+    "item": "Passport copy",
+    "source": "https://www.gdrfad.gov.ae/en/services/f52024e0-b812-11ed-5210-4cd98f768936"
+   },
+   {
+    "item": "Medical fitness examination",
+    "source": "https://www.gdrfad.gov.ae/en/services/f52024e0-b812-11ed-5210-4cd98f768936"
+   },
+   {
+    "item": "ID receipt (Emirates ID)",
+    "source": "https://www.gdrfad.gov.ae/en/services/f52024e0-b812-11ed-5210-4cd98f768936"
+   },
+   {
+    "item": "Health insurance",
+    "source": "https://www.gdrfad.gov.ae/en/services/f52024e0-b812-11ed-5210-4cd98f768936"
+   },
+   {
+    "item": "Passport valid at least 6 months",
+    "source": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e64"
+   },
+   {
+    "item": "University certificate showing the length of study",
+    "source": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-studying-in-the-uae"
+   }
+  ],
+  "steps": [
+   "Get admission to an accredited UAE university",
+   "The university sponsors and applies for the entry permit",
+   "Enter the UAE and take the medical test",
+   "Complete residence permit and Emirates ID within 60 days of entry"
+  ],
+  "apply_where": {
+   "value": "Through the university, then GDRFA (Dubai) or ICP (other emirates).",
+   "source": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-studying-in-the-uae",
+   "quote": "Universities facilitate the process of getting a visa for the students."
+  },
+  "common_refusal_reasons": null
+ },
+ "scholarships": [
+  {
+   "name": "Khalifa University Graduate Scholarship for International Students (Master's)",
+   "provider": "Khalifa University, Abu Dhabi",
+   "level": [
+    "PG"
+   ],
+   "amount": "Tier I and II: full tuition. Tier III: 50% tuition",
+   "covers": "Tuition by tier, textbooks, insurance, flights, visa fees; housing for eligible Tier I and II.",
+   "eligibility": "Full-time international master's applicants; assessed with admission.",
+   "deadline": "Apply with admission; see the university calendar",
+   "cycle": "Every intake",
+   "round": "standing",
+   "url": "https://www.ku.ac.ae/scholarship/graduate-research-teaching-scholarship-for-international-students",
+   "quote": "Full coverage of tuition fees.",
+   "indian_eligibility_quote": "support qualified international students enrolled in graduate programs"
+  },
+  {
+   "name": "BITS Pilani Dubai merit scholarship",
+   "provider": "BITS Pilani, Dubai Campus",
+   "level": [
+    "UG"
+   ],
+   "amount": "10% to 40% off first-year tuition by Class 12 marks (70% and up); 50% for board toppers with 90%+",
+   "covers": "First-year tuition only.",
+   "eligibility": "Based on Class 12 aggregate; CBSE and other boards.",
+   "deadline": "Given with admission",
+   "cycle": "2026-27",
+   "round": "standing",
+   "url": "http://www.bits-dubai.ac.ae/downloads/website/ADMISSION_BULLETIN.pdf",
+   "quote": "aggregate of 95% or above",
+   "indian_eligibility_quote": "CBSE-India or any other State, National"
+  },
+  {
+   "name": "MAHE Dubai International Student Scholarship",
+   "provider": "Manipal Academy of Higher Education, Dubai",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "Up to 50% of first-year tuition",
+   "covers": "Tuition.",
+   "eligibility": "Depends on where you live and your last grades.",
+   "deadline": "Ask with your application",
+   "cycle": "Standing",
+   "round": "standing",
+   "url": "https://www.manipaldubai.com/international-students/international-students-scholarships",
+   "quote": "International Students can earn a scholarship of upto 50%",
+   "indian_eligibility_quote": "MAHE Dubai invites applications from all over the globe"
+  },
+  {
+   "name": "Khalifa University PhD Scholarships",
+   "provider": "Khalifa University, Abu Dhabi",
+   "level": [
+    "PhD"
+   ],
+   "amount": null,
+   "covers": "Full or partial tuition, monthly stipend, accommodation, insurance, travel support (depends on award).",
+   "eligibility": "Merit-based; ask to be considered in the admission application.",
+   "deadline": "Apply with admission",
+   "cycle": "Every intake",
+   "round": "standing",
+   "url": "https://www.ku.ac.ae/scholarships-postgraduate",
+   "quote": "Khalifa University offers highly competitive, merit-based PhD scholarships to outstanding students",
+   "indian_eligibility_quote": "travel assistance to/from the UAE (for students residing abroad)"
+  },
+  {
+   "name": "Middlesex University Dubai International Study Grant",
+   "provider": "Middlesex University Dubai",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": null,
+   "covers": "Part of tuition; amount set case by case.",
+   "eligibility": "International applicants to foundation, undergraduate and postgraduate programmes. AED 3,000 deposit.",
+   "deadline": "Assessed with your application",
+   "cycle": "2027 intake",
+   "round": "standing",
+   "url": "https://www.mdx.ac.ae/scholarships-and-grants",
+   "quote": "International students studying at all programme levels can redeem",
+   "indian_eligibility_quote": "Eligibility: International applicants for our International Foundation Programme"
+  },
+  {
+   "name": "Heriot-Watt Dubai Future Made for Success Scholarship",
+   "provider": "Heriot-Watt University Dubai",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "AED 5,000",
+   "covers": "One-off discount on tuition.",
+   "eligibility": "Undergraduate and taught postgraduate students with an offer; pay the deposit in the window.",
+   "deadline": "9 January 2027",
+   "cycle": "January 2027",
+   "round": "open",
+   "url": "https://www.hw.ac.uk/dubai/study/fees-and-funding/scholarships-and-discounts/future-made-for-success-scholarship",
+   "quote": "Award value AED5,000",
+   "indian_eligibility_quote": "This award is applicable to Degree Entry, Undergraduate, and Postgraduate students"
+  }
+ ]
+}

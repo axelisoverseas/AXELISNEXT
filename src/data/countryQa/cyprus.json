@@ -1,0 +1,194 @@
+{
+ "country": "cyprus",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "Usually at least 3 semesters full time (about 18 months, 90 ECTS)",
+   "source": "https://www.cut.ac.cy/studies/masters/admission/faq/?languageId=1",
+   "quote": "minimum duration is 3 semesters",
+   "snippet": true
+  },
+  "tuition": [
+   {
+    "label": "Public: Cyprus University of Technology, any nationality",
+    "value": "EUR 5,125 for the whole programme (some self-funded programmes cost more)",
+    "source": "https://www.cut.ac.cy/students/practical-information/tuition-and-fees/?languageId=1",
+    "quote": "Regardless of the language of instruction and student nationality: €5,125 (total)"
+   },
+   {
+    "label": "Private: University of Nicosia, non-EU, 90 ECTS (2026-27)",
+    "value": "EUR 12,060 to 15,750 for most 90 ECTS master's",
+    "source": "https://www.unic.ac.cy/wp-content/uploads/2026/10/UNIC-NIC-Tuition-Fees-NonEU-EN-2026-2027.pdf",
+    "quote": "Computer Science 90 134 12,060"
+   }
+  ],
+  "entry": null,
+  "language": {
+   "value": "University of Nicosia: IELTS 6.5, TOEFL iBT 79 or equivalent, or a first degree taught in English",
+   "source": "https://www.unic.ac.cy/nicosia/study-at-unic/admission-requirements/",
+   "quote": "IELTS 6.5 and above"
+  },
+  "english_taught": {
+   "value": "Yes at private universities such as Nicosia. Public universities teach mainly in Greek, with some programmes in English.",
+   "source": "https://www.unic.ac.cy/nicosia/study-at-unic/admission-requirements/",
+   "quote": "postgraduate programme of study offered in English"
+  },
+  "mba": {
+   "value": "University of Nicosia (private) Business Administration master's: 90 ECTS, EUR 15,750 total for non-EU",
+   "source": "https://www.unic.ac.cy/wp-content/uploads/2026/10/UNIC-NIC-Tuition-Fees-NonEU-EN-2026-2027.pdf",
+   "quote": "Business Administration 90 175 15,750"
+  }
+ },
+ "after_12th": {
+  "entry": {
+   "value": "A recognised school leaving certificate is the minimum. University of Nicosia lists Indian Class 12 at 70% or more for standard entry.",
+   "source": "https://www.unic.ac.cy/nicosia/study-at-unic/admission-requirements/",
+   "quote": "The minimum admission requirement is a recognised High School Leaving Certificate"
+  },
+  "tuition": [
+   {
+    "label": "Public: Cyprus University of Technology bachelor's, non-EU (mainly Greek-taught; confirm)",
+    "value": "EUR 6,834 a year",
+    "source": "https://www.cut.ac.cy/students/practical-information/tuition-and-fees/?languageId=1",
+    "quote": "Students from non-EU countries: €6,834 annually"
+   },
+   {
+    "label": "Private: University of Nicosia business bachelor's, non-EU",
+    "value": "EUR 10,320 a year",
+    "source": "https://www.unic.ac.cy/wp-content/uploads/2026/10/UNIC-NIC-Tuition-Fees-NonEU-EN-2026-2027.pdf",
+    "quote": "Business Administration 240 172 10,320"
+   }
+  ],
+  "language": {
+   "value": "University of Nicosia undergraduate in English: IELTS 6 or TOEFL iBT 72, or its placement test with English support",
+   "source": "https://www.unic.ac.cy/nicosia/study-at-unic/admission-requirements/",
+   "quote": "IELTS 6 and above"
+  }
+ },
+ "free": {
+  "answer": "No. Non-EU students pay tuition at public universities, for example EUR 6,834 a year for a bachelor's at Cyprus University of Technology.",
+  "source": "https://www.cut.ac.cy/students/practical-information/tuition-and-fees/?languageId=1",
+  "quote": "Students from non-EU countries: €6,834 annually"
+ },
+ "without_ielts": {
+  "answer": "At University of Nicosia a first degree taught in English meets the master's requirement. Other accepted proofs include TOEFL and its own placement test.",
+  "source": "https://www.unic.ac.cy/nicosia/study-at-unic/admission-requirements/",
+  "quote": "Master students satisfy the English requirements if their first degree was taught"
+ },
+ "medicine": {
+  "answer": "Yes, at the private University of Nicosia: 6-year MD in English, EUR 24,000 a year, with IELTS 6.5 if prior study was not in English. The University of Cyprus (public) medicine degree is taught in Greek.",
+  "source": "https://www.unic.ac.cy/med/doctor-of-medicine-md-degree/",
+  "quote": "EUR 24,000 for the 6-year MD"
+ },
+ "nursing": {
+  "value": "University of Nicosia (private) nursing bachelor's: EUR 10,800 a year for non-EU",
+  "source": "https://www.unic.ac.cy/wp-content/uploads/2026/04/NIC-Tuition-Fees-NonEU-EN-26-27.pdf",
+  "quote": "Nursing 240 180 10,800"
+ },
+ "accommodation": {
+  "label": "Furnished, with utilities (Cyprus University of Technology, Limassol)",
+  "value": "EUR 400 to 600 a month",
+  "source": "https://www.cut.ac.cy/students/practical-information/cost_of_living/?languageId=1",
+  "quote": "400 - 600 euro per month"
+ },
+ "spouse": {
+  "value": "Not at the start. Family reunification needs two years of legal residence in Cyprus.",
+  "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/family-member-cyprus_en",
+  "quote": "If you have been legally residing in Cyprus for two years"
+ },
+ "visa": {
+  "name": "Student entry permit (M70), then temporary residence permit",
+  "application_fee": {
+   "value": "Example from the government's Mediterranean Institute of Management: visa EUR 140, entry and residence permit EUR 70, aliens register EUR 70. Amounts may differ by institution.",
+   "source": "https://www.gov.cy/mlsi-mim/en/documents/mim-international-students/",
+   "quote": "Student Visa fee currently at €140"
+  },
+  "funds": [
+   {
+    "label": "Example: Mediterranean Institute of Management",
+    "value": "Minimum bank balance of EUR 10,000 in the month before applying",
+    "source": "https://www.gov.cy/mlsi-mim/en/documents/mim-international-students/",
+    "quote": "minimum balance of €10000"
+   }
+  ],
+  "processing_time": null,
+  "age_limit": null,
+  "success_rate": null,
+  "work_while_studying": {
+   "value": "Up to 20 hours a week in term and 38 hours in breaks, only in listed sectors. One government institute says work starts 6 months after arrival.",
+   "source": "https://www.mlsi.gov.cy/mlsi/dl/dl.nsf/page5h_en/page5h_en",
+   "quote": "not more than twenty (20) hours during classes"
+  },
+  "post_study": {
+   "value": "Up to 12 months to seek work or start a business, only after a master's level (level 7) or higher",
+   "source": "https://www.gov.cy/mip-md/en/documents/stay-for-the-purpose-of-job-searching-or-entrepreneurship-after-the-completion-of-studies/",
+   "quote": "maximum twelve (12) months in order to seek employment"
+  },
+  "language_test": null,
+  "documents": [
+   {
+    "item": "Passport valid for the stay or at least 2 years",
+    "source": "https://www.gov.cy/app/uploads/sites/174/2025/12/LIST-SUPPORTING-DOCUMENTS-STUDENTS_MEDU2.docx"
+   },
+   {
+    "item": "Bank certificate and statement, or scholarship certificate",
+    "source": "https://www.gov.cy/app/uploads/sites/174/2025/12/LIST-SUPPORTING-DOCUMENTS-STUDENTS_MEDU2.docx"
+   },
+   {
+    "item": "Police clearance certificate (original)",
+    "source": "https://www.gov.cy/app/uploads/sites/174/2025/12/LIST-SUPPORTING-DOCUMENTS-STUDENTS_MEDU2.docx"
+   },
+   {
+    "item": "Medical tests: hepatitis B and C, HIV, syphilis, chest X-ray",
+    "source": "https://www.gov.cy/app/uploads/sites/174/2025/12/LIST-SUPPORTING-DOCUMENTS-STUDENTS_MEDU2.docx"
+   },
+   {
+    "item": "Acceptance letter",
+    "source": "https://www.gov.cy/app/uploads/sites/174/2025/12/LIST-SUPPORTING-DOCUMENTS-STUDENTS_MEDU2.docx"
+   },
+   {
+    "item": "Bank guarantee for repatriation",
+    "source": "https://www.gov.cy/app/uploads/sites/174/2025/12/LIST-SUPPORTING-DOCUMENTS-STUDENTS_MEDU2.docx"
+   },
+   {
+    "item": "Academic certificates and English proof",
+    "source": "https://www.gov.cy/app/uploads/sites/174/2025/12/LIST-SUPPORTING-DOCUMENTS-STUDENTS_MEDU2.docx"
+   },
+   {
+    "item": "After arrival: health insurance, rental agreement, Cyprus bank certificate, medical tests again",
+    "source": "https://www.gov.cy/app/uploads/sites/174/2025/12/LIST-SUPPORTING-DOCUMENTS-STUDENTS_MEDU2.docx"
+   }
+  ],
+  "steps": [
+   "Get admission and pay the deposit the institution asks",
+   "Send bank, police and medical documents to the institution",
+   "Institution applies for the entry permit",
+   "Travel to Cyprus",
+   "Apply for the residence permit and register with immigration"
+  ],
+  "apply_where": {
+   "value": "Visa from the Cyprus High Commission in New Delhi, or an entry permit from the Civil Registry and Migration Department (usually via your institution)",
+   "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-cyprus_en",
+   "quote": "an entry permit from the Civil Registry and Migration Department"
+  },
+  "common_refusal_reasons": null
+ },
+ "scholarships": [
+  {
+   "name": "UNIC academic merit scholarships",
+   "provider": "University of Nicosia (private)",
+   "level": [
+    "UG"
+   ],
+   "amount": "10% to 50% of tuition based on university grades; first-year awards based on school grades",
+   "covers": "Tuition",
+   "eligibility": "Full-time students. Not for master's, PhD, medicine, veterinary or distance learning.",
+   "deadline": "With the admission application (no fixed date printed)",
+   "cycle": "2026-2027 and standing",
+   "round": "standing",
+   "url": "https://www.unic.ac.cy/nicosia/scholarships-financial-aid/",
+   "quote": "Scholarships are given as a percentage reduction on tuition",
+   "indian_eligibility_quote": "on the basis of the grades of their High School Leaving Certificate"
+  }
+ ]
+}

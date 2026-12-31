@@ -1,0 +1,182 @@
+{
+ "country": "portugal",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "Usually 2 years (120 ECTS), for example at NOVA FCT",
+   "source": "https://www.fct.unl.pt/en/education/course/master-s-biomaterials-and-nanomedicine",
+   "quote": "Duration: 2 years(120 ECTS)"
+  },
+  "tuition": [
+   {
+    "label": "Public: NOVA FCT, MSc Biomaterials and Nanomedicine (taught in Portuguese)",
+    "value": "EUR 7,000 a year for foreign students",
+    "source": "https://www.fct.unl.pt/en/education/course/master-s-biomaterials-and-nanomedicine",
+    "quote": "Tuition fee - Foreign students: 7000€ / year"
+   },
+   {
+    "label": "Public: University of Porto Faculty of Sciences (2025-26)",
+    "value": "EUR 3,500 a year international",
+    "source": "https://sigarra.up.pt/fcup/en/web_base.gera_pagina?p_pagina=propinas+mestrado+2025%2F2026",
+    "quote": "3,500€",
+    "snippet": true
+   }
+  ],
+  "entry": {
+   "value": "A bachelor's degree. One NOVA master's (EMLDS) accepts a minimum of 180 ECTS and counts a typical 3-year bachelor's as 180. Other programmes set their own rules.",
+   "source": "https://emlds.fcsh.unl.pt/for-applicants/application-submission/",
+   "quote": "corresponding to a minimum of 180 ECTS credits"
+  },
+  "language": {
+   "value": "Depends on the programme. Técnico Lisbon asks non-native English speakers for TOEFL iBT above 65 or IELTS above 5. EMLDS asks for IELTS 6.5.",
+   "source": "https://tecnico.ulisboa.pt/en/education/study-at-tecnico/applications/international-students/",
+   "quote": "TOEFL iBT (score above 65) or IELTS (score above 5)"
+  },
+  "english_taught": {
+   "value": "Some master's are taught in English, many are in Portuguese. EMLDS (NOVA) requires English at CEFR B2.",
+   "source": "https://emlds.fcsh.unl.pt/for-applicants/application-submission/",
+   "quote": "minimum English proficiency level of CEFR B2"
+  },
+  "mba": null
+ },
+ "after_12th": {
+  "entry": {
+   "value": "Non-EU students apply through the international student route with a school certificate that would let them enter university at home. Universities set entrance checks.",
+   "source": "https://tecnico.ulisboa.pt/en/education/study-at-tecnico/applications/international-students/",
+   "quote": "high school certificate or equivalent, which in their country of origin allows"
+  },
+  "tuition": [
+   {
+    "label": "Public: Porto Polytechnic health school, undergraduate, international",
+    "value": "EUR 3,500 (period not stated on page)",
+    "source": "https://www.ess.ipp.pt/international/international-students/what-is-the-value-of-fees?set_language=en",
+    "quote": "Undergraduate courses: 3,500.00 €"
+   }
+  ],
+  "language": {
+   "value": "Técnico Lisbon: B1 Portuguese certificate, or B1 English for bachelor's programmes taught in English.",
+   "source": "https://tecnico.ulisboa.pt/en/education/study-at-tecnico/applications/international-students/",
+   "quote": "Certificate of English language proficiency (B1 level) for Bachelor’s degree programs"
+  }
+ },
+ "free": {
+  "answer": "No. Indian students pay the international tuition fee at public universities, for example EUR 7,000 a year at NOVA FCT.",
+  "source": "https://www.fct.unl.pt/en/education/course/master-s-biomaterials-and-nanomedicine",
+  "quote": "Tuition fee - Foreign students: 7000€ / year"
+ },
+ "without_ielts": {
+  "answer": "Some programmes waive the test if your earlier degree was taught in English (EMLDS at NOVA does, with proof). Others ask for a test.",
+  "source": "https://emlds.fcsh.unl.pt/for-applicants/application-submission/",
+  "quote": "completed a degree in which English was the medium of instruction"
+ },
+ "medicine": {
+  "answer": "Yes. NOVA Medical School (public) has a 6-year Integrated Master's in Medicine for international students, in English or Portuguese, EUR 18,000 a year (2026/2027). Places are few (20 in 2026/27).",
+  "source": "https://www.nms.unl.pt/en-us/education/international-student/integrated-masters-in-medicine",
+  "quote": "€18.000,00 /year"
+ },
+ "nursing": null,
+ "accommodation": {
+  "label": "University of Porto residence, foreign master's and PhD students",
+  "value": "EUR 271.80 a month for a single room; private rooms cost more",
+  "source": "https://www.up.pt/portal/en/sasup/accommodation/prices/",
+  "quote": "271,80€"
+ },
+ "spouse": {
+  "value": "Yes. A student with a study residence permit is entitled to family reunification with a spouse and minor or dependent children.",
+  "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-portugal_en",
+  "quote": "you are entitled to family reunification with"
+ },
+ "visa": {
+  "name": "D4 residence visa for study (courses over 1 year)",
+  "application_fee": {
+   "value": "EUR 110 (about ₹11,900), plus VFS service charge of about ₹3,384",
+   "source": "https://www.vfsglobal.com/one-pager/portugal/india/english/index.html",
+   "quote": "₹11,900 (EUR 110)",
+   "snippet": true
+  },
+  "funds": [
+   {
+    "label": "Monthly means: 100% of the minimum wage for the first adult",
+    "value": "100% of the national minimum wage",
+    "source": "https://aima.gov.pt/pt/temas-transversais/meios-de-subsistencia",
+    "quote": "Primeiro adulto, 100% do salário mínimo"
+   },
+   {
+    "label": "National minimum wage from 1 January 2027",
+    "value": "EUR 970 a month",
+    "source": "https://portugal.gov.pt/gc25/governo/comunicados-do-conselho-de-ministros/comunicado-do-conselho-de-ministros-de-16-de-dezembro-de-2026",
+    "quote": "Salário Mínimo Nacional (SMN) em 970 euros a partir de 1 de janeiro"
+   }
+  ],
+  "processing_time": {
+   "value": "60 calendar days, counted from when the file reaches the embassy in New Delhi",
+   "source": "https://www.vfsglobal.com/one-pager/portugal/india/english/pdf/d4-checklist.pdf",
+   "quote": "The standard processing time of a D4 visa application is 60"
+  },
+  "age_limit": null,
+  "success_rate": null,
+  "work_while_studying": {
+   "value": "Allowed: students with a study residence permit may work as employees or self-employed alongside studies. No weekly hour limit is stated.",
+   "source": "https://aima.gov.pt/pt/estudar/autorizacao-de-residencia-emitida-a-estudantes-do-ensino-superior-art-o-91",
+   "quote": "podem exercer atividade profissional, subordinada ou independente"
+  },
+  "post_study": {
+   "value": "Graduates can switch to a residence permit to work, employed or self-employed.",
+   "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-portugal_en",
+   "quote": "You can work as an employee or in self-employment after your studies"
+  },
+  "language_test": null,
+  "documents": [
+   {
+    "item": "Visa application form and 2 photos",
+    "source": "https://www.vfsglobal.com/one-pager/portugal/india/english/pdf/d4-checklist.pdf"
+   },
+   {
+    "item": "Passport, issued within 10 years, 2 empty pages",
+    "source": "https://www.vfsglobal.com/one-pager/portugal/india/english/pdf/d4-checklist.pdf"
+   },
+   {
+    "item": "Personal cover letter",
+    "source": "https://www.vfsglobal.com/one-pager/portugal/india/english/pdf/d4-checklist.pdf"
+   },
+   {
+    "item": "School and degree certificates, state attestation plus MEA apostille",
+    "source": "https://www.vfsglobal.com/one-pager/portugal/india/english/pdf/d4-checklist.pdf"
+   },
+   {
+    "item": "6 months of original bank statements and 3 years of ITRs, or a sponsor's term of responsibility",
+    "source": "https://www.vfsglobal.com/one-pager/portugal/india/english/pdf/d4-checklist.pdf"
+   },
+   {
+    "item": "Travel insurance with EUR 30,000 cover",
+    "source": "https://www.vfsglobal.com/one-pager/portugal/india/english/pdf/d4-checklist.pdf"
+   },
+   {
+    "item": "Police clearance from the Regional Passport Office, apostilled (valid 3 months)",
+    "source": "https://www.vfsglobal.com/one-pager/portugal/india/english/pdf/d4-checklist.pdf"
+   },
+   {
+    "item": "Proof of accommodation",
+    "source": "https://www.vfsglobal.com/one-pager/portugal/india/english/pdf/d4-checklist.pdf"
+   },
+   {
+    "item": "Proof of admission",
+    "source": "https://www.vfsglobal.com/one-pager/portugal/india/english/pdf/d4-checklist.pdf"
+   }
+  ],
+  "steps": [
+   "Get admission",
+   "Apostille certificates and police clearance",
+   "Apply through VFS; an interview at the embassy is possible",
+   "Travel on the 4-month visa",
+   "Apply to AIMA for the residence permit"
+  ],
+  "apply_where": {
+   "value": "Through VFS Global, decided by the Embassy of Portugal in New Delhi (or the Goa consulate for its area)",
+   "source": "https://www.vfsglobal.com/one-pager/portugal/india/english/pdf/d4-checklist.pdf",
+   "quote": "the application reaches the Consular Section of the Embassy of Portugal"
+  },
+  "common_refusal_reasons": null
+ },
+ "scholarships": []
+}

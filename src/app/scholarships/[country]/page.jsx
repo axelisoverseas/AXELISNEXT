@@ -17,7 +17,7 @@ function load(slug) {
   const c = COUNTRY_LANDING[slug];
   const f = factsFor(slug);
   if (!c || !f || !SCHOLARSHIP_SLUGS.includes(slug)) return null;
-  return { c, f, list: f.scholarships || [] };
+  return { c, f: { ...f, checked: f.scholarships_checked || f.checked }, list: f.scholarships || [] };
 }
 
 const titleFor = (c) => `Scholarships for Indian Students in ${c.name} (2027 Intake)`;
@@ -36,6 +36,13 @@ export async function generateMetadata({ params }) {
   };
 }
 
+const ROUND = {
+  open: ['Open on 31 Dec 2026', 'bg-[#E7F6EC] text-[#166534] border-[#A7DDB8]'],
+  opens: ['Opens January 2027', 'bg-[#E7F6EC] text-[#166534] border-[#A7DDB8]'],
+  standing: ['Runs with admission or every year', 'bg-[var(--color-tint)] text-[var(--color-navy)] border-[var(--color-rule)]'],
+  closed: ['Closed on 31 Dec 2026', 'bg-[#FFF4F2] text-[#9A3412] border-[#F3C6BE]'],
+};
+
 const LEVEL = { UG: "Bachelor's", PG: "Master's", PhD: 'PhD', MBA: 'MBA' };
 
 function ScholarshipCard({ s, here }) {
@@ -47,10 +54,11 @@ function ScholarshipCard({ s, here }) {
             {LEVEL[l] || l}
           </span>
         ))}
+        {ROUND[s.round] && <span className={`px-3 py-1 rounded-full border text-sm font-semibold ${ROUND[s.round][1]}`}>{ROUND[s.round][0]}</span>}
       </div>
       <h3 className="text-xl font-bold leading-snug">{s.name}</h3>
       <p className="text-base text-[var(--color-dim)] mt-1">{s.provider}</p>
-      <p className="mt-4 rounded-xl bg-[#FFF1B8] px-4 py-3 text-xl font-extrabold text-[var(--color-navy)] leading-snug">{s.amount}</p>
+      {s.amount && <p className="mt-4 rounded-xl bg-[#FFF1B8] px-4 py-3 text-xl font-extrabold text-[var(--color-navy)] leading-snug">{s.amount}</p>}
       {s.covers && <p className="text-base text-[var(--color-navy)]/85 mt-2"><Rich text={s.covers} here={here} /></p>}
       <dl className="mt-5 space-y-3 text-base">
         {s.eligibility && (
@@ -159,7 +167,7 @@ export default async function CountryScholarshipsPage({ params }) {
       <SectionShell
         id="list"
         title={`Scholarships open to Indian students in ${c.the}`}
-        intro="Each one links to the body that runs it. Amounts and deadlines are as published for the cycle shown; check the official page before you apply."
+        intro={`Each one links to the body that runs it. Amounts, deadlines and open or closed status are as published on ${checkedLabel(f.checked)}; check the official page before you apply.`}
       >
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {list.map((s) => <ScholarshipCard key={s.name} s={s} here={here} />)}

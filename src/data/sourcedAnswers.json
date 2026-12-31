@@ -1,0 +1,1296 @@
+{
+ "ielts-toefl-pte-duolingo-fees": {
+  "title": "IELTS, TOEFL, PTE and Duolingo test fees in India, in rupees (2027)",
+  "dek": "IELTS costs ₹20,900 from 1 January 2027, PTE ₹18,900 and TOEFL ₹15,729. The Duolingo English Test is US$70. These are the test owners' own prices, checked 31 December 2026.",
+  "related": {
+   "href": "/test-prep",
+   "label": "Coaching from ₹460 a session"
+  },
+  "sections": [
+   {
+    "h2": "IELTS exam fee in India in rupees",
+    "body": [
+     "The fee went up on 1 January 2027. IDP runs every IELTS test in India, so the price is the same at every centre, including Bangalore, Hyderabad and Delhi."
+    ],
+    "facts": [
+     {
+      "label": "IELTS Academic or General, from 1 January 2027",
+      "value": "₹20,900 (UKVI ₹21,150)",
+      "source": "https://ieltsidpindia.com/information/test-fee"
+     },
+     {
+      "label": "If booked by 31 December 2026",
+      "value": "₹19,000",
+      "source": "https://ieltsidpindia.com/information/test-fee"
+     },
+     {
+      "label": "One Skill Retake",
+      "value": "₹12,650 up to 31 Dec 2026; ₹13,900 from 1 Jan 2027",
+      "source": "https://ieltsidpindia.com/information/test-fee"
+     }
+    ]
+   },
+   {
+    "h2": "TOEFL iBT exam and registration fee in India in rupees",
+    "facts": [
+     {
+      "label": "TOEFL iBT registration, India",
+      "value": "₹15,729",
+      "source": "https://www.in.ets.org/toefl/test-takers/ibt/register/fees.html"
+     },
+     {
+      "label": "TOEFL fee waiver",
+      "value": "50% voucher only for US high school seniors with need. Not open to students in India",
+      "source": "https://www.in.ets.org/toefl/test-takers/ibt/register/fees.html"
+     }
+    ]
+   },
+   {
+    "h2": "PTE Academic fee in India in rupees",
+    "body": [
+     "Pearson prices the test by the country you sit it in."
+    ],
+    "facts": [
+     {
+      "label": "PTE Academic, India",
+      "value": "₹18,900",
+      "source": "https://www.pearsonpte.com/bin/pearson/ess-pricing-api?country=IN"
+     }
+    ]
+   },
+   {
+    "h2": "PTE fees in the USA, UK, Canada, Australia and New Zealand",
+    "facts": [
+     {
+      "label": "USA",
+      "value": "US$275",
+      "source": "https://www.pearsonpte.com/bin/pearson/ess-pricing-api?country=US"
+     },
+     {
+      "label": "UK",
+      "value": "£230",
+      "source": "https://www.pearsonpte.com/bin/pearson/ess-pricing-api?country=GB"
+     },
+     {
+      "label": "Canada",
+      "value": "CAD 360",
+      "source": "https://www.pearsonpte.com/bin/pearson/ess-pricing-api?country=CA"
+     },
+     {
+      "label": "Australia",
+      "value": "AUD 499",
+      "source": "https://www.pearsonpte.com/bin/pearson/ess-pricing-api?country=AU"
+     },
+     {
+      "label": "New Zealand",
+      "value": "NZD 505",
+      "source": "https://www.pearsonpte.com/bin/pearson/ess-pricing-api?country=NZ"
+     }
+    ]
+   },
+   {
+    "h2": "Duolingo English Test cost in India",
+    "body": [
+     "The Duolingo test is paid per test, in US dollars. There is no yearly fee, and no official rupee price: your card's exchange rate decides the rupee amount."
+    ],
+    "facts": [
+     {
+      "label": "Duolingo English Test fee",
+      "value": "US$70 (no official ₹price found)",
+      "source": "https://blog.englishtest.duolingo.com/duolingo-english-test-readiness/"
+     },
+     {
+      "label": "Fee waivers",
+      "value": "No direct application. Institutions request waivers for students in financial need",
+      "source": "https://blog.englishtest.duolingo.com/duolingo-access-program/"
+     }
+    ]
+   },
+   {
+    "h2": "Which test does your visa accept?",
+    "body": [
+     "A university can accept a test that the visa office does not. Check both before you pay."
+    ],
+    "facts": [
+     {
+      "label": "UK visa English test list",
+      "value": "PTE Academic UKVI and IELTS for UKVI are SELT tests. Duolingo and TOEFL are not on the SELT list",
+      "source": "https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt"
+     },
+     {
+      "label": "Australia visa",
+      "value": "PTE Academic accepted when taken at a test centre. Online at-home tests are not accepted",
+      "source": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language"
+     },
+     {
+      "label": "Canada post-study work permit",
+      "value": "PTE Core is listed. PTE Academic and Duolingo are not",
+      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility/language-results.html"
+     },
+     {
+      "label": "New Zealand student visa guide (English-language study)",
+      "value": "PTE Academic 36, TOEFL iBT 35 or IELTS 5.0. Duolingo not listed",
+      "source": "https://www.immigration.govt.nz/assets/inz/documents/forms-and-guides/inz1013.pdf"
+     },
+     {
+      "label": "Germany student visa from India",
+      "value": "IELTS accepted. Duolingo, PTE and TOEFL home edition are not",
+      "source": "https://india.diplo.de/in-en/service/2756350-2756350"
+     }
+    ]
+   },
+   {
+    "h2": "How long scores last, and retake rules",
+    "facts": [
+     {
+      "label": "IELTS validity",
+      "value": "Partners recommend 2 years",
+      "source": "https://ieltsidpindia.com/information/ielts-results"
+     },
+     {
+      "label": "TOEFL validity",
+      "value": "2 years",
+      "source": "https://www.ets.org/content/dam/ets-india/pdfs/toefl/toefl-ibt-bulletin.pdf"
+     },
+     {
+      "label": "PTE validity",
+      "value": "2 years",
+      "source": "https://www.pearsonpte.com/content/dam/ELL/pte/pearsonpte/pdfs/test-taker-handbook-pte-academic.pdf"
+     },
+     {
+      "label": "Duolingo validity",
+      "value": "2 years",
+      "source": "https://englishtest-static.duolingo.com/media/resources/test-taker-guide/DET%20Guide%20EN.pdf"
+     },
+     {
+      "label": "IELTS retakes",
+      "value": "No limit",
+      "source": "https://ieltsidpindia.com/information/ielts-results"
+     },
+     {
+      "label": "TOEFL retakes",
+      "value": "No limit, but once in any 3-day period",
+      "source": "https://www.ets.org/content/dam/ets-india/pdfs/toefl/toefl-ibt-bulletin.pdf"
+     },
+     {
+      "label": "PTE retakes",
+      "value": "More than once a month allowed, up to 12 times in 12 months; book again only after your last scores",
+      "source": "https://www.pearsonpte.com/content/dam/ELL/pte/pearsonpte/pdfs/test-taker-handbook-pte-academic.pdf"
+     },
+     {
+      "label": "Duolingo retakes",
+      "value": "Up to 3 tests in 30 days",
+      "source": "https://englishtest-static.duolingo.com/media/resources/test-taker-guide/DET%20Guide%20EN.pdf"
+     }
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is the PTE fee in India? Has it increased?",
+    "a": "Pearson's price service shows ₹18,900. An older Pearson India page still shows ₹18,000. We found no official notice giving the date of the change.",
+    "source": "https://www.pearsonpte.com/bin/pearson/ess-pricing-api?country=IN"
+   },
+   {
+    "q": "Is there an IELTS or TOEFL fee waiver for Indian students?",
+    "a": "We found no official IELTS or TOEFL fee waiver for students in India. The TOEFL fee reduction is only for US high school seniors.",
+    "source": "https://www.in.ets.org/toefl/test-takers/ibt/register/fees.html"
+   },
+   {
+    "q": "In which countries is PTE valid?",
+    "a": "Pearson lists wide acceptance for study. For visas, check the government list. Where a UK visa needs a SELT, take PTE Academic UKVI. Australia and New Zealand accept PTE Academic. Germany's missions in India do not accept PTE for student visas.",
+    "source": "https://www.pearsonpte.com/pte-academic/"
+   },
+   {
+    "q": "Can I practise for free?",
+    "a": "ETS offers free full-length TOEFL practice tests. Duolingo has a free practice test that you can take many times.",
+    "source": "https://www.ets.org/toefl/test-takers/ibt/prepare.html"
+   }
+  ],
+  "updatedOn": "2026-12-31",
+  "question": "IELTS, TOEFL, PTE and Duolingo test fees in India, in rupees (2027)",
+  "sourced": true
+ },
+ "ielts-exam-guide": {
+  "title": "IELTS for Indian students: syllabus, exam dates, booking and results",
+  "dek": "Four sections, 2 hours 45 minutes, results in 1 to 2 days on computer. How to book in India, what the average Indian score is, and when a waiver is real.",
+  "related": {
+   "href": "/test-prep",
+   "label": "1-on-1 IELTS coaching"
+  },
+  "sections": [
+   {
+    "h2": "IELTS syllabus: what the test covers",
+    "body": [
+     "The syllabus is the same worldwide. Academic and General Training differ only in Reading and Writing."
+    ],
+    "facts": [
+     {
+      "label": "Sections",
+      "value": "Listening, Reading, Writing, Speaking",
+      "source": "https://ielts.org/take-a-test/test-types/ielts-academic-test"
+     },
+     {
+      "label": "Total test time",
+      "value": "2 hours 45 minutes",
+      "source": "https://ielts.org/take-a-test/test-types/ielts-academic-test"
+     },
+     {
+      "label": "Section times",
+      "value": "Listening about 30 min, Reading 60, Writing 60, Speaking 11 to 14",
+      "source": "https://ielts.org/take-a-test/test-types/ielts-academic-test"
+     },
+     {
+      "label": "Band scale",
+      "value": "1 to 9",
+      "source": "https://ieltsidpindia.com/information/ielts-results"
+     }
+    ]
+   },
+   {
+    "h2": "How to book the IELTS exam in India",
+    "body": [
+     "On the IDP India site: select a test date, enter personal details, add more information, then pay.",
+     "You need a valid passport. Book early for the months before a big intake."
+    ],
+    "facts": [
+     {
+      "label": "Booking page",
+      "value": "IDP India registration",
+      "source": "https://ieltsidpindia.com/registration/registration"
+     }
+    ]
+   },
+   {
+    "h2": "IELTS exam dates in India",
+    "facts": [
+     {
+      "label": "Exam dates",
+      "value": "IELTS on Paper has 48 fixed dates a year, usually Thursdays and Saturdays. Check the date list for your city. The published list covers 2026.",
+      "source": "https://ieltsidpindia.com/registration/ielts-test-dates-india"
+     }
+    ]
+   },
+   {
+    "h2": "When IELTS results come",
+    "facts": [
+     {
+      "label": "Results, on computer (India)",
+      "value": "1 to 2 days",
+      "source": "https://ieltsidpindia.com/information/ielts-results"
+     },
+     {
+      "label": "Results, on paper",
+      "value": "7 days; IELTS for UKVI on paper 13 days",
+      "source": "https://ieltsidpindia.com/information/ielts-results"
+     },
+     {
+      "label": "One Skill Retake",
+      "value": "Retake one of four skills within 60 days, once per test",
+      "source": "https://ielts.org/take-a-test/booking-your-test/one-skill-retake"
+     },
+     {
+      "label": "One Skill Retake results",
+      "value": "3 to 5 days",
+      "source": "https://ielts.org/take-a-test/booking-your-test/one-skill-retake"
+     }
+    ]
+   },
+   {
+    "h2": "Is IELTS tough for Indian students?",
+    "body": [
+     "The official averages say where marks are lost. Writing is the lowest section for Indian test takers, so that is where practice pays most."
+    ],
+    "facts": [
+     {
+      "label": "Average overall band, Indian nationals, Academic, 2024-25",
+      "value": "6.58 (L 6.41, R 6.94, W 6.24, S 6.47)",
+      "source": "https://ielts.org/cdn/ielts-downloadable-assets/ielts-research/ielts-research-data/ielts-test-taker-performance-data-2024-2025.xlsx"
+     },
+     {
+      "label": "Average overall band, Indian nationals, General Training, 2024-25",
+      "value": "6.50",
+      "source": "https://ielts.org/cdn/ielts-downloadable-assets/ielts-research/ielts-research-data/ielts-test-taker-performance-data-2024-2025.xlsx"
+     }
+    ]
+   },
+   {
+    "h2": "IELTS waiver for Indian students",
+    "facts": [
+     {
+      "label": "Who decides",
+      "value": "A test waiver is decided by each university or visa authority, not by IELTS. Germany's missions in India say not to rely on language of instruction letters.",
+      "source": "https://india.diplo.de/in-en/service/2546328-2546328"
+     }
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How much is the IELTS fee now?",
+    "a": "₹20,900 from 1 January 2027 for Academic or General Training, and ₹21,150 for the UKVI version.",
+    "source": "https://ieltsidpindia.com/information/test-fee"
+   },
+   {
+    "q": "Can I retake only one section of IELTS?",
+    "a": "Yes. One Skill Retake lets you retake one of the four skills within 60 days, once per test.",
+    "source": "https://ielts.org/take-a-test/booking-your-test/one-skill-retake"
+   }
+  ],
+  "updatedOn": "2026-12-31",
+  "question": "IELTS for Indian students: syllabus, exam dates, booking and results",
+  "sourced": true
+ },
+ "toefl-guide": {
+  "title": "TOEFL iBT for Indian students: fees, sections, scores and free practice test",
+  "dek": "The TOEFL iBT costs ₹15,729 in India and has been scored from 1 to 6 since January 2026. It is not compulsory for the US: each university sets its own rule.",
+  "related": {
+   "href": "/test-prep",
+   "label": "1-on-1 TOEFL coaching"
+  },
+  "sections": [
+   {
+    "h2": "Is TOEFL compulsory or necessary for Indian students?",
+    "body": [
+     "Not always. Each university sets its own rule. Harvard's graduate school accepts TOEFL or IELTS, or a degree from a college that teaches mainly in English."
+    ],
+    "facts": [
+     {
+      "label": "Example US university rule",
+      "value": "Harvard GSAS accepts TOEFL or IELTS, or an English-medium undergraduate degree",
+      "source": "https://gsas.harvard.edu/apply/applying-degree-programs/english-proficiency"
+     }
+    ]
+   },
+   {
+    "h2": "TOEFL sections and timing",
+    "facts": [
+     {
+      "label": "Sections",
+      "value": "Reading, Listening, Writing, Speaking",
+      "source": "https://www.ets.org/toefl/test-takers/ibt/about/content.html"
+     },
+     {
+      "label": "Approximate section times",
+      "value": "Reading 30 min, Listening 29, Writing 23, Speaking 8",
+      "source": "https://www.ets.org/toefl/test-takers/ibt/about/content.html"
+     }
+    ]
+   },
+   {
+    "h2": "How TOEFL scores work since January 2026",
+    "facts": [
+     {
+      "label": "New score scale",
+      "value": "1 to 6 in half points, from 21 January 2026",
+      "source": "https://www.ets.org/toefl/test-takers/ibt/scores/understand-scores.html"
+     },
+     {
+      "label": "Old scale shown too",
+      "value": "0 to 120 also reported for a two-year transition",
+      "source": "https://www.ets.org/toefl/test-takers/ibt/about/content.html"
+     }
+    ]
+   },
+   {
+    "h2": "Is TOEFL hard or easy for Indian students?",
+    "body": [
+     "There is no official difficulty rating. The test has four sections and is scored from 1 to 6. Try a free ETS practice test to see your level."
+    ]
+   },
+   {
+    "h2": "Free TOEFL practice test from ETS",
+    "facts": [
+     {
+      "label": "Where to practise",
+      "value": "Free full-length practice tests on the ETS prepare page",
+      "source": "https://www.ets.org/toefl/test-takers/ibt/prepare.html"
+     }
+    ]
+   },
+   {
+    "h2": "TOEFL registration fee and how to register",
+    "body": [
+     "Create an ETS account and schedule online. Registration closes 7 full days before the test, with a late option up to 2 days before."
+    ],
+    "facts": [
+     {
+      "label": "Registration fee, India",
+      "value": "₹15,729",
+      "source": "https://www.in.ets.org/toefl/test-takers/ibt/register/fees.html"
+     },
+     {
+      "label": "Results",
+      "value": "About 3 days",
+      "source": "https://www.ets.org/content/dam/ets-india/pdfs/toefl/toefl-ibt-bulletin.pdf"
+     }
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Is there a TOEFL scholarship or fee waiver for Indians?",
+    "a": "We found none on ETS India. The fee reduction service is for US high school seniors only.",
+    "source": "https://www.in.ets.org/toefl/test-takers/ibt/register/fees.html"
+   }
+  ],
+  "updatedOn": "2026-12-31",
+  "question": "TOEFL iBT for Indian students: fees, sections, scores and free practice test",
+  "sourced": true
+ },
+ "education-loan-abroad": {
+  "title": "Education loan for study abroad: interest rates, amount limit and documents",
+  "dek": "SBI charges 9.65% to 10.15% on secured study-abroad loans from 15 December 2026 and lends up to ₹3 crore. Rates, limits, collateral rules and documents, from the banks' own pages.",
+  "related": {
+   "href": "/financing",
+   "label": "Loan help from Axelis"
+  },
+  "sections": [
+   {
+    "h2": "Education loan interest rates in India: SBI and Bank of Baroda",
+    "body": [
+     "These are floating rates and they move when the RBI moves. The date beside each bank is the date its rate took effect."
+    ],
+    "facts": [
+     {
+      "label": "SBI Global Ed-Vantage, with security (from 15 Dec 2026)",
+      "value": "9.65% women, 10.15% others, floating",
+      "source": "https://sbi.bank.in/web/interest-rates/interest-rates/loan-schemes-interest-rates/education-loan-scheme"
+     },
+     {
+      "label": "SBI Global Ed-Vantage, select institutions",
+      "value": "10.15% without security (7.5 to 50 lakh); 9.65% with security",
+      "source": "https://sbi.bank.in/web/interest-rates/interest-rates/loan-schemes-interest-rates/education-loan-scheme"
+     },
+     {
+      "label": "SBI Student Loan (from 15 Dec 2026)",
+      "value": "Up to 7.5 lakh: 10.15% women, 10.65% others. Above: 9.65% women, 10.15% others",
+      "source": "https://sbi.bank.in/web/interest-rates/interest-rates/loan-schemes-interest-rates/education-loan-scheme"
+     },
+     {
+      "label": "Bank of Baroda Scholar, listed premier institutions (from 5 Dec 2026)",
+      "value": "9.20%",
+      "source": "https://bankofbaroda.bank.in/interest-rate-and-service-charges/retail-loans-interest-rates"
+     },
+     {
+      "label": "Bank of Baroda Scholar, other institutions",
+      "value": "10.65% up to 7.5 lakh; 9.70% above",
+      "source": "https://bankofbaroda.bank.in/interest-rate-and-service-charges/retail-loans-interest-rates"
+     }
+    ]
+   },
+   {
+    "h2": "Canara Bank education loan: interest rate, amount and fees",
+    "body": [
+     "Canara Bank does not show a current study-abroad rate online, so ask the branch for it in writing. Its limits and fees are published."
+    ],
+    "facts": [
+     {
+      "label": "Canara master's abroad, amount",
+      "value": "Above ₹7.5 lakh; no cap with 100% collateral, else ₹100 lakh",
+      "source": "https://www.canarabank.bank.in/education-loan-scheme-for-pursuing-masters-degree"
+     },
+     {
+      "label": "Processing fee",
+      "value": "0.50%, max ₹10,000 (₹20,000 if collateral under 100%). Waived 1 Oct to 31 Dec 2026",
+      "source": "https://www.canarabank.bank.in/education-loan-scheme-for-pursuing-masters-degree"
+     },
+     {
+      "label": "Collateral",
+      "value": "No collateral up to ₹7.5 lakh; above that 100% tangible collateral",
+      "source": "https://www.canarabank.bank.in/iba-model-education-loan-scheme"
+     },
+     {
+      "label": "Margin and repayment",
+      "value": "15% margin abroad above ₹4 lakh; up to 15 years after moratorium",
+      "source": "https://www.canarabank.bank.in/iba-model-education-loan-scheme"
+     }
+    ]
+   },
+   {
+    "h2": "Education loan amount limit: how much you can borrow",
+    "facts": [
+     {
+      "label": "SBI Global Ed-Vantage",
+      "value": "Above ₹7.5 lakh up to ₹3 crore",
+      "source": "https://sbi.bank.in/web/personal-banking/loans/education-loans/global-ed-vantage-scheme"
+     },
+     {
+      "label": "SBI Student Loan, abroad",
+      "value": "Up to ₹7.5 lakh",
+      "source": "https://sbi.bank.in/web/personal-banking/loans/education-loans/student-loan-scheme"
+     },
+     {
+      "label": "Bank of Baroda Scholar",
+      "value": "₹150 lakh for listed premier institutions",
+      "source": "https://bankofbaroda.bank.in/loans/education-loan/baroda-scholar"
+     }
+    ]
+   },
+   {
+    "h2": "Loans without collateral",
+    "body": [
+     "Up to ₹7.5 lakh is unsecured at several public banks. Above that most ask for property or a deposit, unless your university is on the bank's premier list."
+    ],
+    "facts": [
+     {
+      "label": "SBI",
+      "value": "Up to ₹50 lakh for select premier institutions only",
+      "source": "https://sbi.bank.in/web/personal-banking/loans/education-loans/global-ed-vantage-scheme"
+     },
+     {
+      "label": "Bank of Baroda",
+      "value": "No security up to ₹7.5 lakh",
+      "source": "https://bankofbaroda.bank.in/loans/education-loan/baroda-scholar"
+     },
+     {
+      "label": "PNB Udaan",
+      "value": "No tangible security up to ₹7.5 lakh; collateral above",
+      "source": "https://pnb.bank.in/pnb-udaan.html"
+     }
+    ]
+   },
+   {
+    "h2": "Documents required for an education loan",
+    "facts": [
+     {
+      "label": "SBI's list",
+      "value": "KYC, PAN, passport, marksheets, admission letter, cost schedule, co-applicant income proof, property papers if secured",
+      "source": "https://sbi.bank.in/web/personal-banking/loans/education-loans/global-ed-vantage-scheme"
+     }
+    ]
+   },
+   {
+    "h2": "Processing fee and repayment structure",
+    "facts": [
+     {
+      "label": "SBI processing fee",
+      "value": "0.50% of loan (min ₹10,000, max ₹50,000) plus GST",
+      "source": "https://sbi.bank.in/web/personal-banking/loans/education-loans/global-ed-vantage-scheme"
+     },
+     {
+      "label": "Bank of Baroda processing fee",
+      "value": "Nil up to 7.5 lakh; above that 1% (max ₹10,000)",
+      "source": "https://bankofbaroda.bank.in/loans/education-loan/baroda-scholar"
+     },
+     {
+      "label": "SBI repayment",
+      "value": "Starts 6 months after the course; up to 15 years",
+      "source": "https://sbi.bank.in/web/personal-banking/loans/education-loans/global-ed-vantage-scheme"
+     },
+     {
+      "label": "PNB repayment",
+      "value": "Up to 15 years; moratorium is course plus 1 year",
+      "source": "https://pnb.bank.in/pnb-udaan.html"
+     }
+    ]
+   },
+   {
+    "h2": "Is there an education loan or subsidy by the government for study abroad?",
+    "body": [
+     "Public sector banks lend for study abroad, but the main central subsidy does not cover it."
+    ],
+    "facts": [
+     {
+      "label": "PM-Vidyalaxmi",
+      "value": "Not covered: foreign institutions are outside the scheme",
+      "source": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026729937501.pdf"
+     },
+     {
+      "label": "Padho Pardesh",
+      "value": "Discontinued from 2022-23",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1943159"
+     },
+     {
+      "label": "Dr Ambedkar interest subsidy (OBC and EBC)",
+      "value": "Still referred to by the ministry as running",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354118"
+     }
+    ]
+   },
+   {
+    "h2": "Are study abroad fees tax deductible?",
+    "body": [
+     "Fees are not covered by this deduction. Interest on an education loan is, under section 129 (earlier 80E). Under the 1961 Act rules this needs the old tax regime."
+    ],
+    "facts": [
+     {
+      "label": "Interest deduction",
+      "value": "Interest paid on an education loan is deductible, for up to 8 tax years",
+      "source": "https://wm.incometaxindia.gov.in/web/guest/w/section-129-94"
+     },
+     {
+      "label": "New tax regime",
+      "value": "Chapter VI-A deductions, including 80E, need the old regime",
+      "source": "https://www.incometax.gov.in/iec/foportal/help/new-tax-vs-old-tax-regime-faqs"
+     }
+    ]
+   },
+   {
+    "h2": "An education loan for the USA, UK, Australia or Malaysia",
+    "body": [
+     "The bank schemes above are not tied to one country. What changes by country is the amount the visa office wants to see, and whether your university is on the bank's list. Some visa offices ask for a sanction letter, others for disbursed funds, so check the visa page for your country first."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Can I get a loan without collateral?",
+    "a": "Up to ₹7.5 lakh at several public banks. SBI allows up to ₹50 lakh for select institutions.",
+    "source": "https://sbi.bank.in/web/personal-banking/loans/education-loans/global-ed-vantage-scheme"
+   }
+  ],
+  "updatedOn": "2026-12-31",
+  "question": "Education loan for study abroad: interest rates, amount limit and documents",
+  "sourced": true
+ },
+ "sending-fees-abroad-lrs-tcs": {
+  "title": "Sending overseas tuition fees from India in 2026-27: LRS limit and TCS",
+  "dek": "You can send up to US$250,000 a year under LRS. TCS is nil up to ₹10 lakh, 2% above that on self-funded education, and nil when the money comes from a bank education loan.",
+  "related": {
+   "href": "/cost-index",
+   "label": "Cost by country"
+  },
+  "sections": [
+   {
+    "h2": "Overseas education expenses under LRS",
+    "facts": [
+     {
+      "label": "LRS limit per resident per financial year",
+      "value": "US$250,000 (April to March)",
+      "source": "https://www.rbi.org.in/Scripts/FAQView.aspx?Id=115"
+     },
+     {
+      "label": "LRS covers studies abroad",
+      "value": "Yes, studies abroad is a listed purpose within the limit",
+      "source": "https://www.rbi.org.in/Scripts/FAQView.aspx?Id=115"
+     }
+    ]
+   },
+   {
+    "h2": "TCS on overseas tuition fees in 2026-27",
+    "facts": [
+     {
+      "label": "TCS threshold",
+      "value": "Applies only above ₹10 lakh of remittances",
+      "source": "https://wm.incometaxindia.gov.in/w/section-394-6"
+     },
+     {
+      "label": "TCS on self-funded education above the threshold, from 1 April 2026",
+      "value": "2% (earlier 5%)",
+      "source": "https://wm.incometaxindia.gov.in/w/section-394-6"
+     },
+     {
+      "label": "TCS on education paid from a loan from a financial institution",
+      "value": "Nil",
+      "source": "https://wm.incometaxindia.gov.in/w/section-394-6"
+     }
+    ]
+   },
+   {
+    "h2": "What this means for a family",
+    "body": [
+     "TCS is not an extra cost. It is tax collected in advance, and it shows in your Form 26AS so you can claim it when you file. It does tie up cash until then, which matters when two semesters fall in one financial year."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How much can I send abroad for education under LRS?",
+    "a": "Up to US$250,000 per person per financial year.",
+    "source": "https://www.rbi.org.in/Scripts/FAQView.aspx?Id=115"
+   },
+   {
+    "q": "Is there TCS on overseas tuition fees in 2026-27?",
+    "a": "No TCS up to ₹10 lakh. Above that, 2% on self-funded education. No TCS if the money is from an education loan from a financial institution.",
+    "source": "https://wm.incometaxindia.gov.in/w/section-394-6"
+   }
+  ],
+  "updatedOn": "2026-12-31",
+  "question": "Sending overseas tuition fees from India in 2026-27: LRS limit and TCS",
+  "sourced": true
+ },
+ "aps-certificate-fees": {
+  "title": "APS certificate fees for Indian students: ₹18,000, and how to pay online",
+  "dek": "APS India charges one verification fee of ₹18,000, non-refundable. Who needs the certificate, how to pay, and how long it takes.",
+  "related": {
+   "href": "/student-visa/germany",
+   "label": "Germany student visa"
+  },
+  "sections": [
+   {
+    "h2": "APS fees structure",
+    "body": [
+     "One verification fee of ₹18,000. It is not refunded. A new evaluation needs a new payment."
+    ],
+    "facts": [
+     {
+      "label": "APS India verification fee",
+      "value": "₹18,000, non-refundable",
+      "source": "https://aps-india.de/wp-content/uploads/2026/11/Leaflet_XII-Grade-1.pdf"
+     }
+    ]
+   },
+   {
+    "h2": "How to pay the APS fees online",
+    "body": [
+     "Choose CCAvenue while registering on the APS India portal. APS says manual transfers make processing slower."
+    ],
+    "facts": [
+     {
+      "label": "Payment method",
+      "value": "Bank transfer to the APS account, or CCAvenue online during registration",
+      "source": "https://aps-india.de/wp-content/uploads/2026/11/Leaflet_XII-Grade-1.pdf"
+     }
+    ]
+   },
+   {
+    "h2": "How long APS takes",
+    "facts": [
+     {
+      "label": "Processing time",
+      "value": "At least 2 weeks; no fixed time",
+      "source": "https://aps-india.de/aps-process/"
+     }
+    ]
+   },
+   {
+    "h2": "Who needs APS, and who does not",
+    "facts": [
+     {
+      "label": "Who needs it",
+      "value": "Applicants to study in Germany with Indian academic documents, any nationality",
+      "source": "https://aps-india.de/faq/"
+     },
+     {
+      "label": "Visa link",
+      "value": "Generally part of the German student visa process",
+      "source": "https://aps-india.de/"
+     },
+     {
+      "label": "Exemptions",
+      "value": "Some PhD or postdoc applicants, IB school leavers, and German or EU funded scholarship holders",
+      "source": "https://aps-india.de/faq/"
+     },
+     {
+      "label": "Early application",
+      "value": "With 70% in Class XII, after 2 semesters of a Bachelor's",
+      "source": "https://aps-india.de/faq/"
+     }
+    ]
+   },
+   {
+    "h2": "dMAT: the extra test for some master's applicants",
+    "body": [
+     "Axelis prepares students for dMAT for ₹25,000 plus GST."
+    ],
+    "facts": [
+     {
+      "label": "dMAT test for some Master's applicants",
+      "value": "Mandatory in affected fields; dates 16 January and 13 March 2027",
+      "source": "https://aps-india.de/"
+     }
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Is the APS fee refundable?",
+    "a": "No. The ₹18,000 fee is not refunded, and a new evaluation needs a new payment.",
+    "source": "https://aps-india.de/wp-content/uploads/2026/11/Leaflet_XII-Grade-1.pdf"
+   }
+  ],
+  "updatedOn": "2026-12-31",
+  "question": "APS certificate fees for Indian students: ₹18,000, and how to pay online",
+  "sourced": true
+ },
+ "blocked-account-providers": {
+  "title": "German blocked account cost: Expatrio, Fintiba, Coracle and Sparkasse fees compared",
+  "dek": "Expatrio charges €119 to open and €9 a month. Fintiba charges €159 and €9.90. Coracle has stopped taking applications. The deposit itself is €11,904 for a student visa.",
+  "related": {
+   "href": "/student-visa/germany",
+   "label": "Germany student visa"
+  },
+  "sections": [
+   {
+    "h2": "Expatrio blocked account fees",
+    "facts": [
+     {
+      "label": "Expatrio",
+      "value": "Set-up €119, monthly €9",
+      "source": "https://www.expatrio.com/blocked-account"
+     }
+    ]
+   },
+   {
+    "h2": "Fintiba blocked account fees",
+    "facts": [
+     {
+      "label": "Fintiba",
+      "value": "Opening €159, monthly €9.90",
+      "source": "https://www.fintiba.com/news/more-value-for-you"
+     }
+    ]
+   },
+   {
+    "h2": "Coracle blocked account fees",
+    "body": [
+     "Coracle is not taking new blocked account applications, so choose another provider."
+    ],
+    "facts": [
+     {
+      "label": "Coracle",
+      "value": "Not accepting new blocked account applications",
+      "source": "https://www.coracle.de/"
+     }
+    ]
+   },
+   {
+    "h2": "Sparkasse and Deutsche Bank blocked account fees",
+    "facts": [
+     {
+      "label": "Sparkasse",
+      "value": "Not required to offer it; each Sparkasse decides. Fees may apply, no amount published",
+      "source": "https://www.sparkasse.de/pk/ratgeber/bildung/studium/sperrkonto.html"
+     },
+     {
+      "label": "Deutsche Bank",
+      "value": "Application form certified at the German mission, posted to Hamburg. Current availability not confirmed",
+      "source": "https://www.deutsche-bank.de/dam/deutschebank/de/shared/pdf/pk-kredit_finanzierung-db_international_opening_a_bank_account_for_foreign_students.pdf"
+     }
+    ]
+   },
+   {
+    "h2": "How much money goes into the blocked account",
+    "body": [
+     "This is your own money. It comes back to you in monthly instalments after you arrive."
+    ],
+    "facts": [
+     {
+      "label": "Student visa",
+      "value": "€11,904 per year, max €992 per month",
+      "source": "https://india.diplo.de/in-en/service/2756350-2756350"
+     },
+     {
+      "label": "Opportunity Card (Chancenkarte)",
+      "value": "At least €1,091 per month",
+      "source": "https://india.diplo.de/resource/blob/2659808/f370b5253f81ec9cc4269673cd359b8b/chancenkarte---opportunity-card-data.pdf"
+     }
+    ]
+   },
+   {
+    "h2": "How to open a blocked account from India",
+    "body": [
+     "Pick a provider, register online, send your passport and admission documents, transfer the money, then use the confirmation for your visa."
+    ],
+    "facts": [
+     {
+      "label": "Official guidance",
+      "value": "German Federal Foreign Office",
+      "source": "https://www.auswaertiges-amt.de/en/sperrkonto-seite-375488"
+     }
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Which blocked account is cheapest?",
+    "a": "Of the two we could price, Expatrio is cheaper: €119 plus €9 a month, against €159 plus €9.90 a month at Fintiba. Check both sites on the day, as offers change.",
+    "source": "https://www.expatrio.com/blocked-account"
+   }
+  ],
+  "updatedOn": "2026-12-31",
+  "question": "German blocked account cost: Expatrio, Fintiba, Coracle and Sparkasse fees compared",
+  "sourced": true
+ },
+ "letter-of-recommendation": {
+  "title": "Letter of recommendation (LOR) for Indian students: format, how many, and what it costs",
+  "dek": "An LOR is a signed letter from a teacher or employer, not a certificate. Most universities ask for one to three. No university we checked charges a fee for it.",
+  "related": {
+   "href": "/services",
+   "label": "Application services"
+  },
+  "sections": [
+   {
+    "h2": "What is an LOR certificate?",
+    "body": [
+     "An LOR is a letter of recommendation, not a certificate. A teacher or employer writes about your work and ability."
+    ],
+    "facts": [
+     {
+      "label": "What a reference is",
+      "value": "A written recommendation from a teacher, adviser or professional",
+      "source": "https://www.ucas.com/sites/default/files/ucas-terms-explained.pdf"
+     }
+    ]
+   },
+   {
+    "h2": "How to write an LOR for a student",
+    "body": [
+     "Say how you know the student and for how long. Give one or two specific things they did, with results. Say how they compare with others you have taught or managed. Close with your name, title, contact and signature.",
+     "The referee writes it. A letter written by the student or an agent and signed by a referee can cost the student the offer."
+    ],
+    "facts": [
+     {
+      "label": "Format one German university asks for",
+      "value": "2 letters; no fixed format; letterhead and stamp if possible",
+      "source": "https://www.academy.rwth-aachen.de/en/programs/masters-degree-programs/your-way-to-us"
+     }
+    ]
+   },
+   {
+    "h2": "How many LORs do universities ask for?",
+    "facts": [
+     {
+      "label": "UK: Oxford, graduate",
+      "value": "Register 3 referees; 2 references needed by the deadline",
+      "source": "https://www.ox.ac.uk/admissions/graduate/application-guide/references/registering-referees"
+     },
+     {
+      "label": "USA: Harvard GSAS",
+      "value": "3 letters",
+      "source": "https://gsas.harvard.edu/apply/applying-degree-programs/letters-recommendation"
+     },
+     {
+      "label": "Germany: RWTH International Academy",
+      "value": "2 letters; no fixed format; letterhead and stamp if possible",
+      "source": "https://www.academy.rwth-aachen.de/en/programs/masters-degree-programs/your-way-to-us"
+     },
+     {
+      "label": "Germany: TUM, one MSc",
+      "value": "Up to 2 letters, optional",
+      "source": "https://www.cit.tum.de/fileadmin/w00byx/cit/Studium/Studiengaenge/Master_Computational_Science_and_Engineering/appguide.pdf"
+     }
+    ]
+   },
+   {
+    "h2": "Is an LOR required for the UK?",
+    "facts": [
+     {
+      "label": "UCAS undergraduate",
+      "value": "A referee who knows you academically or professionally; not family or friends",
+      "source": "https://www.ucas.com/advisers/help-and-training/guides-resources-and-training/writing-references/writing-undergraduate-references-for-independent-applicants"
+     },
+     {
+      "label": "Oxford, graduate",
+      "value": "Register 3 referees; 2 references needed by the deadline",
+      "source": "https://www.ox.ac.uk/admissions/graduate/application-guide/references/registering-referees"
+     }
+    ]
+   },
+   {
+    "h2": "LOR cost, price and fees",
+    "body": [
+     "We found no university that publishes a fee for a letter. The referee writes and usually submits it directly."
+    ]
+   }
+  ],
+  "faqs": [],
+  "updatedOn": "2026-12-31",
+  "question": "Letter of recommendation (LOR) for Indian students: format, how many, and what it costs",
+  "sourced": true
+ },
+ "mbbs-abroad-nmc-rules": {
+  "title": "MBBS abroad for Indian students: the NMC rules to check before you pay anyone",
+  "dek": "You need NEET, a course of at least 54 months in English, and a 12 month internship at the same place. Without these you cannot register to practise in India.",
+  "related": {
+   "href": "/bookings",
+   "label": "Book a free call"
+  },
+  "sections": [
+   {
+    "h2": "Is NEET required to study medicine (MBBS) abroad?",
+    "body": [
+     "Yes. Without NEET-UG you cannot later register to practise in India."
+    ],
+    "facts": [
+     {
+      "label": "NEET",
+      "value": "Indian and OCI students must qualify NEET-UG to study MBBS abroad (admission from May 2018)",
+      "source": "https://nmc.org.in/page/information-desk-for-students-to-study-abroad"
+     },
+     {
+      "label": "NEET validity for this purpose",
+      "value": "3 years from the result date",
+      "source": "https://nmc.org.in/page/information-desk-for-students-to-study-abroad"
+     }
+    ]
+   },
+   {
+    "h2": "What the foreign medical course must include",
+    "facts": [
+     {
+      "label": "Course length (FMGL Regulations 2021)",
+      "value": "At least 54 months",
+      "source": "https://application.nmc.org.in/storage/nmc_gazette_notifications/231275.pdf"
+     },
+     {
+      "label": "Internship abroad",
+      "value": "At least 12 months at the same foreign institution",
+      "source": "https://application.nmc.org.in/storage/nmc_gazette_notifications/231275.pdf"
+     },
+     {
+      "label": "Medium",
+      "value": "English",
+      "source": "https://application.nmc.org.in/storage/nmc_gazette_notifications/231275.pdf"
+     },
+     {
+      "label": "Registration abroad",
+      "value": "Must be eligible to be licensed in the country that awards the degree",
+      "source": "https://application.nmc.org.in/storage/nmc_gazette_notifications/231275.pdf"
+     }
+    ]
+   },
+   {
+    "h2": "What happens when you come back to India",
+    "facts": [
+     {
+      "label": "Internship in India",
+      "value": "A further supervised internship of at least 12 months",
+      "source": "https://application.nmc.org.in/storage/nmc_gazette_notifications/231275.pdf"
+     },
+     {
+      "label": "Exam",
+      "value": "National Exit Test or other test set by NMC",
+      "source": "https://application.nmc.org.in/storage/nmc_gazette_notifications/231275.pdf"
+     }
+    ]
+   },
+   {
+    "h2": "Is there an approved list of foreign medical universities?",
+    "body": [
+     "No. Be careful with anyone who shows you an \"NMC approved\" list."
+    ],
+    "facts": [
+     {
+      "label": "University list",
+      "value": "NMC does not endorse any list of foreign universities",
+      "source": "https://nmc.org.in/page/information-desk-for-students-to-study-abroad"
+     }
+    ]
+   },
+   {
+    "h2": "Medical education abroad: which countries teach in English?",
+    "body": [
+     "Many European public universities teach medicine only in the local language, which fails the English-medium rule. Our country guides say, for each country, whether an English-taught route exists and what it costs. Axelis does not sell MBBS placements."
+    ]
+   }
+  ],
+  "faqs": [],
+  "updatedOn": "2026-12-31",
+  "question": "MBBS abroad for Indian students: the NMC rules to check before you pay anyone",
+  "sourced": true
+ },
+ "ausbildung-age-limit-fees": {
+  "title": "Ausbildung for Indian students: age limit, fees and what you are paid",
+  "dek": "No age limit is listed for the visa when you already have a training contract. The visa to search for a place is for under 35s. Company-based training pays you from the first month.",
+  "related": {
+   "href": "/vocational",
+   "label": "Ausbildung in Germany"
+  },
+  "sections": [
+   {
+    "h2": "Ausbildung age limit for Indian students",
+    "facts": [
+     {
+      "label": "With a confirmed training place",
+      "value": "No age limit is listed in the official requirements (this is not an explicit 'no limit' statement)",
+      "source": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/training"
+     },
+     {
+      "label": "To search for a training place",
+      "value": "Under 35",
+      "source": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/training"
+     }
+    ]
+   },
+   {
+    "h2": "Ausbildung fees: what the training costs",
+    "body": [
+     "Dual training pays you a salary. Public vocational schools are free. Private school-based programmes often charge."
+    ],
+    "facts": [
+     {
+      "label": "Fees",
+      "value": "Public vocational schools are free; private schools often charge tuition",
+      "source": "https://www.make-it-in-germany.com/en/study-vocational-training/training-in-germany/what-is-it"
+     },
+     {
+      "label": "First-year pay, dual training (2026)",
+      "value": "At least €724 per month",
+      "source": "https://www.make-it-in-germany.com/en/study-vocational-training/training-in-germany/what-is-it"
+     }
+    ]
+   },
+   {
+    "h2": "German level for the Ausbildung visa",
+    "body": [
+     "The two official pages differ slightly, so aim for B1."
+    ],
+    "facts": [
+     {
+      "label": "German mission in India",
+      "value": "At least A2 German; B1 for medical professions",
+      "source": "https://india.diplo.de/in-en/service/2755806-2755806"
+     },
+     {
+      "label": "Visa to search for a place",
+      "value": "German B1; €1,091 per month",
+      "source": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/training"
+     }
+    ]
+   },
+   {
+    "h2": "How to apply for an Ausbildung visa",
+    "body": [
+     "Find a training place, show your German level and funds, then apply for the vocational training visa at the German mission or online on the Consular Services Portal."
+    ],
+    "facts": [
+     {
+      "label": "Living-cost threshold for the visa, company-based training (not a minimum wage)",
+      "value": "€1,048 gross (€822 net) per month; a gap can be covered by a blocked account or sponsor",
+      "source": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/training"
+     }
+    ]
+   },
+   {
+    "h2": "Chancenkarte visa application and health insurance cost",
+    "body": [
+     "Check you meet the points and language rules, gather proof of funds and health insurance, and apply at the German mission with the opportunity card checklist."
+    ],
+    "facts": [
+     {
+      "label": "Chancenkarte health insurance",
+      "value": "Proof of cover for the whole stay is required; no official price",
+      "source": "https://india.diplo.de/resource/blob/2659808/f370b5253f81ec9cc4269673cd359b8b/chancenkarte---opportunity-card-data.pdf"
+     },
+     {
+      "label": "Chancenkarte funds",
+      "value": "At least €1,091 per month",
+      "source": "https://india.diplo.de/resource/blob/2659808/f370b5253f81ec9cc4269673cd359b8b/chancenkarte---opportunity-card-data.pdf"
+     }
+    ]
+   }
+  ],
+  "faqs": [],
+  "updatedOn": "2026-12-31",
+  "question": "Ausbildung for Indian students: age limit, fees and what you are paid",
+  "sourced": true
+ },
+ "student-accommodation-cost": {
+  "title": "Student accommodation cost abroad: Berlin, Munich, Paris, London, Dublin and Singapore",
+  "dek": "A room in a student hall is about €330 to €530 a month in Berlin, €400 to €450 in Paris and £320 a week in London. Figures from the halls and universities themselves.",
+  "related": {
+   "href": "/accommodation",
+   "label": "Find accommodation"
+  },
+  "sections": [
+   {
+    "h2": "Accommodation in Berlin for Indian students",
+    "body": [
+     "Apply the day you get your offer. Waiting lists run past a full academic year."
+    ],
+    "facts": [
+     {
+      "label": "Berlin, studierendenWERK Aristotelessteig, one-person unit (745 places)",
+      "value": "€329 to 374 per month",
+      "source": "https://www.stw.berlin/en/housing/residences/lichtenberg/residence-aristotelessteig.html"
+     },
+     {
+      "label": "Berlin, studierendenWERK Potsdamer Straße, one-person unit (362 places)",
+      "value": "€399 to 529 per month",
+      "source": "https://stw.berlin/en/housing/residence-potsdamer-stra%C3%9Fe.html"
+     },
+     {
+      "label": "Berlin waiting time",
+      "value": "Over 18 months at these residences",
+      "source": "https://stw.berlin/en/housing/residence-potsdamer-stra%C3%9Fe.html"
+     }
+    ]
+   },
+   {
+    "h2": "Accommodation in Munich",
+    "facts": [
+     {
+      "label": "Munich, Studierendenwerk average",
+      "value": "About €400.60 per month",
+      "source": "https://www.studierendenwerk-muenchen-oberbayern.de/en/accommodation"
+     }
+    ]
+   },
+   {
+    "h2": "Accommodation in Paris for Indian students",
+    "facts": [
+     {
+      "label": "Paris, CROUS room",
+      "value": "About €450 per month (same page also says €400)",
+      "source": "https://www.campusfrance.org/en/student-housing-france"
+     },
+     {
+      "label": "Paris, private studio",
+      "value": "At least €800 per month",
+      "source": "https://www.campusfrance.org/en/student-housing-france"
+     },
+     {
+      "label": "Paris, CROUS La Métropolitaine T1",
+      "value": "€373.46 to 500.17 per month",
+      "source": "https://www.crous-paris.fr/logement/residence-la-metropolitaine/"
+     }
+    ]
+   },
+   {
+    "h2": "Accommodation cost in London for international students",
+    "facts": [
+     {
+      "label": "London, UCL self-catered halls, undergraduate 2026/27",
+      "value": "Average £320 per week",
+      "source": "https://www.ucl.ac.uk/study/student-finances/cost-study/how-much-does-it-cost-study-ucl"
+     },
+     {
+      "label": "London, UCL postgraduate halls",
+      "value": "£153 to 529 per week",
+      "source": "https://www.ucl.ac.uk/study/student-finances/cost-study/how-much-does-it-cost-study-ucl"
+     },
+     {
+      "label": "London, shared private rent",
+      "value": "£650 to 1,300 per month, without bills",
+      "source": "https://www.ucl.ac.uk/study/student-finances/cost-study/how-much-does-it-cost-study-ucl"
+     }
+    ]
+   },
+   {
+    "h2": "Accommodation cost in Dublin",
+    "facts": [
+     {
+      "label": "Dublin, UCD estimate",
+      "value": "€830 lowest, 1,200 median, 2,250 high per month",
+      "source": "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/livingcosts/"
+     }
+    ]
+   },
+   {
+    "h2": "NUS accommodation fees, Singapore",
+    "body": [
+     "At Prince George's Park, a single room is S$178 to S$294 a week for new AY2026/27 students. A semester is 17 or 18 weeks."
+    ],
+    "facts": [
+     {
+      "label": "Singapore, NUS PGPR single room, students joining AY2026/27",
+      "value": "S$178 (Type C non-AC) to S$294 (Type A AC) per week",
+      "source": "https://osa.nus.edu.sg/wp-content/uploads/2026/02/UG-Residences-Rates-as-at-25-Feb-2026.pdf"
+     }
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How much do foreign students pay for accommodation?",
+    "a": "It depends on the city: about €400 in Munich halls, €1,200 median in Dublin, £320 a week in UCL undergraduate halls.",
+    "source": "https://www.studierendenwerk-muenchen-oberbayern.de/en/accommodation"
+   }
+  ],
+  "updatedOn": "2026-12-31",
+  "question": "Student accommodation cost abroad: Berlin, Munich, Paris, London, Dublin and Singapore",
+  "sourced": true
+ }
+}

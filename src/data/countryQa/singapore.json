@@ -1,0 +1,197 @@
+{
+ "country": "singapore",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "Coursework masters are usually short. Example: the Nanyang MBA takes 12 or 18 months.",
+   "source": "https://www.ntu.edu.sg/admissions/graduate/programme/nanyang-mba",
+   "quote": "flexible 12- or 18-month programme"
+  },
+  "tuition": [
+   {
+    "label": "NTU MSc (EEE), 2027 intakes, minimum programme fee",
+    "value": "S$58,403.07 including GST for the whole programme",
+    "source": "https://www.ntu.edu.sg/eee/eee-students/graduate/msc-programme-fees",
+    "quote": "minimum programme tuition fee for the August 2027 and January 2028 intakes"
+   }
+  ],
+  "entry": {
+   "value": "A bachelor's degree. Example: NTU MSc Information Systems asks for a relevant bachelor's at second class lower (merit) or above, or a degree plus work experience. If yours is a 3-year degree, ask the university before you apply.",
+   "source": "https://www.ntu.edu.sg/admissions/graduate/programme/master-in-science-in-information-systems",
+   "quote": "Degree classification second class lower/Honours (Merit) and above"
+  },
+  "language": {
+   "value": "NTU MSc Information Systems: if your earlier medium was not English, IELTS Academic 6.5 (no band below 6.0) or TOEFL iBT 100.",
+   "source": "https://www.ntu.edu.sg/admissions/graduate/programme/master-in-science-in-information-systems",
+   "quote": "was not English, you must meet the English Language Proficiency Requirement"
+  },
+  "english_taught": {
+   "value": "Yes. Universities teach in English. NUS states English as its language of instruction.",
+   "source": "https://nus.edu.sg/oam/docs/default-source/nus-publications/intlprospectus.pdf",
+   "quote": "Language of instruction: English"
+  },
+  "mba": {
+   "value": "Nanyang MBA (NTU): 12 or 18 months, 2026 intake fee S$89,380 including GST. Needs a bachelor degree, 2 years of work and GMAT or GRE.",
+   "source": "https://www.ntu.edu.sg/admissions/graduate/programme/nanyang-mba",
+   "quote": "S$89,380.00 (inclusive of 9% GST)"
+  }
+ },
+ "after_12th": {
+  "entry": {
+   "value": "NUS accepts Indian Standard 12 completed in the year of admission. State Board applicants must also submit SAT and AP scores. Competition is high.",
+   "source": "https://nus.edu.sg/oam/docs/default-source/nus-publications/intlprospectus.pdf",
+   "quote": "State Board applicants must submit SAT and AP scores"
+  },
+  "tuition": [
+   {
+    "label": "NUS Computing, Engineering or Science, other international students, with MOE Tuition Grant (AY2026/27)",
+    "value": "S$21,400 a year. S$39,700 (Computing, Engineering) without the grant",
+    "source": "https://www.nus.edu.sg/registrar/docs/default-source/administrative-policies-procedures/ugtuitioncurrent.pdf",
+    "quote": "Computing 8,300 11,600 18,050 21,400 39,700"
+   },
+   {
+    "label": "NUS Business, with MOE Tuition Grant",
+    "value": "S$22,200 a year. S$33,400 without the grant",
+    "source": "https://www.nus.edu.sg/registrar/docs/default-source/administrative-policies-procedures/ugtuitioncurrent.pdf",
+    "quote": "Business7,8 9,700 13,550 21,150 22,200 33,400"
+   }
+  ],
+  "language": null
+ },
+ "free": {
+  "answer": "No. Study is not free for Indians. The MOE Tuition Grant lowers undergraduate fees, and international students who take it must serve a 3-year work bond after graduating.",
+  "source": "https://www.moe.gov.sg/financial-matters/tuition-grant-scheme",
+  "quote": "international students must serve a 3-year bond after graduation"
+ },
+ "without_ielts": {
+  "answer": "NUS College of Design and Engineering may waive IELTS or TOEFL if your degree was taught entirely in English in countries including India. NTU asks for a test only if your earlier study was not in English. Check each programme.",
+  "source": "https://cde.nus.edu.sg/wp-content/uploads/2026/10/CDE_Application-Instruction_Mastersbycoursework.pdf",
+  "quote": "waived from this requirement if they completed a degree programme taught entirely"
+ },
+ "medicine": {
+  "answer": "Possible but very competitive. NUS MBBS takes 5 years. Other international students pay S$87,800 a year with the Tuition Grant and S$190,150 without it (AY2026/27).",
+  "source": "https://www.nus.edu.sg/registrar/docs/default-source/administrative-policies-procedures/ugtuitioncurrent.pdf",
+  "quote": "Medicine (except Nursing) 33,200 48,900 74,750 87,800 190,150",
+  "snippet": true
+ },
+ "nursing": {
+  "value": "NUS Nursing: S$22,500 a year for other international students with the Tuition Grant, S$38,750 without (AY2026/27).",
+  "source": "https://www.nus.edu.sg/registrar/docs/default-source/administrative-policies-procedures/ugtuitioncurrent.pdf",
+  "quote": "Medicine (Nursing) 9,050 12,700 19,800 22,500 38,750"
+ },
+ "accommodation": {
+  "label": "NUS graduate hostel (MOE-subsidised programmes), single room, AY2026/27, per week",
+  "value": "S$163 to S$247 a week for a PGPR single (about S$700 to S$1,070 a month). Studios and 1-bedroom flats cost S$347 to S$436 a week. Undergraduate on-campus housing is about S$6,230 for 35 weeks.",
+  "source": "https://osa.nus.edu.sg/wp-content/uploads/2026/03/GD-Sub-Rates-as-at-27-Mar-2026.pdf",
+  "quote": "Single - Type A (AC) 225 233 240 247 254"
+ },
+ "spouse": {
+  "value": "A Student's Pass does not let you bring a spouse on a Dependant's Pass. That pass is for family of Employment Pass and S Pass holders.",
+  "source": "https://www.mom.gov.sg/passes-and-permits/dependants-pass/eligibility",
+  "quote": "Eligible Employment Pass or S Pass holders can bring certain family members"
+ },
+ "visa": {
+  "name": "Student's Pass (issued by ICA, applied online through SOLAR+)",
+  "application_fee": {
+   "value": "S$45 non-refundable processing fee.",
+   "source": "https://www.ica.gov.sg/reside/STP/apply/ihl",
+   "quote": "You must pay a non-refundable S$45 processing fee."
+  },
+  "funds": [],
+  "processing_time": {
+   "value": "Within 1 week for new applications, or 2 weeks if a visa is required. Some take longer.",
+   "source": "https://www.ica.gov.sg/reside/STP/apply/ihl",
+   "quote": "Within 2 weeks if Visa is required"
+  },
+  "age_limit": null,
+  "success_rate": null,
+  "work_while_studying": {
+   "value": "Students of approved institutions such as NUS and NTU with a Student's Pass may work up to 16 hours a week in term, and in vacations, without a work pass.",
+   "source": "https://www.mom.gov.sg/passes-and-permits/work-pass-exemption-for-foreign-students",
+   "quote": "It is for a maximum of 16 hours a week."
+  },
+  "post_study": {
+   "value": "Graduates of approved institutions can apply for a 1-year, non-renewable Long-Term Visit Pass to look for work (fee S$45). You still need a work pass to take a job.",
+   "source": "https://www.ica.gov.sg/reside/LTVP/apply/graduate-from-an-institute-of-higher-learning-seeking-employment-in-singapore",
+   "quote": "you may apply for a 1-year (non-renewable) Long-Term Visit Pass"
+  },
+  "language_test": {
+   "value": "The ICA Student's Pass document list does not ask for a language test. The university sets the language rule.",
+   "source": "https://www.ica.gov.sg/reside/STP/apply/ihl",
+   "quote": "You will need the following documents and information ready before you apply"
+  },
+  "documents": [
+   {
+    "item": "Passport biodata page (and birth certificate if applicable)",
+    "source": "https://www.ica.gov.sg/reside/STP/apply/ihl"
+   },
+   {
+    "item": "Personal details: countries lived in, education, work history and financial support",
+    "source": "https://www.ica.gov.sg/reside/STP/apply/ihl"
+   },
+   {
+    "item": "Parents, spouse or sibling details if applicable",
+    "source": "https://www.ica.gov.sg/reside/STP/apply/ihl"
+   },
+   {
+    "item": "Singapore address, contact details and email",
+    "source": "https://www.ica.gov.sg/reside/STP/apply/ihl"
+   },
+   {
+    "item": "Recent passport-size digital colour photo taken in the last 3 months",
+    "source": "https://www.ica.gov.sg/reside/STP/apply/ihl"
+   },
+   {
+    "item": "Originals and official translations of documents not in English",
+    "source": "https://www.ica.gov.sg/reside/STP/apply/ihl"
+   }
+  ],
+  "steps": [
+   "Accept an offer from an approved institution",
+   "Apply online with ICA 2 to 3 months before the course starts",
+   "Pay the S$45 processing fee",
+   "Receive the In-Principle Approval letter",
+   "Travel to Singapore and complete formalities to get the pass"
+  ],
+  "apply_where": {
+   "value": "Online with ICA (SOLAR+). You do not need to be in Singapore while it is processed.",
+   "source": "https://www.ica.gov.sg/reside/STP/apply/ihl",
+   "quote": "You do not need to be in Singapore while your application is being processed."
+  },
+  "common_refusal_reasons": null
+ },
+ "scholarships": [
+  {
+   "name": "NUS Science & Technology Undergraduate Scholarship",
+   "provider": "National University of Singapore",
+   "level": [
+    "UG"
+   ],
+   "amount": null,
+   "covers": null,
+   "eligibility": "Citizens of an Asian country or region except Singapore; Computing, Engineering or Science degrees (some programmes excluded).",
+   "deadline": "Considered through the NUS undergraduate admission application",
+   "cycle": "AY2027/2028",
+   "round": "standing",
+   "url": "https://nus.edu.sg/oam/docs/default-source/nus-publications/intlprospectus.pdf",
+   "quote": "Any Computing, Engineering or Science undergraduate programme",
+   "indian_eligibility_quote": "Citizens of an Asian country/ region, except Singapore"
+  },
+  {
+   "name": "NUS International Undergraduate Scholarship",
+   "provider": "National University of Singapore",
+   "level": [
+    "UG"
+   ],
+   "amount": null,
+   "covers": null,
+   "eligibility": "Exceptional international students with outstanding achievements.",
+   "deadline": "Considered through the NUS undergraduate admission application",
+   "cycle": "AY2027/2028",
+   "round": "standing",
+   "url": "https://nus.edu.sg/oam/docs/default-source/nus-publications/intlprospectus.pdf",
+   "quote": "Exceptional international students with outstanding achievements",
+   "indian_eligibility_quote": "Citizens of all countries, except Singapore"
+  }
+ ]
+}

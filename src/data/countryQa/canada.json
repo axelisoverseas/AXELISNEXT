@@ -1,0 +1,213 @@
+{
+ "country": "canada",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "1 or 2 years of study after a bachelor's degree.",
+   "source": "https://www.educanada.ca/study-plan-etudes/graduate-studies-etudes-superieures.aspx?lang=eng",
+   "quote": "Master’s degrees require 1 or 2 years of study"
+  },
+  "tuition": [
+   {
+    "label": "Statistics Canada average, international graduate, 2026/27 (preliminary)",
+    "value": "CAD 24,693 per year",
+    "source": "https://www150.statcan.gc.ca/n1/tbl/csv/37100006-eng.zip",
+    "quote": "\"2026/2027\",\"Canada\",\"2021A000011124\",\"Total, field of study\""
+   },
+   {
+    "label": "Average international graduate engineering, 2026/27",
+    "value": "CAD 27,473 per year",
+    "source": "https://www150.statcan.gc.ca/n1/tbl/csv/37100006-eng.zip",
+    "quote": "\"Engineering\",\"Current dollars\""
+   },
+   {
+    "label": "Average international regular MBA, 2026/27",
+    "value": "CAD 48,222 per year",
+    "source": "https://www150.statcan.gc.ca/n1/tbl/csv/37100006-eng.zip",
+    "quote": "\"Regular MBA\",\"Current dollars\""
+   }
+  ],
+  "entry": {
+   "value": "Usually a 4-year degree. UBC asks Indian applicants for a four-year bachelor's or a master's degree for master's entry. Waterloo needs a 4-year degree, or a 3-year degree plus a master's.",
+   "source": "https://www.grad.ubc.ca/country/india",
+   "quote": "a four-year Bachelor's Degree or a Master's degree"
+  },
+  "language": {
+   "value": "UBC graduate studies: IELTS Academic 6.5 overall, at least 6.0 in each part. TOEFL is also accepted.",
+   "source": "https://www.grad.ubc.ca/prospective-students/application-admission/english-proficiency-requirements",
+   "quote": "A minimum overall band score of 6.5"
+  },
+  "english_taught": {
+   "value": "English-language universities teach in English and set English requirements.",
+   "source": "https://you.ubc.ca/applying-ubc/requirements/english-language-competency/",
+   "quote": "IELTS"
+  },
+  "mba": {
+   "value": "UBC Sauder full-time MBA, 2027 intake, international tuition CAD 112,758. National average for a regular MBA is CAD 48,222 a year.",
+   "source": "https://www.sauder.ubc.ca/ubc-mba/application-process/mba-fees-and-expenses",
+   "quote": "$112,758"
+  }
+ },
+ "after_12th": {
+  "entry": {
+   "value": "Yes for many programmes. Class 12 (CBSE) can give direct entry. Example: Waterloo Computer Science asks 85% overall in Standard XII and 90% in Mathematics plus one other course.",
+   "source": "https://uwaterloo.ca/future-students/admissions/admission-requirements/computer-science/high-school/international-system/indian-system",
+   "quote": "Overall 85% in Standard XII."
+  },
+  "tuition": [
+   {
+    "label": "Statistics Canada average, international undergraduate, 2026/27 (preliminary)",
+    "value": "CAD 42,062 per year",
+    "source": "https://www150.statcan.gc.ca/n1/tbl/csv/37100005-eng.zip",
+    "quote": "\"Total, field of study\",\"Current dollars\""
+   },
+   {
+    "label": "Average international undergraduate engineering, 2026/27",
+    "value": "CAD 47,386 per year",
+    "source": "https://www150.statcan.gc.ca/n1/tbl/csv/37100005-eng.zip",
+    "quote": "\"Engineering\",\"Current dollars\""
+   },
+   {
+    "label": "Average international undergraduate law, 2026/27",
+    "value": "CAD 50,325 per year",
+    "source": "https://www150.statcan.gc.ca/n1/tbl/csv/37100005-eng.zip",
+    "quote": "\"Law\",\"Current dollars\""
+   }
+  ],
+  "language": {
+   "value": "Varies. UBC accepts IELTS 6.5 (no part below 6.0), or CBSE/ISC with 75% in senior English. Waterloo asks for a test if your last four years were not in an English school system.",
+   "source": "https://you.ubc.ca/applying-ubc/requirements/english-language-competency/",
+   "quote": "minimum grade of 75% (Indian grading scale) on your senior English"
+  }
+ },
+ "free": {
+  "answer": "No. Study is not free for Indian students; the average international undergraduate tuition at Canadian public universities is CAD 42,062 for 2026/27.",
+  "source": "https://www150.statcan.gc.ca/n1/tbl/csv/37100005-eng.zip",
+  "quote": "\"Total, field of study\",\"Current dollars\""
+ },
+ "without_ielts": {
+  "answer": "Possible. UBC accepts 75% in senior English for CBSE or ISC students, and also lists PTE, TOEFL and Duolingo. Rules differ by university.",
+  "source": "https://you.ubc.ca/applying-ubc/requirements/english-language-competency/",
+  "quote": "minimum grade of 75% (Indian grading scale) on your senior English"
+ },
+ "medicine": {
+  "answer": "Very hard, and not after Class 12. The University of Toronto MD takes international applicants who have a non-medical bachelor's equal to a Canadian 4-year degree. The national average international tuition for medicine is CAD 63,849 (2026/27).",
+  "source": "https://md.utoronto.ca/international-applicants",
+  "quote": "have a completed non-medical bachelor's degree"
+ },
+ "medicine_fee": {
+  "label": "Average international undergraduate medicine tuition, 2026/27",
+  "value": "CAD 63,849 per year",
+  "source": "https://www150.statcan.gc.ca/n1/tbl/csv/37100005-eng.zip",
+  "quote": "\"Medicine\",\"Current dollars\""
+ },
+ "nursing": {
+  "value": "UBC BSN, international, starting 2027 summer or later: CAD 1,789.77 per credit, CAD 53,693.10 for 30 credits. National average for international nursing is CAD 30,668.",
+  "source": "https://students.ubc.ca/finances/tuition-fees/undergraduate-tuition-fees/",
+  "quote": "Nursing $1,789.77 30 $53,693.10"
+ },
+ "accommodation": {
+  "label": "UBC Vancouver Green College single room (graduate residence), 2026-27",
+  "value": "CAD 969.65 a month for 10 payments; CAD 11,104.06 for 1 September 2026 to 15 August 2027",
+  "source": "https://vancouver.housing.ubc.ca/costs/costs-and-fees/fees-by-residence/green-college-fees/",
+  "quote": "Single room$1,100.00$969.65$307.56"
+ },
+ "spouse": {
+  "value": "Only for some students. From 21 January 2025 a spouse may get an open work permit if the student is in a master's of 16 months or longer, a doctoral programme, or certain professional or eligible programmes.",
+  "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/help-your-spouse-common-law-partner-work-canada.html",
+  "quote": "studying in a master’s degree program of 16 months or longer"
+ },
+ "visa": {
+  "age_limit": null,
+  "success_rate": {
+   "value": "Overall approval rate for new study permits (all countries): 41% in 2024 and 38% as at September 2025, down from 58% in 2023. Not India-specific.",
+   "source": "https://www.canada.ca/content/dam/oag-bvg/audit-reports/documents/ag-202603-international-student-program-reforms.PDF",
+   "quote": "approval rates were 41% in 2024"
+  },
+  "spouse": {
+   "value": "Only for some students. From 21 January 2025 a spouse may get an open work permit if the student is in a master's of 16 months or longer, a doctoral programme, or certain professional or eligible programmes.",
+   "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/help-your-spouse-common-law-partner-work-canada.html",
+   "quote": "studying in a master’s degree program of 16 months or longer"
+  }
+ },
+ "scholarships": [
+  {
+   "name": "Lester B. Pearson International Student Scholarship",
+   "provider": "University of Toronto",
+   "level": [
+    "UG"
+   ],
+   "amount": "Tuition, books, incidental fees and full residence for 4 years; about 37 students a year",
+   "covers": "First-entry undergraduate study at U of T",
+   "eligibility": "International students in final year of school in 2026/27, nominated by the school",
+   "deadline": "Nomination 9 October 2026, application 6 November 2026 (closed)",
+   "cycle": "September 2027",
+   "round": "closed",
+   "url": "https://future.utoronto.ca/pearson/about/",
+   "quote": "cover tuition, books, incidental fees and full residence support",
+   "indian_eligibility_quote": "Pearson International Student Scholarships"
+  },
+  {
+   "name": "UBC International Major Entrance Scholarship and Outstanding International Student Award",
+   "provider": "University of British Columbia",
+   "level": [
+    "UG"
+   ],
+   "amount": "IMES CAD 10,000 to 25,000 a year; OIS CAD 10,000 to 25,000",
+   "covers": "Tuition support",
+   "eligibility": "International students on a study permit; considered automatically if you apply by the deadline",
+   "deadline": "UBC admission application deadline",
+   "cycle": "2027/28",
+   "round": "standing",
+   "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-entrance-scholarships/",
+   "quote": "IMES awards will be valued at $10,000, $25,000/year",
+   "indian_eligibility_quote": "an international student who will be studying at UBC"
+  },
+  {
+   "name": "University of Toronto scholarships for students from India",
+   "provider": "University of Toronto",
+   "level": [
+    "UG"
+   ],
+   "amount": "274 scholarships worth about CAD 25 million in the current cycle",
+   "covers": "Merit awards",
+   "eligibility": "Students from India; check each award",
+   "deadline": "Differs by award",
+   "cycle": "Current cycle (February 2026 news)",
+   "round": "standing",
+   "url": "https://www.utoronto.ca/news/u-t-deepen-collaboration-india-new-initiative-focused-ai-and-health",
+   "quote": "offering another 274 scholarships this admissions cycle",
+   "indian_eligibility_quote": "undergraduate students from India since 2020"
+  },
+  {
+   "name": "Canada Graduate Research Scholarship, Doctoral",
+   "provider": "NSERC, SSHRC, CIHR (Government of Canada)",
+   "level": [
+    "PhD"
+   ],
+   "amount": "CAD 40,000 a year for 36 months",
+   "covers": "Living and study support",
+   "eligibility": "International students must already be registered in an eligible doctoral programme; up to 15% of awards",
+   "deadline": "Direct applications: 17 October (institution deadlines are earlier)",
+   "cycle": "Annual",
+   "round": "standing",
+   "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+   "quote": "Up to 15% of awards will be available to international applicants",
+   "indian_eligibility_quote": "If you are not a Canadian citizen, permanent resident of Canada"
+  }
+ ],
+ "test_fees": [
+  {
+   "label": "IELTS Academic test fee in India (IDP centre, Mumbai)",
+   "value": "₹19,000",
+   "source": "https://ielts.org/test-centres/idp-education-india-mumbai",
+   "quote": "₹19,000.00"
+  },
+  {
+   "label": "TOEFL iBT registration fee in India",
+   "value": "₹15,729",
+   "source": "https://www.in.ets.org/toefl/test-takers/ibt/register/fees.html",
+   "quote": "TOEFL iBT Test Registration"
+  }
+ ]
+}

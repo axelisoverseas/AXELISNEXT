@@ -45,7 +45,7 @@ export default function StudentVisaIndex() {
           </h1>
           <p className="text-lg md:text-xl text-white/90 leading-relaxed max-w-4xl">
             Visa fee, proof of funds, processing time and work rights for {VISA_SLUGS.length} countries. Every figure links
-            to the government page it comes from, checked 19 December 2026.
+            to the government page it comes from, checked in December 2026.
           </p>
       </PageHero>
       <section className="relative sec-sm">
@@ -53,7 +53,7 @@ export default function StudentVisaIndex() {
           <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
             {VISA_SLUGS.map((s) => {
               const c = COUNTRY_LANDING[s];
-              const [photo, place] = COUNTRY_PHOTOS[s];
+              const [photo, place] = COUNTRY_PHOTOS[s] || [];
               return (
                 <li key={s}>
                   <Link
@@ -61,7 +61,13 @@ export default function StudentVisaIndex() {
                     className="group block h-full overflow-hidden rounded-2xl border-2 border-[var(--color-rule)] bg-white hover:border-[var(--color-axelis)] transition-colors duration-200"
                   >
                     <div className="relative aspect-[16/9] overflow-hidden">
-                      <Image src={photo} alt={place} fill sizes="(min-width: 1024px) 360px, (min-width: 768px) 50vw, 100vw" className="object-cover motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:scale-105" />
+                      {photo ? (
+                        <Image src={photo} alt={place} fill sizes="(min-width: 1024px) 360px, (min-width: 768px) 50vw, 100vw" className="object-cover motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:scale-105" />
+                      ) : (
+                        /* No true photo of this country in the library yet: show its flag, not someone else's landscape. */
+                        // eslint-disable-next-line @next/next/no-img-element
+                        <img src={`/flags/${c.flag}.svg`} alt="" className="absolute inset-0 w-full h-full object-cover" />
+                      )}
                     </div>
                     <div className="p-6">
                     <div className="flex items-center gap-3 mb-4">

@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { ARTICLES, ARTICLE_SLUGS, getArticle } from '@/data/answers';
 import { SITE_URL, ORG_ID } from '@/lib/seo';
 import { BOOK_URL } from '@/data/cityPageContent';
+import { Rich, Source } from '@/components/countryLanding/Parts';
 
 export const dynamicParams = false;
 
@@ -79,9 +80,20 @@ export default async function AnswerPage({ params }) {
           {a.sections.map((s) => (
             <section key={s.h2} className="mb-8">
               <h2 className="text-xl font-bold text-[var(--color-navy)] mb-3">{s.h2}</h2>
-              {s.body.map((p) => (
-                <p key={p.slice(0, 40)} className="text-slate-700 leading-relaxed mb-3">{p}</p>
+              {(s.body || []).map((p) => (
+                <p key={p.slice(0, 60)} className="text-lg text-slate-700 leading-relaxed mb-3"><Rich text={p} here={`/answers/${slug}`} /></p>
               ))}
+              {/* Third-party figures always show the official page and never appear without one. */}
+              {s.facts?.length > 0 && (
+                <dl className="my-4 rounded-2xl border-2 border-[var(--color-rule)] divide-y divide-[var(--color-rule)]">
+                  {s.facts.map((f) => (
+                    <div key={f.label} className="grid grid-cols-1 sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] gap-1 sm:gap-5 px-5 py-4 text-lg">
+                      <dt className="font-bold text-[var(--color-navy)]">{f.label}</dt>
+                      <dd className="text-slate-700"><Rich text={f.value} here={`/answers/${slug}`} /> <Source url={f.source} /></dd>
+                    </div>
+                  ))}
+                </dl>
+              )}
             </section>
           ))}
 
@@ -90,7 +102,7 @@ export default async function AnswerPage({ params }) {
             {a.faqs.map((f) => (
               <div key={f.q} className="mb-5">
                 <dt className="font-bold text-slate-900 mb-1">{f.q}</dt>
-                <dd className="text-slate-700 leading-relaxed">{f.a}</dd>
+                <dd className="text-lg text-slate-700 leading-relaxed">{f.a} {f.source && <Source url={f.source} />}</dd>
               </div>
             ))}
           </dl>
@@ -100,7 +112,7 @@ export default async function AnswerPage({ params }) {
           <div className="border-t border-slate-200 pt-8 flex flex-wrap gap-3">
             <a href={BOOK_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primary">Book a free call</a>
             <Link href="/answers" className="btn btn-secondary">More answers</Link>
-            <Link href="/products" className="btn btn-secondary">All student plans</Link>
+            <Link href={a.related?.href || '/products'} className="btn btn-secondary">{a.related?.label || 'All student plans'}</Link>
           </div>
         </div>
       </div>

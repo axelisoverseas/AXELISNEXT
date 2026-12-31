@@ -1,0 +1,168 @@
+{
+ "country": "italy",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "Master's degree (laurea magistrale) is a two-year course.",
+   "source": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+   "quote": "completion of the internship by the end of the second year"
+  },
+  "tuition": [
+   {
+    "label": "University of Padua, non-EU living abroad, flat fee 2026-27",
+    "value": "EUR 2,790 or 2,990 a year by programme group, plus EUR 208 regional fee and stamp duty",
+    "source": "https://wwwassets.unipd.it/sites/default/files/2026-07/1.Bando%20ContribuzioneEsoneri%202026-27_ENG.pdf",
+    "quote": "€ 2,790.00"
+   },
+   {
+    "label": "University of Turin medicine, international students 2026-27",
+    "value": "EUR 156 to 2,800 a year",
+    "source": "https://apply.unito.it/en_GB/courses/course/462-medicine-and-surgery",
+    "quote": "tuition fees ranged from 156€ to 2.800€ per year"
+   }
+  ],
+  "entry": null,
+  "language": {
+   "value": "Visa: proof of at least B2 in the language of the course (Italian or English).",
+   "source": "https://www.vfsglobal.com/one-pager/italy/india/bangalore/english/pdf/Checklist-STUDY-(D)-New.pdf",
+   "quote": "a minimum B2 level"
+  },
+  "english_taught": {
+   "value": "Yes. There are English-taught degrees, including master programmes; the government scholarship call covers both Italian and English taught courses.",
+   "source": "https://ambnewdelhi.esteri.it/wp-content/uploads/2026/03/10333057Bando-26-27-ENG.pdf",
+   "quote": "English-taught study programmes"
+  },
+  "mba": null
+ },
+ "after_12th": {
+  "entry": {
+   "value": "You need a school certificate after at least 12 years of study. Courses may add an entrance test such as CEnT-S or SAT, and English proof.",
+   "source": "https://www.uniroma1.it/sites/default/files/field_file_allegati/admission_requirements_movein_2027-2028_0.pdf",
+   "quote": "earned after no less than 12 years of"
+  },
+  "tuition": [
+   {
+    "label": "University of Turin medicine (6 years)",
+    "value": "Up to EUR 2,800 a year, based on finances and country",
+    "source": "https://apply.unito.it/en_GB/courses/course/462-medicine-and-surgery",
+    "quote": "€2,800 per year"
+   }
+  ],
+  "language": {
+   "value": "Sapienza English-taught example: B2 English, IELTS 5.5 or TOEFL iBT 4.0 or PTE or Cambridge B2.",
+   "source": "https://www.uniroma1.it/sites/default/files/field_file_allegati/admission_requirements_movein_2027-2028_0.pdf",
+   "quote": "IELTS* 5.5 or higher"
+  }
+ },
+ "free": {
+  "answer": "Not automatically. Public fees are low and can depend on family finances, and regional DSU grants can cover costs, but many Indians pay a flat or country-based fee.",
+  "source": "https://apply.unito.it/en_GB/courses/course/462-medicine-and-surgery",
+  "quote": "vary according to the GDP of their country of origin"
+ },
+ "without_ielts": {
+  "answer": "Yes at some universities. Sapienza accepts TOEFL, PTE or Cambridge, and exempts school diplomas taught in English with an official letter; the government scholarship accepts a certificate of English-taught Bachelor study.",
+  "source": "https://www.uniroma1.it/sites/default/files/field_file_allegati/admission_requirements_movein_2027-2028_0.pdf",
+  "quote": "stating that the medium of instruction and assessment was English"
+ },
+ "medicine": {
+  "answer": "Yes. Some public universities teach medicine in English. It takes 6 years, entry is by the IMAT test with limited non-EU places, and Turin charges up to EUR 2,800 a year.",
+  "source": "https://apply.unito.it/en_GB/courses/course/462-medicine-and-surgery",
+  "quote": "Nominal duration"
+ },
+ "nursing": null,
+ "accommodation": {
+  "label": "University of Bologna estimate, single room in a shared flat, monthly",
+  "value": "About EUR 400 plus utilities",
+  "source": "https://www.unibo.it/en/study/life-at-university-and-in-the-city/living-in-the-city/living-costs-in-bologna",
+  "quote": "average cost € 400,00 a month + utilities"
+ },
+ "spouse": null,
+ "visa": {
+  "age_limit": null,
+  "success_rate": null
+ },
+ "scholarships": [
+  {
+   "name": "MAECI Italian Government Scholarships",
+   "provider": "Italian Ministry of Foreign Affairs (MAECI)",
+   "level": [
+    "PG",
+    "PhD"
+   ],
+   "amount": "EUR 10,800 in three instalments",
+   "covers": "9 months of study, renewable for master; health insurance per call",
+   "eligibility": "Master applicants not older than 28; English or Italian at B2; public or recognised institutions. Bachelor degrees not covered.",
+   "deadline": "26 March 2026, 2 p.m. CET",
+   "cycle": "2026-27 (next call not yet published)",
+   "round": "closed",
+   "url": "https://ambnewdelhi.esteri.it/wp-content/uploads/2026/03/10333057Bando-26-27-ENG.pdf",
+   "quote": "total amount of 10,800",
+   "indian_eligibility_quote": "Scholarships for foreign students and Italian citizens living abroad"
+  },
+  {
+   "name": "Invest Your Talent in Italy",
+   "provider": "MAECI, ICE and Uni-Italia",
+   "level": [
+    "PG"
+   ],
+   "amount": "EUR 10,800 a year",
+   "covers": "Scholarship for listed master courses with an internship",
+   "eligibility": "Citizens of listed countries living there; India is listed",
+   "deadline": "11 May 2026, 6:00pm Italian time",
+   "cycle": "2026-27",
+   "round": "closed",
+   "url": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+   "quote": "annual scholarship of €10,800",
+   "indian_eligibility_quote": "India"
+  },
+  {
+   "name": "DiSCo Lazio right-to-study scholarship (regional DSU)",
+   "provider": "Lazio Region",
+   "level": [
+    "UG",
+    "PG",
+    "PhD"
+   ],
+   "amount": "Up to EUR 6,571.11 for out-of-town students, with increases for low income and some groups",
+   "covers": "Money, meals and possibly housing",
+   "eligibility": "Based on income and merit; international students not resident in Italy need ISEEUP",
+   "deadline": "22 July 2026 (closed)",
+   "cycle": "2026-27",
+   "round": "closed",
+   "url": "https://laziodisco.it/wp-content/uploads/2026/07/BANDO-DIRITTO-ALLO-STUDIO-ENG-26-27.pdf",
+   "quote": "€ 6.571,11",
+   "indian_eligibility_quote": "International students not residing or domiciled in Italy"
+  },
+  {
+   "name": "ER.GO right-to-study scholarship (regional DSU, Emilia-Romagna)",
+   "provider": "ER.GO, Emilia-Romagna region",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "Up to EUR 7,171.11 (off-site), 4,190.71 (commuter), 2,890.16 (in-town)",
+   "covers": "Cash grant, total exemption from university contribution and refund of regional tax (EUR 140)",
+   "eligibility": "Students at institutions in Emilia-Romagna with ISEE family income below EUR 25,000; non-EU students file extra documents",
+   "deadline": "24 August 2026 (closed)",
+   "cycle": "2026-27",
+   "url": "https://notizie.regione.emilia-romagna.it/comunicati/2026/universita-diritto-allo-studio-pubblicato-il-bando-per-lassegnazione-di-borse-e-alloggi-per-lanno-accademico-2026-27-lassessore-paglia-ancora-incompiuta-la-revisione-della-normativa-a-livello-nazionale-e-sul-tema-risorse-anche-per-il-prossimo-anno-restano/il-bando-in-sintesi.pdf/@@download/file",
+   "quote": "7.171,11 euro per gli studenti fuori sede",
+   "round": "closed"
+  },
+  {
+   "name": "Politecnico di Milano Merit-Based International Scholarships",
+   "provider": "Politecnico di Milano",
+   "level": [
+    "PG"
+   ],
+   "amount": "Platinum EUR 10,000 gross; Gold EUR 8,000 gross; all include tuition fee waiver for the year",
+   "covers": "Tuition waiver plus cash award",
+   "eligibility": "International applicants to an English-taught master's who paid the application fee in the call window",
+   "deadline": "15 December 2026 (closed)",
+   "cycle": "2027-28 intake",
+   "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+   "quote": "The amount of the Platinum Scholarships is € 10,000 gross.",
+   "round": "closed"
+  }
+ ]
+}
