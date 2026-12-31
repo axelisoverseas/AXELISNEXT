@@ -5,7 +5,7 @@ import { SITE_URL } from '@/lib/seo';
 export const metadata = {
   title: 'Answers: what studying abroad actually costs',
   description:
-    'Straight answers with the numbers attached, on apostille, IELTS coaching, studying without IELTS and the German blocked account.',
+    'Test fees, education loan rates, APS, apostille, blocked accounts, LORs and MBBS rules for Indian students. Every outside figure links to its official source.',
   alternates: { canonical: '/answers' },
 };
 
@@ -37,7 +37,7 @@ export default function AnswersIndex() {
           </h1>
           <p className="text-lg text-slate-700 leading-relaxed mb-10">
             Where we charge for something, the price is here. Where another body sets the charge,
-            we say who sets it rather than print a figure that will go stale.
+            the figure links to that body&rsquo;s own page and carries the date we checked it.
           </p>
 
           <ul className="space-y-6">

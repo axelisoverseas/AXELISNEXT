@@ -1,0 +1,194 @@
+{
+ "country": "malta",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "Often 3 semesters full time (90 ECTS), for example the MA in International Relations; varies by course",
+   "source": "https://www.um.edu.mt/courses/overview/pmairlftr8-2027-8-o",
+   "quote": "3 Semesters"
+  },
+  "tuition": [
+   {
+    "label": "University of Malta (public), arts and business master's, non-EU",
+    "value": "EUR 10,800 a year",
+    "source": "https://www.um.edu.mt/media/um/docs/directorates/finance/FeesNonEUStudents.pdf",
+    "quote": "Arts based and Business related postgraduate programmes"
+   },
+   {
+    "label": "University of Malta, science master's, non-EU",
+    "value": "EUR 13,400 a year",
+    "source": "https://www.um.edu.mt/media/um/docs/directorates/finance/FeesNonEUStudents.pdf",
+    "quote": "Science based postgraduate programmes leading to a Certificate, Diploma"
+   }
+  ],
+  "entry": null,
+  "language": {
+   "value": "Academic IELTS 6.5 overall with 6.0 in each part, or an accepted equivalent such as TOEFL, PTE or Cambridge",
+   "source": "https://www.um.edu.mt/study/admissionsadvice/international/englishlanguagerequirements/",
+   "quote": "Postgraduate Course/Doctoral Degree"
+  },
+  "english_taught": {
+   "value": "Yes. English is the language of instruction at the University of Malta.",
+   "source": "https://www.um.edu.mt/study/admissionsadvice/international/englishlanguagerequirements/",
+   "quote": "The language of instruction at UM is English."
+  },
+  "mba": {
+   "value": "Executive MBA at the University of Malta: EUR 14,400 a year for non-EU; preparatory programme EUR 8,500",
+   "source": "https://www.um.edu.mt/media/um/docs/directorates/finance/FeesNonEUStudents.pdf",
+   "quote": "Executive Master in Business Administration (MBA)"
+  }
+ },
+ "after_12th": {
+  "entry": {
+   "value": "Indian Class 12 does not lead straight into a University of Malta bachelor's. UM offers pathway (foundation) programmes first.",
+   "source": "https://www.um.edu.mt/study/admissionsadvice/international/country-specificqualifications/india/",
+   "quote": "we offer pathway programs to help develop the skills you need"
+  },
+  "tuition": [
+   {
+    "label": "Arts and business bachelor's, non-EU",
+    "value": "EUR 8,500 a year",
+    "source": "https://www.um.edu.mt/media/um/docs/directorates/finance/FeesNonEUStudents.pdf",
+    "quote": "Arts based and business related undergraduate programmes leading"
+   },
+   {
+    "label": "Science bachelor's, non-EU",
+    "value": "EUR 10,800 a year",
+    "source": "https://www.um.edu.mt/media/um/docs/directorates/finance/FeesNonEUStudents.pdf",
+    "quote": "Science based undergraduate programmes leading to a Certificate, Diploma or"
+   }
+  ],
+  "language": {
+   "value": "Academic IELTS 6.0 overall (writing 6.0, other parts 5.5) or equivalent for undergraduate courses",
+   "source": "https://www.um.edu.mt/study/admissionsadvice/international/englishlanguagerequirements/",
+   "quote": "Undergraduate Course"
+  }
+ },
+ "free": {
+  "answer": "No. Indian students pay non-EU fees at the University of Malta, for example EUR 10,800 a year for many master's.",
+  "source": "https://www.um.edu.mt/media/um/docs/directorates/finance/FeesNonEUStudents.pdf",
+  "quote": "Non-EU & Non-EEA students reading for a programme of studies"
+ },
+ "without_ielts": {
+  "answer": "TOEFL iBT, PTE Academic, Cambridge and Trinity tests are accepted instead. The degree-based waiver covers listed English-speaking countries, and India is not on that list.",
+  "source": "https://www.um.edu.mt/study/admissionsadvice/international/englishlanguagerequirements/",
+  "quote": "Pearson PTE Academic"
+ },
+ "medicine": {
+  "answer": "Yes, in the 5-year Doctor of Medicine and Surgery at the University of Malta, EUR 26,000 a year for non-EU. Class 12 alone is unlikely to be enough (pathway route), and non-Maltese students need a Medical Maltese certificate.",
+  "source": "https://www.um.edu.mt/courses/overview/umdft-2027-8-o",
+  "quote": "Fee per academic year: Eur 26,000"
+ },
+ "nursing": {
+  "value": "BSc (Hons) Nursing, 3 years, EUR 10,800 a year for non-EU",
+  "source": "https://www.um.edu.mt/courses/overview/ubschnur9-2027-8-o",
+  "quote": "Fee per academic year: Eur 10,800"
+ },
+ "accommodation": {
+  "label": "Campus Hub student residence, 2026-27",
+  "value": "EUR 147 to 301 a week (twin room to studio), about EUR 640 to 1,300 a month",
+  "source": "https://maltauniversityaccommodation.com/wp-content/uploads/2025/12/Student-accommodation-rates-2026-27.pdf",
+  "quote": "Accommodation rates Academic Year 26/27"
+ },
+ "spouse": {
+  "value": "Not at the start in practice. Family reunification needs 2 years of legal residence, a stable income and housing. Ask Identità about other routes.",
+  "source": "https://identita.gov.mt/frequently-asked-questions/expatriates/non-eu-non-employment/family-member/",
+  "quote": "Have resided legally and continuously in Malta for at least two years"
+ },
+ "visa": {
+  "name": "Student national (type D) visa, for stays over 90 days",
+  "application_fee": {
+   "value": "EUR 100 standard, EUR 150 next-day appointment (age 12 and up). University of Malta students use the extended service: EUR 150 at booking plus EUR 150 at the centre.",
+   "source": "https://identita.gov.mt/wp-content/uploads/2025/08/03a.-List-of-Required-Documents-Student_National_Visa.pdf",
+   "quote": "12 years upwards: €100"
+  },
+  "funds": [
+   {
+    "label": "Visa rule",
+    "value": "At least 75% of the national minimum wage for each month of study, excluding tuition",
+    "source": "https://identita.gov.mt/wp-content/uploads/2025/08/03a.-List-of-Required-Documents-Student_National_Visa.pdf",
+    "quote": "at least 75% of the national minimum wage for every month"
+   },
+   {
+    "label": "Daily alternative stated by University of Malta",
+    "value": "EUR 18 a day if accommodation is paid, EUR 26 a day if not",
+    "source": "https://www.um.edu.mt/international/students/visas/guidelines/",
+    "quote": "Eur 18 for each day of their stay in Malta"
+   }
+  ],
+  "processing_time": {
+   "value": "The University of Malta says at least 8 to 10 weeks. Submit at least 9 weeks before the course starts.",
+   "source": "https://www.um.edu.mt/international/students/visas/guidelines/",
+   "quote": "takes a minimum of 8 to10 weeks"
+  },
+  "age_limit": null,
+  "success_rate": null,
+  "work_while_studying": {
+   "value": "Up to 20 hours a week for courses at level 5 and above, with a Jobsplus employment licence",
+   "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-malta_en",
+   "quote": "for a maximum period of 20 hours per week"
+  },
+  "post_study": {
+   "value": "Residence permit of at least 9 months to look for work or set up a business",
+   "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-malta_en",
+   "quote": "minimum of 9 months to seek employment or set up a business"
+  },
+  "language_test": {
+   "value": "Show enough knowledge of the course language (accepted by the institution in the admission letter)",
+   "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-malta_en",
+   "quote": "evidence attesting to having sufficient knowledge of the language"
+  },
+  "documents": [
+   {
+    "item": "Visa application form and ICAO photo",
+    "source": "https://identita.gov.mt/wp-content/uploads/2025/08/03a.-List-of-Required-Documents-Student_National_Visa.pdf"
+   },
+   {
+    "item": "Passport valid for 10 months",
+    "source": "https://identita.gov.mt/wp-content/uploads/2025/08/03a.-List-of-Required-Documents-Student_National_Visa.pdf"
+   },
+   {
+    "item": "Enrolment letter with course details and proof of fee payment",
+    "source": "https://identita.gov.mt/wp-content/uploads/2025/08/03a.-List-of-Required-Documents-Student_National_Visa.pdf"
+   },
+   {
+    "item": "3 months of bank statements and a recent bank certificate",
+    "source": "https://identita.gov.mt/wp-content/uploads/2025/08/03a.-List-of-Required-Documents-Student_National_Visa.pdf"
+   },
+   {
+    "item": "Sponsor's statement, declaration and ID if sponsored",
+    "source": "https://identita.gov.mt/wp-content/uploads/2025/08/03a.-List-of-Required-Documents-Student_National_Visa.pdf"
+   },
+   {
+    "item": "Copy of your international debit or credit card",
+    "source": "https://identita.gov.mt/wp-content/uploads/2025/08/03a.-List-of-Required-Documents-Student_National_Visa.pdf"
+   },
+   {
+    "item": "Schengen medical and travel insurance, EUR 30,000 cover",
+    "source": "https://identita.gov.mt/wp-content/uploads/2025/08/03a.-List-of-Required-Documents-Student_National_Visa.pdf"
+   },
+   {
+    "item": "Flight itinerary",
+    "source": "https://identita.gov.mt/wp-content/uploads/2025/08/03a.-List-of-Required-Documents-Student_National_Visa.pdf"
+   },
+   {
+    "item": "Proof of accommodation for the first 14 nights",
+    "source": "https://identita.gov.mt/wp-content/uploads/2025/08/03a.-List-of-Required-Documents-Student_National_Visa.pdf"
+   }
+  ],
+  "steps": [
+   "Get an unconditional offer and pay the deposit",
+   "Book a VFS appointment, at least 9 weeks before the course",
+   "Submit documents and passport with the fee",
+   "Travel on the D visa",
+   "Apply for the residence permit in Malta"
+  ],
+  "apply_where": {
+   "value": "VFS Global visa application centre in India (or the nearest country centre that takes Malta applications)",
+   "source": "https://www.um.edu.mt/international/students/visas/guidelines/",
+   "quote": "schedule your own visa appointment with the respective VFS Centre"
+  },
+  "common_refusal_reasons": null
+ },
+ "scholarships": []
+}

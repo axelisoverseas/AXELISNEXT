@@ -1,0 +1,194 @@
+{
+ "country": "czech-republic",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "Usually 1 to 3 years after a bachelor's",
+   "source": "https://studyin.gov.cz/en/plan-your-studies/czech-education-system/",
+   "quote": "follow-up Master’s programmes usually last 1 to 3 years"
+  },
+  "tuition": [
+   {
+    "label": "Czech Technical University, Faculty of IT, English bachelor's and master's",
+    "value": "CZK 64,000 a semester",
+    "source": "https://fit.cvut.cz/en/studies/study-guide/bachelor-and-master-study-program/tuition-fee-payment",
+    "quote": "must pay the tuition fee (CZK 64,000) before each semester"
+   },
+   {
+    "label": "Masaryk University, English programmes at the Faculty of Education (example)",
+    "value": "CZK 68,000 a year",
+    "source": "https://www.muni.cz/en/admissions/bachelors-and-masters-studies/tuition-fees-and-financial-aid",
+    "quote": "Faculty of Education 68 000 CZK"
+   }
+  ],
+  "entry": {
+   "value": "A completed bachelor's degree or equivalent, usually with recognition of the foreign degree. Official pages do not say whether an Indian 3-year bachelor's is accepted.",
+   "source": "https://studyin.gov.cz/en/plan-your-studies/how-to-apply",
+   "quote": "You usually need a completed Bachelor’s degree or equivalent previous higher education."
+  },
+  "language": {
+   "value": "Proof of English for English courses, Czech for Czech courses. Each university sets the level and documents.",
+   "source": "https://studyin.gov.cz/en/plan-your-studies/how-to-apply",
+   "quote": "For English-taught programmes, universities usually require proof of English proficiency."
+  },
+  "english_taught": {
+   "value": "Yes. Many programmes are offered in English; the main language is Czech.",
+   "source": "https://studyin.gov.cz/en/plan-your-studies/czech-education-system/",
+   "quote": "many programmes are also offered in English"
+  },
+  "mba": null
+ },
+ "after_12th": {
+  "entry": {
+   "value": "Completed secondary education that gives access to higher education at home. Your Class 12 certificate may need recognition (nostrification). No national minimum score is published.",
+   "source": "https://studyin.gov.cz/en/plan-your-studies/how-to-apply",
+   "quote": "You usually need completed secondary education that gives access to higher education"
+  },
+  "tuition": [
+   {
+    "label": "Charles University, First Faculty of Medicine, General Medicine in English (2026/27 intake)",
+    "value": "EUR 24,250 a year",
+    "source": "https://en.lf1.cuni.cz/the-tuition-fee-for-the-academic-year-20252026",
+    "quote": "24 250 € (EUR) for study General Medicine in English"
+   },
+   {
+    "label": "Masaryk University, General Medicine in English",
+    "value": "CZK 380,000 a year",
+    "source": "https://www.muni.cz/en/admissions/bachelors-and-masters-studies/tuition-fees-and-financial-aid",
+    "quote": "380,000 CZK (General Medicine)"
+   },
+   {
+    "label": "Czech Technical University, Faculty of IT, English bachelor's",
+    "value": "CZK 64,000 a semester",
+    "source": "https://fit.cvut.cz/en/studies/study-guide/bachelor-and-master-study-program/tuition-fee-payment",
+    "quote": "must pay the tuition fee (CZK 64,000) before each semester"
+   }
+  ],
+  "language": {
+   "value": "English proof for English courses or Czech proof for Czech courses, set by each university",
+   "source": "https://studyin.gov.cz/en/plan-your-studies/how-to-apply",
+   "quote": "The exact level and accepted documents are set by the university"
+  }
+ },
+ "free": {
+  "answer": "Only if you study in Czech. Czech-taught degrees at public universities are tuition-free, but English-taught degrees charge fees.",
+  "source": "https://studyin.gov.cz/en/plan-your-studies/czech-education-system/",
+  "quote": "Degree programmes taught in Czech are tuition-free at public institutions."
+ },
+ "without_ielts": {
+  "answer": "No single national rule. Each university and programme decides which English proof it accepts, so ask whether it takes something other than IELTS.",
+  "source": "https://studyin.gov.cz/en/plan-your-studies/how-to-apply",
+  "quote": "The exact level and accepted documents are set by the university"
+ },
+ "medicine": {
+  "answer": "Yes. Masaryk University teaches General Medicine in English over six years at CZK 380,000 a year. There is an entrance exam.",
+  "source": "https://www.med.muni.cz/do/med/web_lf_mu/en/applicants/general_informations/INFORMATION_FOR_APPLICANTS_20.pdf",
+  "quote": "a six-year Master Degree Programme of GENERAL MEDICINE"
+ },
+ "nursing": null,
+ "accommodation": {
+  "label": "Shared room in a student dormitory, per month",
+  "value": "About EUR 160 to 330",
+  "source": "https://studyin.gov.cz/en/get-ready-for-czechia/accommodation",
+  "quote": "shared room in a student dormitory: around 160–330 EUR"
+ },
+ "spouse": {
+  "value": "Yes. A spouse and children can apply for a long-term visa or residence permit for family reunification.",
+  "source": "https://studyin.gov.cz/en/get-ready-for-czechia/visas-and-permits",
+  "quote": "If you have children or spouse, they can apply"
+ },
+ "visa": {
+  "name": "Long-term visa or long-term residence permit for study",
+  "application_fee": {
+   "value": "CZK 2,500 / ₹10,300 (long-term visa or residence permit). The embassy updates the rupee amount with the exchange rate.",
+   "source": "https://mzv.gov.cz/newdelhi/en/ko/consular_and_visa_fees/index.html",
+   "quote": "2 500 CZK/10 300 INR"
+  },
+  "funds": [],
+  "processing_time": {
+   "value": "Usually up to 60 days for a long-term visa or residence permit for study. The New Delhi embassy page quotes 90 days (120 in complex cases) for a long-term visa, so apply early.",
+   "source": "https://studyin.gov.cz/en/get-ready-for-czechia/visas-and-permits",
+   "quote": "is usually up to 60 days"
+  },
+  "age_limit": null,
+  "success_rate": null,
+  "work_while_studying": {
+   "value": "Full-time students on accredited programmes do not need a work permit. The employer reports the job.",
+   "source": "https://studyin.gov.cz/en/get-ready-for-czechia/work-during-studies",
+   "quote": "you do not need to apply for a separate work authorisation"
+  },
+  "post_study": {
+   "value": "A 9 month residence permit to look for work or start a business after completing university studies. It cannot be renewed.",
+   "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-czechia_en",
+   "quote": "is nine months and this permit cannot be renewed"
+  },
+  "language_test": {
+   "value": "The visa page lists admission, funds, insurance and similar papers. The university checks language.",
+   "source": "https://studyin.gov.cz/en/get-ready-for-czechia/visas-and-permits",
+   "quote": "proof of financial means"
+  },
+  "documents": [
+   {
+    "item": "Passport and photo",
+    "source": "https://mzv.gov.cz/newdelhi/en/ko/visa_information/long_term_visa_long_term_residence/long_term_visa_and_long_term_residence.html"
+   },
+   {
+    "item": "Proof of admission (purpose of stay)",
+    "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-czechia_en"
+   },
+   {
+    "item": "Proof of accommodation",
+    "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-czechia_en"
+   },
+   {
+    "item": "Proof of funds (bank statement or scholarship confirmation)",
+    "source": "https://studyin.gov.cz/en/get-ready-for-czechia/visas-and-permits"
+   },
+   {
+    "item": "Police clearance certificate from the Passport Office",
+    "source": "https://mzv.gov.cz/newdelhi/en/ko/visa_information/long_term_visa_long_term_residence/long_term_visa_and_long_term_residence.html"
+   },
+   {
+    "item": "Apostille on Indian public documents, with translation into Czech",
+    "source": "https://mzv.gov.cz/newdelhi/en/ko/visa_information/long_term_visa_long_term_residence/long_term_visa_and_long_term_residence.html"
+   },
+   {
+    "item": "Medical insurance (before the visa is issued)",
+    "source": "https://mzv.gov.cz/newdelhi/en/ko/visa_information/long_term_visa_long_term_residence/long_term_visa_and_long_term_residence.html"
+   }
+  ],
+  "steps": [
+   "Get an admission letter",
+   "Register by e-mail in the embassy's appointment window",
+   "Submit in person at the Embassy in New Delhi",
+   "Wait for the decision (up to 60 days or more)",
+   "Buy insurance, collect the visa, travel and register with the Foreign Police"
+  ],
+  "apply_where": {
+   "value": "In person at the Embassy of the Czech Republic in New Delhi. Study slots come from fixed registration windows; 2027 quota 1,200 applications.",
+   "source": "https://mzv.gov.cz/newdelhi/en/ko/visa_information/long_term_visa_long_term_residence/booking_appointments_for_submission_of.html",
+   "quote": "Number of applications accepted for the above purpose in 2027: 1200"
+  },
+  "common_refusal_reasons": null
+ },
+ "scholarships": [
+  {
+   "name": "Czech Government Scholarships for Indian students (bilateral agreement)",
+   "provider": "Government of the Czech Republic, announced by the Czech Embassy in New Delhi",
+   "level": [
+    "UG",
+    "PG",
+    "PhD"
+   ],
+   "amount": "CZK 12,000 a month (graduate) or CZK 13,000 a month (postgraduate); only three awards",
+   "covers": "Tuition-free study or research stay of up to 10 months, discounted dorm and meals, no visa fee. Flights and insurance not covered.",
+   "eligibility": "University or college students, graduates and PhD candidates from India, with an invitation or acceptance from a Czech public university. A short stay, not a full degree.",
+   "deadline": "29 January 2027, 23:59 (opened 17 December 2026). Paper originals must reach the Embassy.",
+   "cycle": "2027/28",
+   "round": "open",
+   "url": "https://mzv.gov.cz/newdelhi/en/pr/education/government_scholarships_for_indian_3.html",
+   "quote": "A total of three scholarships are available for the upcoming year.",
+   "indian_eligibility_quote": "Under the bilateral agreement with India"
+  }
+ ]
+}

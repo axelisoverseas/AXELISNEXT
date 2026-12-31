@@ -1,0 +1,153 @@
+{
+ "country": "netherlands",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "Varies by programme. TU Delft master programmes are two years.",
+   "source": "https://tudelft.nl/en/education/practical-matters/scholarships",
+   "quote": "costs of a two-year programme"
+  },
+  "tuition": [
+   {
+    "label": "Non-EEA average, master",
+    "value": "EUR 12,000 to 30,000 a year",
+    "source": "https://www.studyinnl.org/finances/tuition-fees",
+    "quote": "for a master’s programme between € 12,000 and € 30,000"
+   }
+  ],
+  "entry": {
+   "value": "A research university needs a degree equal to a Dutch academic bachelor of nominal 3 years (VU). Indian 3-year degrees are not automatically equal. UvA says many non-Honours Indian degrees fit universities of applied sciences instead.",
+   "source": "https://vu.nl/en/education/more-about/admissible-non-dutch-diploma-master",
+   "quote": "research university (nominal duration 3 years)"
+  },
+  "language": {
+   "value": "A passed English test for English-taught programmes; scores are set by the institution.",
+   "source": "https://www.studyinnl.org/plan-your-stay/admission-requirements",
+   "quote": "You must have passed an English language test"
+  },
+  "english_taught": {
+   "value": "Yes, many programmes are taught in English.",
+   "source": "https://www.studyinnl.org/plan-your-stay/admission-requirements",
+   "quote": "To study at an English-taught study programme in the Netherlands"
+  },
+  "mba": null
+ },
+ "after_12th": {
+  "entry": {
+   "value": "University of Groningen: CBSE Class 12 with at least 5 courses and grade A or B in all 5, plus mathematics for some courses. Rules differ by university; universities of applied sciences have their own.",
+   "source": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinkscountry/india-cbse",
+   "quote": "(B1) has to be obtained in all 5 courses"
+  },
+  "tuition": [
+   {
+    "label": "Non-EEA average, bachelor",
+    "value": "EUR 9,000 to 20,000 a year",
+    "source": "https://www.studyinnl.org/finances/tuition-fees",
+    "quote": "between € 9,000 and € 20,000"
+   }
+  ],
+  "language": {
+   "value": "A passed English test such as IELTS, TOEFL, Cambridge, Pearson, TOEIC or LanguageCert.",
+   "source": "https://www.studyinnl.org/plan-your-stay/admission-requirements",
+   "quote": "You must have passed an English language test"
+  }
+ },
+ "free": {
+  "answer": "No. Indians pay non-EEA fees, on average EUR 9,000 to 20,000 a year for a bachelor and EUR 12,000 to 30,000 for a master.",
+  "source": "https://www.studyinnl.org/finances/tuition-fees",
+  "quote": "For students with other nationalities the average tuition fee"
+ },
+ "without_ielts": {
+  "answer": "Yes. Institutions generally also accept Cambridge English, LanguageCert, Pearson, TOEFL iBT or TOEIC; check the score for your programme.",
+  "source": "https://www.studyinnl.org/plan-your-stay/admission-requirements",
+  "quote": "The following tests are generally accepted by institutions"
+ },
+ "medicine": {
+  "answer": "Mostly no for English. Maastricht ended its English medicine track from 2026-27; international students may apply to the Dutch track with Dutch proficiency. Groningen lists a Dutch and English option. Fees were not confirmed.",
+  "source": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/medicine/admission-requirements",
+  "quote": "discontinued as of the academic year 2026-2027"
+ },
+ "nursing": null,
+ "accommodation": {
+  "label": "University of Groningen estimate, monthly rent including energy",
+  "value": "EUR 550 to 900 (Utrecht estimates EUR 500 to 1,100)",
+  "source": "https://www.rug.nl/education/master/international-students/financial-matters/living-expenses?lang=en",
+  "quote": "€ 550 to € 900 per month"
+ },
+ "spouse": {
+  "value": "Family members can be brought, but you are responsible for their residence permit, and IND says a student family member may not work. Extra income rules apply.",
+  "source": "https://ind.nl/en/forms/3087.pdf",
+  "quote": "You are responsible for the legal residence of your family"
+ },
+ "visa": {
+  "age_limit": null,
+  "success_rate": null
+ },
+ "scholarships": [
+  {
+   "name": "NL Scholarship (formerly Holland Scholarship)",
+   "provider": "Dutch Ministry of Education with participating institutions",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "EUR 5,000, first year only",
+   "covers": "Partial award, not full tuition",
+   "eligibility": "Non-EEA nationality, bachelor or master at a participating institution",
+   "deadline": "Set by each institution",
+   "cycle": "2027-2028",
+   "round": "open",
+   "url": "https://www.studyinnl.org/finances/nl-scholarship",
+   "quote": "The scholarship amounts to € 5,000",
+   "indian_eligibility_quote": "Your nationality is non-EEA"
+  },
+  {
+   "name": "Justus & Louise van Effen Excellence Scholarship",
+   "provider": "TU Delft",
+   "level": [
+    "PG"
+   ],
+   "amount": "Full tuition plus living cost contribution (EUR 14,200 quoted for 2026-27)",
+   "covers": "Tuition and living costs for a TU Delft MSc",
+   "eligibility": "Excellent MSc applicants; very limited places",
+   "deadline": "1 December 2026, 23:59 CET",
+   "cycle": "2027-28",
+   "round": "closed",
+   "url": "https://tudelft.nl/en/education/practical-matters/scholarships",
+   "quote": "full tuition fees per year for a TU Delft MSc programme",
+   "indian_eligibility_quote": "attract the brightest, most talented, and highly motivated students worldwide"
+  },
+  {
+   "name": "Leiden University Excellence Scholarship (LExS)",
+   "provider": "Leiden University",
+   "level": [
+    "PG"
+   ],
+   "amount": "EUR 10,000 to 19,000 off tuition",
+   "covers": "Partial tuition",
+   "eligibility": "Non-EEA/non-EFTA passport",
+   "deadline": "1 December 2026",
+   "cycle": "2027-28",
+   "round": "closed",
+   "url": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+   "quote": "€ 10,000 of the tuition fee",
+   "indian_eligibility_quote": "Applicants must have a non-EEA/non-EFTA"
+  },
+  {
+   "name": "Amsterdam Merit Scholarship",
+   "provider": "University of Amsterdam",
+   "level": [
+    "PG"
+   ],
+   "amount": "Set by faculty",
+   "covers": "Set by faculty",
+   "eligibility": "Non-EU/EEA passport and applied to a UvA programme",
+   "deadline": "Differs per faculty",
+   "cycle": "Annual",
+   "round": "standing",
+   "url": "https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/amsterdam-merit-scholarship/amsterdam-merit-scholarship.html",
+   "quote": "Deadlines for the AMS differ per Faculty",
+   "indian_eligibility_quote": "Students who hold a non-EU/EEA passport"
+  }
+ ]
+}

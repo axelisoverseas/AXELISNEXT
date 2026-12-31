@@ -7,6 +7,10 @@ import {
   Source, Breadcrumb, SectionShell, CharterCards, SessionCards, Faq, FinalCta, faqLd, breadcrumbLd, Rich, KeyFacts, RelatedLinks,
 } from '@/components/countryLanding/Parts';
 
+import QA from '@/data/countryQa';
+import { visaQuestions, qaFaq } from '@/lib/countryQa';
+import QaList from '@/components/countryLanding/QaList';
+
 export const dynamicParams = false;
 
 export function generateStaticParams() {
@@ -20,7 +24,7 @@ function load(slug) {
   return { slug, c, f, v: f.visa };
 }
 
-const titleFor = (c) => `${c.name} Student Visa from India: Fees, Funds and Documents`;
+const titleFor = (c) => c.visaTitle || `${c.name} Student Visa from India: Fees, Funds and Documents`;
 
 export async function generateMetadata({ params }) {
   const { country } = await params;
@@ -125,6 +129,8 @@ export default async function StudentVisaPage({ params }) {
   const extras = f.extra_visas || [];
   const hasScholarships = SCHOLARSHIP_SLUGS.includes(country);
   const here = `/student-visa/${country}`;
+  const qa = QA[c.guide.replace('study-in-', '')];
+  const visaQs = qa ? visaQuestions({ ...qa, visa: { ...v, ...qa.visa } }, { name: c.the, short: c.name }) : [];
 
   const ld = {
     '@context': 'https://schema.org',
@@ -140,7 +146,7 @@ export default async function StudentVisaPage({ params }) {
         about: { '@type': 'Country', name: c.name },
       },
       breadcrumbLd(url, trail, SITE_URL),
-      faqLd(url, f.visa_faq || []),
+      faqLd(url, [...(f.visa_faq || []), ...qaFaq(visaQs)]),
     ],
   };
 
@@ -228,6 +234,12 @@ export default async function StudentVisaPage({ params }) {
       {c.sessions.length > 0 && (
         <SectionShell id="sessions" title={`Watch a real ${c.name} counselling session`} intro="Recorded with the student's consent. Every number in them is the student's own.">
           <SessionCards slugs={c.sessions} />
+        </SectionShell>
+      )}
+
+      {visaQs.length > 0 && (
+        <SectionShell id="questions" title={`${c.name} student visa: time, success rate, age and family`} intro="Each answer links to the official page it comes from.">
+          <QaList items={visaQs} here={here} />
         </SectionShell>
       )}
 

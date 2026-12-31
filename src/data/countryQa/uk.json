@@ -1,0 +1,259 @@
+{
+ "country": "uk",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "Many UK master's are one year full time.",
+   "source": "http://www.manchester.ac.uk/study/international/country-specific-information/india/entry-requirements/",
+   "quote": "offers a range of one year master's programmes"
+  },
+  "tuition": [
+   {
+    "label": "University of Manchester MSc Structural Engineering, international, 2027",
+    "value": "GBP 40,300 per year",
+    "source": "https://www.manchester.ac.uk/study/masters/courses/list/04410/msc-structural-engineering/",
+    "quote": "International, including EU, students (per annum): £40,300"
+   },
+   {
+    "label": "University of Manchester LLM Law, international, 2027",
+    "value": "GBP 32,600 per year",
+    "source": "https://www.manchester.ac.uk/study/masters/courses/list/08446/llm-law/",
+    "quote": "International, including EU, students (per annum): £32,600"
+   }
+  ],
+  "entry": {
+   "value": "A bachelor's degree. An Indian 3-year degree can be accepted. Manchester asks for a 3-year degree with First Class from a reputable university (about 60 to 80%). Sheffield accepts 3 or 4 year degrees.",
+   "source": "http://www.manchester.ac.uk/study/international/country-specific-information/india/entry-requirements/",
+   "quote": "completed a minimum of a three-year degree and who have obtained First"
+  },
+  "language": {
+   "value": "Sheffield asks for IELTS 6.5 or equivalent for master's in most cases (6.0 for bachelor's). The visa also needs proof of English.",
+   "source": "https://sheffield.ac.uk/international/entry-requirements/india",
+   "quote": "IELTS 6.0 or equivalent for Bachelors and 6.5"
+  },
+  "english_taught": {
+   "value": "Courses are taught in English. A degree taught in English can prove your English for the visa (Ecctis assessment needed if not from the UK).",
+   "source": "https://www.gov.uk/student-visa/knowledge-of-english",
+   "quote": "having a degree from an institution that was outside the UK"
+  },
+  "mba": {
+   "value": "Manchester Full-time MBA: GBP 51,500, 15 or 18 months. Needs at least 3 years of work experience.",
+   "source": "https://www.alliancembs.manchester.ac.uk/study/mba/full-time-mba/",
+   "quote": "£51,500 - scholarships available"
+  }
+ },
+ "after_12th": {
+  "entry": {
+   "value": "Sometimes. CBSE or ISC Class 12 can give direct entry at some universities: Manchester usually asks 80 to 95% overall, Sheffield 75% or more. Lower scores (from 65 to 70%) may need a foundation year.",
+   "source": "http://www.manchester.ac.uk/study/international/country-specific-information/india/entry-requirements/",
+   "quote": "provided they have achieved a minimum of 80-95% overall"
+  },
+  "tuition": [
+   {
+    "label": "University of Sheffield undergraduate, overseas, 2027/28 (not medicine or dentistry)",
+    "value": "GBP 27,650 to 34,670 per year",
+    "source": "https://sheffield.ac.uk/new-students/tuition-fees/undergraduate-overseas",
+    "quote": "tuition fees between £27,650 and £34,670"
+   },
+   {
+    "label": "University of Manchester BNurs Adult Nursing, international, 2027/28",
+    "value": "GBP 35,300 per year",
+    "source": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/10971/bnurs-adult-nursing/",
+    "quote": "Tuition fees for international students will be £35,300"
+   }
+  ],
+  "language": {
+   "value": "IELTS 6.0 or equivalent for bachelor's at Sheffield. Some universities accept Class 12 English instead.",
+   "source": "https://sheffield.ac.uk/international/entry-requirements/india",
+   "quote": "IELTS 6.0 or equivalent for Bachelors"
+  }
+ },
+ "free": {
+  "answer": "No. Study is not free for Indian students; UK student finance is for UK and Irish nationals and people with settled status, and international tuition is charged in full unless you win a scholarship.",
+  "source": "https://www.gov.uk/student-finance/who-qualifies",
+  "quote": "UK national or Irish citizen or have ‘settled status’"
+ },
+ "without_ielts": {
+  "answer": "Some universities may accept Indian Class 12 English, depending on board and score. For the visa, a degree taught in English (with Ecctis assessment) or another approved English test also works.",
+  "source": "http://www.manchester.ac.uk/study/international/country-specific-information/india/entry-requirements/",
+  "quote": "we may be able to accept English from Indian Standard XII exams"
+ },
+ "medicine": {
+  "answer": "Yes, in English. The University of Manchester MBChB is 5 years. International fee for 2027/28 is GBP 41,900 a year in years 1 and 2 and GBP 63,900 in years 3 to 5. Sheffield charges GBP 51,380 a year for 2027/28.",
+  "source": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/01428/mbchb-medicine/fees-and-funding/",
+  "quote": "students entering the Clinical part of the programme in 2027"
+ },
+ "nursing": {
+  "value": "Manchester BNurs Adult Nursing: 3 years (4 for MNurs), international fee GBP 35,300 for 2027/28.",
+  "source": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/10971/bnurs-adult-nursing/",
+  "quote": "Tuition fees for international students will be £35,300"
+ },
+ "accommodation": null,
+ "spouse": {
+  "value": "Only some students can bring a partner or children: government-sponsored students on courses over 6 months, or full-time postgraduate students (9 months or more) on a PhD, other doctorate or research-based higher degree. A normal taught master's does not qualify.",
+  "source": "https://www.gov.uk/student-visa/family-members",
+  "quote": "a PhD or other doctorate (RQF level 8)"
+ },
+ "visa": {
+  "age_limit": {
+   "value": "Minimum age 16. No upper age limit is stated in the Student rules.",
+   "source": "https://www.gov.uk/guidance/immigration-rules/appendix-student",
+   "quote": "The applicant must be at least 16 years old"
+  },
+  "success_rate": null,
+  "spouse": {
+   "value": "Only some students can bring a partner or children: government-sponsored students on courses over 6 months, or full-time postgraduate students (9 months or more) on a PhD, other doctorate or research-based higher degree. A normal taught master's does not qualify.",
+   "source": "https://www.gov.uk/student-visa/family-members",
+   "quote": "a PhD or other doctorate (RQF level 8)"
+  }
+ },
+ "scholarships": [
+  {
+   "name": "Chevening Scholarships",
+   "provider": "UK Foreign, Commonwealth and Development Office",
+   "level": [
+    "PG"
+   ],
+   "amount": "Full award: tuition, living stipend, economy travel and set allowances",
+   "covers": "One-year master's at a UK university",
+   "eligibility": "Undergraduate degree, at least 2 years (2,800 hours) of work experience, return home for 2 years",
+   "deadline": "Closed for 2027-28. The next opening date is not announced.",
+   "cycle": "2027-28",
+   "round": "closed",
+   "url": "https://www.chevening.org/scholarship/india/",
+   "quote": "Applications for 2027-2028 Chevening Scholarships are now closed",
+   "indian_eligibility_quote": "Applications for 2027-2028 Chevening Scholarships are now closed"
+  },
+  {
+   "name": "Commonwealth Master's Scholarships",
+   "provider": "Commonwealth Scholarship Commission",
+   "level": [
+    "PG"
+   ],
+   "amount": "Full tuition, return airfare, stipend GBP 1,712 a month (GBP 2,000 in London area)",
+   "covers": "Full-time taught master's",
+   "eligibility": "Citizen and permanent resident of an eligible Commonwealth country (India is listed); apply through a nominator",
+   "deadline": "20 October 2026, 16:00 BST (closed)",
+   "cycle": "2027/28",
+   "round": "closed",
+   "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+   "quote": "The closing date for applications was 16:00 BST on Tuesday 20 October",
+   "indian_eligibility_quote": "India"
+  },
+  {
+   "name": "GREAT Scholarships (example: UWE Bristol)",
+   "provider": "British Council and GREAT Britain Campaign, with UK universities",
+   "level": [
+    "PG"
+   ],
+   "amount": "GBP 10,000 towards tuition",
+   "covers": "One-year taught postgraduate course; tuition only",
+   "eligibility": "At UWE: citizen of Egypt, India or Thailand. Each university sets its own countries and places.",
+   "deadline": "UWE: 2 May 2027, 23:59 GMT. Deadlines differ by university.",
+   "cycle": "2027",
+   "round": "open",
+   "url": "https://www.uwe.ac.uk/courses/funding/scholarships-and-bursaries/great-scholarships",
+   "quote": "Sunday 2 May 2027, at 23:59 GMT",
+   "indian_eligibility_quote": "be a citizen of Egypt, India or Thailand"
+  },
+  {
+   "name": "Rhodes Scholarship for India",
+   "provider": "Rhodes Trust",
+   "level": [
+    "PG",
+    "PhD"
+   ],
+   "amount": "Oxford course fees plus stipend (GBP 20,400 a year in 2025-26), visa fee and health surcharge",
+   "covers": "Study at Oxford",
+   "eligibility": "Indian applicants; see the India page for age and residence rules",
+   "deadline": "23 July 2026 (closed)",
+   "cycle": "2027 entry",
+   "round": "closed",
+   "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/applications/india/",
+   "quote": "Closing date: 23:59, Indian Standard Time, 23 July 2026",
+   "indian_eligibility_quote": "There are five Rhodes Scholarships available for India."
+  },
+  {
+   "name": "Gates Cambridge Scholarship",
+   "provider": "Gates Cambridge Trust",
+   "level": [
+    "PG",
+    "PhD"
+   ],
+   "amount": "Full cost of study at Cambridge; maintenance GBP 23,152 for 12 months (2026-27 rate)",
+   "covers": "Fees, maintenance, airfare, visa and health surcharge",
+   "eligibility": "Applicants from any country outside the UK",
+   "deadline": "8 December 2026 or 6 January 2027, depending on course",
+   "cycle": "2027/28",
+   "round": "open",
+   "url": "https://www.gatescambridge.org/programme/the-scholarship/",
+   "quote": "around 70 full-cost scholarships",
+   "indian_eligibility_quote": "applicants from countries outside the UK",
+   "deadline_source": "https://www.gatescambridge.org/apply/timeline/"
+  },
+  {
+   "name": "Global Futures Scholarship (undergraduate, South Asia)",
+   "provider": "University of Manchester",
+   "level": [
+    "UG"
+   ],
+   "amount": "GBP 36,000 (GBP 12,000 a year for 3 years)",
+   "covers": "Tuition fee discount",
+   "eligibility": "Offer holder domiciled in India, starting September 2027; merit based",
+   "deadline": "30 March 2027",
+   "cycle": "2027",
+   "round": "open",
+   "url": "https://www.manchester.ac.uk/study/international/country-specific-information/india/",
+   "quote": "You must submit an online scholarship application form by 30 March 2027",
+   "indian_eligibility_quote": "open to applicants domiciled in the following countries: Bangladesh, India"
+  },
+  {
+   "name": "Inlaks Shivdasani Scholarship",
+   "provider": "Inlaks Shivdasani Foundation",
+   "level": [
+    "PG",
+    "PhD"
+   ],
+   "amount": "Up to USD 120,000, depends on the course",
+   "covers": "Tuition, living costs, one-way travel, visa costs and health allowance",
+   "eligibility": "Degree from a recognised Indian university (or listed cases), age at most 30, admission offer needed, minimum marks apply. For UK, Europe and US.",
+   "deadline": "2026 round closed. 2027 dates are not announced.",
+   "cycle": "2026 (latest shown)",
+   "round": "closed",
+   "url": "https://inlaksfoundation.org/scholarships/",
+   "quote": "Applications closed for 2026",
+   "indian_eligibility_quote": "The applicant must hold a degree from a recognised university in India"
+  },
+  {
+   "name": "J N Tata Endowment Loan Scholarship",
+   "provider": "J N Tata Endowment (Tata Trusts)",
+   "level": [
+    "PG",
+    "PhD"
+   ],
+   "amount": "Up to ₹20 lakh, at 2% simple interest a year",
+   "covers": "A loan, not a grant. Selected scholars may also get a travel grant and gift award.",
+   "eligibility": "Indian citizen, not older than 45 on 30 June 2027, graduate of a recognised Indian university with at least 60%",
+   "deadline": "Applications open 4 January to 25 March 2027",
+   "cycle": "Fall 2027 to Spring 2028",
+   "round": "opens",
+   "url": "https://jntataendowment.org/faqs/",
+   "quote": "Applications for the Loan Scholarships will be open from 4th January",
+   "indian_eligibility_quote": "An Indian citizen and, ii) be not older than 45 years"
+  }
+ ],
+ "test_fees": [
+  {
+   "label": "IELTS Academic test fee in India (IDP centre, Mumbai)",
+   "value": "₹19,000",
+   "source": "https://ielts.org/test-centres/idp-education-india-mumbai",
+   "quote": "₹19,000.00"
+  },
+  {
+   "label": "TOEFL iBT registration fee in India",
+   "value": "₹15,729",
+   "source": "https://www.in.ets.org/toefl/test-takers/ibt/register/fees.html",
+   "quote": "TOEFL iBT Test Registration"
+  }
+ ]
+}

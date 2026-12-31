@@ -19,14 +19,15 @@
 //
 // THE RULE FOR EVERY NUMBER ON THESE PAGES:
 // Axelis's own prices come from public/llms.txt and /products, and are stated
-// plainly. Third-party amounts -- the German blocked account minimum, the MEA's
-// own fee, the IELTS test fee -- are NOT stated, because they are set by other
-// bodies, change without notice, and a stale number on a page that sells
-// transparency is worse than no number. Each page says who sets it and tells
-// the reader to check at source. That is also the honest answer.
+// plainly. Third-party amounts -- the blocked account minimum, the MEA's fee,
+// test fees -- appear ONLY as a `facts` row with the official source beside it
+// (rule changed 31 Dec 2026; before that they were left out altogether). Never
+// write one into `body` copy without its source row next to it.
 // ============================================================================
 
-export const ARTICLES = {
+import SOURCED from './sourcedAnswers.json';
+
+const BASE_ARTICLES = {
   'mea-apostille-cost': {
     title: 'What MEA apostille actually costs, per document',
     dek: 'Axelis charges ₹1,500 a document plus GST. Here is what that covers, what it does not, and the order the steps have to happen in.',
@@ -42,7 +43,16 @@ export const ARTICLES = {
         'Skipping or reordering those is the usual reason a file comes back. A degree certificate authenticated by the wrong state department has to start again.',
       ]},
       { h2: 'What is outside anyone’s control', body: [
-        'The MEA’s own charge and its turnaround are set by the ministry and change without notice. We do not publish a figure for them here, because a stale number on a page about transparent pricing would be worth less than nothing. Check the MEA at source, or ask us and we will tell you what it is on the day.',
+        'The ministry sets its own charge and its turnaround, and both can change. These were its published figures on 31 December 2026.',
+      ], facts: [
+        { label: 'MEA apostille fees', value: '₹50 per document', source: 'https://www.mea.gov.in/apostille-menu' },
+        { label: 'Collection agency', value: '₹84 per document, plus ₹3 per page scanned', source: 'https://www.mea.gov.in/apostille-menu' },
+        { label: 'Online through e-Sanad', value: '₹106 per document in total, if your board or university is linked to it', source: 'https://www.mea.gov.in/apostille-menu' },
+      ]},
+      { h2: 'Apostille attestation of a marriage certificate in India', body: [
+        'The route is the same as for a degree. The state authority where the certificate was issued pre-authenticates it, then an authorised agency submits it to the ministry. e-Sanad works only if the issuing office is linked to it.',
+      ], facts: [
+        { label: 'Documents covered', value: 'Birth, death and marriage certificates, affidavits, degrees, diplomas and school certificates', source: 'https://www.mea.gov.in/apostille-menu' },
       ]},
     ],
     faqs: [
@@ -63,7 +73,9 @@ export const ARTICLES = {
         'Coaching is online, which is why the price is the same whether you are in Bengaluru or a town with no test centre.',
       ]},
       { h2: 'The test fee is not ours', body: [
-        'The IELTS test fee is set by IDP and the British Council, not by Axelis, and it moves. We do not quote it here for the same reason we do not quote the MEA’s charge: a number that goes stale on a page about published pricing does real damage. Book the test at source and you will see the current fee.',
+        'IDP sets the IELTS test fee, not Axelis. You pay it to them directly.',
+      ], facts: [
+        { label: 'IELTS test fee, India', value: '₹20,900 from 1 January 2027', source: 'https://ieltsidpindia.com/information/test-fee' },
       ]},
       { h2: 'When coaching is not the answer', body: [
         'If you are already at the band your course asks for, coaching is money spent on a score you have. Sit a free practice test first and find out.',
@@ -114,8 +126,9 @@ export const ARTICLES = {
         'What you do lose is access to it while it sits there, plus the provider’s own charges.',
       ]},
       { h2: 'The amount is set by the German government', body: [
-        'The minimum is fixed by German authorities and is revised, usually annually. We deliberately do not print a figure here: a stale blocked-account number is the single most repeated error on Indian study-abroad sites, and this one exists to be accurate rather than to rank for a number we would forget to update.',
-        'Ask us and you will get the current figure, or check the German mission’s own page.',
+        'The minimum is fixed by German authorities and revised, usually once a year. Many sites quote the Opportunity Card amount by mistake; the student amount is lower.',
+      ], facts: [
+        { label: 'Student visa, as on 31 December 2026', value: '€11,904 for a year, released at up to €992 a month', source: 'https://india.diplo.de/in-en/service/2756350-2756350' },
       ]},
       { h2: 'Where Axelis fits', body: [
         'The Europe Public Charter is ₹19,999 plus a ₹1,80,000 success fee payable only once an offer is accepted. Blocked account, APS and uni-assist are handled inside it.',
@@ -125,10 +138,14 @@ export const ARTICLES = {
     faqs: [
       { q: 'Does Axelis take a cut of the blocked account?', a: 'No. It is your money, held by a provider you choose, and Axelis takes no margin on it.' },
       { q: 'Do I get the money back?', a: 'Yes, drawn down monthly once you are in Germany. It is a deposit, not a fee.' },
-      { q: 'How much is it?', a: 'Set by the German government and revised periodically. We will tell you the current figure rather than publish one that goes stale.' },
+      { q: 'How much is it?', a: '€11,904 for a student visa, as on 31 December 2026. German authorities revise it, usually once a year.' },
     ],
   },
 };
+
+// Sourced pages: every third-party figure carries the official page it was read
+// from and the date it was checked. Re-check them when `updatedOn` is a quarter old.
+export const ARTICLES = { ...BASE_ARTICLES, ...SOURCED };
 
 export const ARTICLE_SLUGS = Object.keys(ARTICLES);
 export const getArticle = (slug) => ARTICLES[slug] || null;

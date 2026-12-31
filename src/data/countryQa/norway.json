@@ -1,0 +1,167 @@
+{
+ "country": "norway",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "Two years (120 ECTS)",
+   "source": "https://studyinnorway.no/norways-education-system",
+   "quote": "A master’s degree is equivalent to 120 ECTS credits"
+  },
+  "tuition": [
+   {
+    "label": "NTNU 2027-28, main price categories",
+    "value": "NOK 182,500 or NOK 212,850 a year (some programmes differ)",
+    "source": "https://www.ntnu.edu/studies/tuition-fee",
+    "quote": "Tuition fee per academic year (60 ECTS): NOK 182 500"
+   },
+   {
+    "label": "University of Bergen 2027-28, examples",
+    "value": "NOK 204,000 (humanities examples) or NOK 234,000 (science examples) a year",
+    "source": "https://www.uib.no/en/studies/admission-and-application/tuition-fee-for-international-students",
+    "quote": "Digital Culture : 204 000 NOK per year"
+   }
+  ],
+  "entry": {
+   "value": "A relevant bachelor's degree, usually with at least a C average. Whether an Indian 3-year degree is enough depends on the university. University of Oslo's summer school table asks Indians for 4 years, or 3 years plus a 1-year master's.",
+   "source": "https://www.ntnu.edu/studies/imp/how_to_apply",
+   "quote": "applicants must have a relevant bachelor’s degree with a grade point average"
+  },
+  "language": {
+   "value": "University of Oslo: IELTS Academic 6.5 with 6.5 in each part, or PTE 74 (65 each) or an accepted TOEFL score.",
+   "source": "https://www.uio.no/english/studies/admission/master/english-proficiency-master.html",
+   "quote": "Minimum overall band score of 6.5 with at least 6.5 in each component"
+  },
+  "english_taught": {
+   "value": "Yes, many master's are taught in English. Bachelor's programmes are mostly in Norwegian.",
+   "source": "https://www.uio.no/english/studies/admission/master/english-proficiency-master.html",
+   "quote": "English proficiency requirement for master's programmes taught in English"
+  },
+  "mba": null
+ },
+ "after_12th": {
+  "entry": {
+   "value": "Class 12 alone is not enough. CBSE, ISC or NIOS Class 12 holders also need 1 year of university study. English proof is required.",
+   "source": "https://hkdir.no/en/foreign-education/lists-and-databases/higher-education-entrance-qualification-gsu",
+   "quote": "All India Senior School Certificate (Standard 12) issued by CBSE + 1 year"
+  },
+  "tuition": [
+   {
+    "label": "Bachelor's fees",
+    "value": "Non-EU students normally pay; the amount varies by university and programme",
+    "source": "https://studyinnorway.no/cost-and-requirements",
+    "quote": "must normally pay tuition fees when studying in Norway"
+   }
+  ],
+  "language": {
+   "value": "Most bachelor's programmes are taught in Norwegian (all but a few at University of Oslo), so Norwegian proficiency is needed before admission.",
+   "source": "https://www.uio.no/english/studies/admission/",
+   "quote": "All our other bachelor’s programmes are taught in Norwegian"
+  }
+ },
+ "free": {
+  "answer": "No. Indian students normally pay tuition at Norwegian public universities; only EU/EEA and Swiss students are exempt, while PhD candidates and some exchange or scheme students usually do not pay.",
+  "source": "https://studyinnorway.no/cost-and-requirements",
+  "quote": "must normally pay tuition fees when studying in Norway"
+ },
+ "without_ielts": {
+  "answer": "Yes, with another test. University of Oslo also accepts PTE Academic or TOEFL. Its exemptions depend on country and degree, and India is not listed.",
+  "source": "https://www.uio.no/english/studies/admission/master/english-proficiency-master.html",
+  "quote": "unless you are exempt according to the list of exemptions"
+ },
+ "medicine": {
+  "answer": "Not in English. University of Oslo's six-year medicine programme is taught almost entirely in Norwegian and needs Norwegian before admission.",
+  "source": "https://www.med.uio.no/english/studies/programmes/medicine/",
+  "quote": "the professional programme in Medicine is taught almost entirely in Norwegian"
+ },
+ "nursing": null,
+ "accommodation": {
+  "label": "Monthly student rent, Oslo",
+  "value": "NOK 4,000 to 8,000 a month",
+  "source": "https://www.uio.no/english/studies/international-students/before-arrival/housing/masters-degree-student.html",
+  "quote": "Somewhere between NOK 4000 and NOK 8000 in rent on a monthly basis."
+ },
+ "spouse": {
+  "value": "Yes, spouse or cohabitant and children can usually apply. UDI says it cannot currently process family applications at the same time as yours.",
+  "source": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/",
+  "quote": "Your spouse or cohabitant and children can usually apply to come"
+ },
+ "visa": {
+  "name": "Study permit (UDI)",
+  "application_fee": {
+   "value": "NOK 5,400 for applicants over 18, NOK 2,700 under 18",
+   "source": "https://www.udi.no/en/word-definitions/fees/",
+   "quote": "Study permit for applicants over the age of 18 (also renewals)"
+  },
+  "funds": [
+   {
+    "label": "Living costs, university studies",
+    "value": "NOK 15,488 a month, NOK 170,368 a year. Money must be in a Norwegian bank account or the institution's deposit account (loans and grants also count). Tuition is extra.",
+    "source": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/",
+    "quote": "NOK 15 488 per month, or NOK 170 368 per year"
+   }
+  ],
+  "processing_time": null,
+  "age_limit": null,
+  "success_rate": null,
+  "work_while_studying": {
+   "value": "Up to 20 hours a week during studies and full time in holidays",
+   "source": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/",
+   "quote": "work part-time for up to 20 hours per week"
+  },
+  "post_study": {
+   "value": "Job seeker permit for up to one year after finishing studies in Norway. Own funds of NOK 28,448 a month (NOK 341,373 a year) listed.",
+   "source": "https://www.udi.no/en/want-to-apply/work-immigration/job-seekers/",
+   "quote": "You can be granted a residence permit for a maximum of one year."
+  },
+  "language_test": null,
+  "documents": [
+   {
+    "item": "Admission to an approved university or college",
+    "source": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/"
+   },
+   {
+    "item": "Proof of funds for living costs",
+    "source": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/"
+   },
+   {
+    "item": "Proof of tuition payment or funds to cover it",
+    "source": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/"
+   },
+   {
+    "item": "Somewhere to live",
+    "source": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/"
+   }
+  ],
+  "steps": [
+   "Get admission to an accredited institution",
+   "Put living costs in a Norwegian or institution deposit account",
+   "Arrange housing",
+   "Apply to UDI online and pay the fee",
+   "Hand in documents at VFS, the embassy or police"
+  ],
+  "apply_where": {
+   "value": "Apply to UDI, then hand in documents at a VFS application centre, embassy or police.",
+   "source": "https://www.udi.no/en/answer-pages/answers-study-permits/",
+   "quote": "ask the police, VFS Application Centre or the embassy"
+  },
+  "common_refusal_reasons": null
+ },
+ "scholarships": [
+  {
+   "name": "University of Oslo International Summer School scholarship (six-week summer courses, not a degree)",
+   "provider": "University of Oslo",
+   "level": [
+    "PG"
+   ],
+   "amount": "Basic Fee: tuition and participation fee. Accommodation version adds shared room and meals. Travel may be covered for applicants from Asia.",
+   "covers": "Short course only",
+   "eligibility": "Master's level applicants outside EU/EEA. Bachelor's course applicants are not eligible.",
+   "deadline": "25 January 2027",
+   "cycle": "Summer 2027",
+   "round": "open",
+   "url": "https://www.uio.no/english/studies/summerschool/admission/scholarships/",
+   "quote": "The application deadline for ISS scholarships is January 25, 2027.",
+   "indian_eligibility_quote": "Regions include Africa, Asia, Latin America"
+  }
+ ]
+}

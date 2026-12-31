@@ -1,0 +1,125 @@
+{
+ "country": "austria",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "At least four semesters (2 years), 90 to 120 ECTS typically.",
+   "source": "https://studyinaustria.at/fileadmin/Dokumente/studyinaustria.at/Informationsmaterial/Study_Guide_2025.pdf",
+   "quote": "master’s programmes, which last at least four semesters"
+  },
+  "tuition": [
+   {
+    "label": "Public universities, third-country students with a student residence permit",
+    "value": "EUR 726.72 per semester plus EUR 26.20 student union fee",
+    "source": "https://studyinaustria.at/en/tuition",
+    "quote": "a fee of €726.72 per semester is generally required"
+   }
+  ],
+  "entry": {
+   "value": "University of Vienna: an Indian Bachelor of at least 3 years full-time is processed for master admission if the university is in the required ENIC NARIC section and marks are at least 60% (80% for some state universities). A competence check is compulsory. Each application is reviewed individually.",
+   "source": "https://studieren.univie.ac.at/en/applying-for-a-programme/international-students/country-specific-requirements-for-admission/competence-check-at-vfs-education-services",
+   "quote": "stipulated duration of at least three years (full-time)"
+  },
+  "language": {
+   "value": "University of Vienna English-taught programmes list B2 options such as IELTS 6.5 or TOEFL iBT 94. German-taught courses need German.",
+   "source": "https://studieren.univie.ac.at/en/applying-for-a-programme/language-proficiency/english-language-proficiency",
+   "quote": "Overall Band Score: 6.5 points"
+  },
+  "english_taught": {
+   "value": "Yes, some. About 100 degree programmes at universities of applied sciences are fully in English.",
+   "source": "https://studyinaustria.at/fileadmin/Dokumente/studyinaustria.at/Informationsmaterial/Study_Guide_2025.pdf",
+   "quote": "About 100 degree"
+  },
+  "mba": null
+ },
+ "after_12th": {
+  "entry": {
+   "value": "University of Vienna: an Indian 12th certificate with at least 70% can be processed. A competence check is compulsory and each case is reviewed.",
+   "source": "https://studieren.univie.ac.at/en/applying-for-a-programme/international-students/country-specific-requirements-for-admission/competence-check-at-vfs-education-services",
+   "quote": "from India and you have achieved at least 70 %"
+  },
+  "tuition": [
+   {
+    "label": "Public universities, third-country students",
+    "value": "EUR 726.72 per semester plus union fee",
+    "source": "https://studyinaustria.at/en/tuition",
+    "quote": "a fee of €726.72 per semester is generally required"
+   }
+  ],
+  "language": {
+   "value": "German is needed for German-taught bachelors; the University of Vienna requires an online German placement test.",
+   "source": "https://studieren.univie.ac.at/en/applying-for-a-programme/international-students/country-specific-requirements-for-admission/competence-check-at-vfs-education-services",
+   "quote": "German-language courses, you must also take the online language placement test"
+  }
+ },
+ "free": {
+  "answer": "No. Indians on a student residence permit generally pay EUR 726.72 per semester at public universities, plus a small union fee.",
+  "source": "https://studyinaustria.at/en/tuition",
+  "quote": "For all other students from third countries"
+ },
+ "without_ielts": {
+  "answer": "Other English tests are accepted. The University of Vienna lists TOEFL iBT and Cambridge certificates as alternatives to IELTS; German-taught courses need German instead.",
+  "source": "https://studieren.univie.ac.at/en/applying-for-a-programme/language-proficiency/english-language-proficiency",
+  "quote": "TOEFL: IBT (internet-based): 94 points or higher"
+ },
+ "medicine": {
+  "answer": "Not in English: admission and continuation need German at C1 and the MedAT test. Non-EU applicants can get at most 5% of human medicine places. Course length was not confirmed.",
+  "source": "https://www.medizinstudieren.at/allgemeine-informationen/information-in-english/",
+  "quote": "require German language skills at level C1"
+ },
+ "nursing": {
+  "value": "Nursing bachelor programmes are taught in German; FH JOANNEUM expects at least level B2.",
+  "source": "https://www.fh-joanneum.at/gesundheits-und-krankenpflege/bachelor/en/admissions/application-requirements/",
+  "quote": "at least Level B2"
+ },
+ "accommodation": {
+  "label": "OeAD estimate, place in a student hall, monthly",
+  "value": "EUR 450 to 700",
+  "source": "https://studyinaustria.at/en/living-costs",
+  "quote": "Accommodation approx. 450-700 euros"
+ },
+ "spouse": {
+  "value": "Yes. Spouses and civil partners of students can apply for a Family Community permit. The spouse must be at least 21, and funds are needed (EUR 2,064.12 a month for a couple in 2026).",
+  "source": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme",
+  "quote": "Family members of students holding a “Residence Permit, Student” can apply"
+ },
+ "visa": {
+  "age_limit": null,
+  "success_rate": null
+ },
+ "scholarships": [
+  {
+   "name": "Ernst Mach Grant for studying at an Austrian University of Applied Sciences (FH)",
+   "provider": "OeAD, Austrian government",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": null,
+   "covers": "Exchange stay of 4 to 10 months, not a full degree",
+   "eligibility": "Students at non-European universities, age up to 35; bachelor students need 4 completed semesters; accepted as exchange students",
+   "deadline": "1 February 2027, 23:59 CET",
+   "cycle": "2027/28",
+   "round": "open",
+   "url": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant",
+   "quote": "from October to February 1st of the following year",
+   "indian_eligibility_quote": "students from non-European universities"
+  },
+  {
+   "name": "Ernst Mach Grant, worldwide",
+   "provider": "OeAD, Austrian government",
+   "level": [
+    "PhD"
+   ],
+   "amount": null,
+   "covers": "Research stay of 1 to 9 months",
+   "eligibility": "Young researchers from all countries except Austria, up to age 35",
+   "deadline": "1 December 2026",
+   "cycle": "2027/28",
+   "round": "closed",
+   "url": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant",
+   "quote": "from September to December 1st",
+   "indian_eligibility_quote": "young researchers from all disciplines and countries (except Austria)"
+  }
+ ]
+}

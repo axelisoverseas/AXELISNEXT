@@ -1,0 +1,212 @@
+{
+ "country": "malaysia",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "Coursework masters at public universities take about 1 to 2.5 years. Example: UM MBA is 3 semesters full time.",
+   "source": "https://study.um.edu.my/master-of-business-administration-coursework",
+   "quote": "Full-Time Duration: 3 Semesters (Coursework)"
+  },
+  "tuition": [
+   {
+    "label": "Universiti Malaya, Master of Artificial Intelligence, international, whole programme",
+    "value": "RM 48,100",
+    "source": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure,%20PG,%20International%20-%20Updated%2022%20Oct%202025.pdf",
+    "quote": "Master of Artificial Intelligence 48,100.00"
+   },
+   {
+    "label": "Universiti Malaya, MSc Statistics, international, whole programme",
+    "value": "RM 27,000",
+    "source": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure,%20PG,%20International%20-%20Updated%2022%20Oct%202025.pdf",
+    "quote": "Master of Science in Statistics 27,000.00"
+   }
+  ],
+  "entry": {
+   "value": "A bachelor's degree. Example: UM MBA asks for CGPA 3.00 or more, with other routes for work experience. No official statement on 3-year Indian degrees was found.",
+   "source": "https://study.um.edu.my/master-of-business-administration-coursework",
+   "quote": "Possess a Bachelor's Degree with a CGPA of not less than 3.00"
+  },
+  "language": {
+   "value": "UM MBA: IELTS Academic 6.0, TOEFL iBT 60, PTE 59 or MUET Band 4.",
+   "source": "https://study.um.edu.my/master-of-business-administration-coursework",
+   "quote": "International English Language Testing System (IELTS) Academic: Band 6.0"
+  },
+  "english_taught": {
+   "value": "Yes. Most university courses are conducted in English.",
+   "source": "https://visa.educationmalaysia.gov.my/guidelines/required-documents",
+   "quote": "Most courses in universities in Malaysia are conducted in English"
+  },
+  "mba": {
+   "value": "Universiti Malaya MBA (coursework, full time, 3 semesters): RM 79,100 for international students.",
+   "source": "https://study.um.edu.my/doc/tution-fee/Fee%20Structure,%20PG,%20International%20-%20Updated%2022%20Oct%202025.pdf",
+   "quote": "Master of Business Administration 79,100.00"
+  }
+ },
+ "after_12th": {
+  "entry": {
+   "value": "UM needs at least 12 years of study and a listed qualification. USM asks Indian Standard XII (CBSE/ISC) applicants for an average of 70% in three subjects. Many students take a 1-year foundation.",
+   "source": "https://admission.usm.my/images/00uginternational/download_2025/PROSPECTUS_FOR_FIRST_DEGREE_2025-2026.pdf",
+   "quote": "Average of 70% in 3 subjects"
+  },
+  "tuition": [
+   {
+    "label": "UM Foundation (Life or Physical Sciences), 1 year",
+    "value": "RM 35,000",
+    "source": "https://study.um.edu.my/doc/booklets/International%20Booklet%20-%20Updated%2015%20Dec%202025.pdf",
+    "quote": "Foundation in Life Sciences 35,000.00 CW 1 year"
+   },
+   {
+    "label": "UM Bachelor of Engineering, whole 4-year programme",
+    "value": "RM 132,100",
+    "source": "https://study.um.edu.my/doc/booklets/International%20Booklet%20-%20Updated%2015%20Dec%202025.pdf",
+    "quote": "Bachelor of Civil Engineering 132,100.00 CW 4 years"
+   },
+   {
+    "label": "UM Bachelor of Computer Science, whole 3.5-year programme",
+    "value": "RM 89,200",
+    "source": "https://study.um.edu.my/doc/booklets/International%20Booklet%20-%20Updated%2015%20Dec%202025.pdf",
+    "quote": "89,200.00 CW 3.5 years"
+   }
+  ],
+  "language": {
+   "value": "UM undergraduate entry accepts IELTS Academic 5.0 or above, TOEFL, MUET Band 3 or PTE 41 and above. Courses may set higher scores.",
+   "source": "https://aasd.um.edu.my/faq-ug-international-admission",
+   "quote": "Band of 5.0 and above in IELTS (Academic)"
+  }
+ },
+ "free": {
+  "answer": "No. Public universities charge international students fees. For example, UM engineering is RM 132,100 for 4 years.",
+  "source": "https://study.um.edu.my/doc/booklets/International%20Booklet%20-%20Updated%2015%20Dec%202025.pdf",
+  "quote": "Bachelor of Civil Engineering 132,100.00 CW 4 years"
+ },
+ "without_ielts": {
+  "answer": "IELTS is not compulsory. The student pass also accepts TOEFL iBT, PTE Academic, MUET, Cambridge English or an ELS level certificate.",
+  "source": "https://visa.educationmalaysia.gov.my/guidelines/required-documents",
+  "quote": "PTE Academic/ PTE Academic (Online)(Pearson Test of English)"
+ },
+ "medicine": {
+  "answer": "Yes. UM MBBS is 5 years and costs RM 673,200 for the whole course for international students. USM asks Indians for Standard XII marks, a NEET pass and an NMC eligibility route for medicine.",
+  "source": "https://study.um.edu.my/doc/booklets/International%20Booklet%20-%20Updated%2015%20Dec%202025.pdf",
+  "quote": "Bachelor of Medicine & Bachelor of Surgery 673,200.00"
+ },
+ "nursing": {
+  "value": "UM Bachelor of Nursing Science: RM 149,200 for 4 years (international).",
+  "source": "https://study.um.edu.my/doc/booklets/International%20Booklet%20-%20Updated%2015%20Dec%202025.pdf",
+  "quote": "Bachelor of Nursing Science 149,200.00 CW 4 years"
+ },
+ "accommodation": {
+  "label": "UM international students: campus room, or off-campus rent, per month",
+  "value": "On campus RM 450 (shared) to RM 900 (single) a month. Off-campus RM 800 to 2,200 a month on average.",
+  "source": "https://study.um.edu.my/doc/booklets/International%20Booklet%20-%20Updated%2015%20Dec%202025.pdf",
+  "quote": "Off-Campus Accommodation MYR 800"
+ },
+ "spouse": {
+  "value": "Yes, only for Master's and PhD students on a Student Pass. Spouse and children can come as dependants, but they are not allowed to work.",
+  "source": "https://www.imi.gov.my/index.php/en/main-services/pass/student-pass/",
+  "quote": "Only Student Pass holders at Master’s or PhD level are permitted"
+ },
+ "visa": {
+  "name": "Student Pass (applied through EMGS), with Visa Approval Letter (VAL)",
+  "application_fee": {
+   "value": "EMGS new student processing fee: RM 800 for courses up to 6 months, RM 1,600 for over 6 to 12 months, plus 8% service tax. Also eVAL RM 150, iKad RM 50, pass sticker RM 60 and a visa fee by nationality (RM 20 for most).",
+   "source": "https://visa.educationmalaysia.gov.my/media/cms_upload/Schedule_fees_-_v1.8_2_.pdf",
+   "quote": "New Student Processing Fee 800 1600"
+  },
+  "funds": [
+   {
+    "label": "Proof of financial capability",
+    "value": "Latest 3 months of bank statements, or a scholarship or embassy sponsorship letter. No minimum amount is stated.",
+    "source": "https://www.imi.gov.my/index.php/en/main-services/pass/student-pass/",
+    "quote": "latest 3-month bank statements, scholarship/embassy sponsorship letters"
+   }
+  ],
+  "processing_time": {
+   "value": "EMGS aims to process within 14 working days for a complete application. It does not guarantee this.",
+   "source": "https://visa.educationmalaysia.gov.my/track-my-application-terms-and-conditions",
+   "quote": "every effort to process student pass applications within 14 working"
+  },
+  "age_limit": null,
+  "success_rate": null,
+  "work_while_studying": {
+   "value": "Up to 20 hours a week, only at approved places such as restaurants and petrol stations, and with Immigration approval. Not for language or training centres.",
+   "source": "https://www.imi.gov.my/index.php/en/main-services/pass/student-pass/",
+   "quote": "limited to 20 hours per week, only at approved locations"
+  },
+  "post_study": {
+   "value": "Graduate Pass: stay 12 months after graduating and work in permitted sectors without an employer sponsor. Indian nationals are on the eligible list (see https://www.imi.gov.my/index.php/en/contact-us/frequently-ask-question/faq-graduate-social-visit-pass/).",
+   "source": "https://visa.educationmalaysia.gov.my/graduate-pass",
+   "quote": "enables international students to stay in Malaysia for a year after graduation"
+  },
+  "language_test": {
+   "value": "Yes. An English test certificate is uploaded with the VAL application. Missing it can delay the application or shorten the pass.",
+   "source": "https://visa.educationmalaysia.gov.my/guidelines/required-documents",
+   "quote": "you must demonstrate that you have an acceptable level of English language proficiency"
+  },
+  "documents": [
+   {
+    "item": "Passport-size photo, white background (document page says 35mm x 45mm; photo guideline page says 35mm x 50mm)",
+    "source": "https://visa.educationmalaysia.gov.my/guidelines/required-documents"
+   },
+   {
+    "item": "Passport data page and visa/stamp pages; validity at least 18 months",
+    "source": "https://visa.educationmalaysia.gov.my/guidelines/required-documents"
+   },
+   {
+    "item": "Offer letter",
+    "source": "https://visa.educationmalaysia.gov.my/guidelines/required-documents"
+   },
+   {
+    "item": "Health Declaration Form",
+    "source": "https://visa.educationmalaysia.gov.my/guidelines/required-documents"
+   },
+   {
+    "item": "All academic certificates and transcripts",
+    "source": "https://visa.educationmalaysia.gov.my/guidelines/required-documents"
+   },
+   {
+    "item": "English proficiency certificate",
+    "source": "https://visa.educationmalaysia.gov.my/guidelines/required-documents"
+   },
+   {
+    "item": "Yellow fever certificate if coming from a risk country",
+    "source": "https://visa.educationmalaysia.gov.my/guidelines/required-documents"
+   },
+   {
+    "item": "Personal bond (arranged through the institution)",
+    "source": "https://visa.educationmalaysia.gov.my/guidelines/required-documents"
+   }
+  ],
+  "steps": [
+   "Get an offer letter from a Malaysian institution",
+   "The institution or you apply to EMGS with documents and fees",
+   "Immigration issues the Visa Approval Letter",
+   "Apply for the entry visa if required and travel",
+   "Do the health screening within 7 working days and get the pass endorsed"
+  ],
+  "apply_where": {
+   "value": "Online through Education Malaysia Global Services (EMGS), usually via the institution.",
+   "source": "https://visa.educationmalaysia.gov.my/guidelines/required-documents",
+   "quote": "your institution may request these documents from you"
+  },
+  "common_refusal_reasons": null
+ },
+ "scholarships": [
+  {
+   "name": "Malaysia International Scholarship (MIS)",
+   "provider": "Ministry of Higher Education Malaysia",
+   "level": [
+    "PG",
+    "PhD"
+   ],
+   "amount": "Tuition fees plus RM 1,500 a month living allowance",
+   "covers": "Tuition for the sponsorship period and a monthly allowance.",
+   "eligibility": "Master's: up to 40 years old, CGPA 3.00 or second class upper. PhD: up to 45. IELTS 6.0, TOEFL 550 or English-medium degree. Full-time study.",
+   "deadline": "2026/2027 application closed. 2027 round not yet announced",
+   "cycle": "2026/2027",
+   "round": "closed",
+   "url": "https://biasiswa.mohe.gov.my/INTER/doc/MIS/Guidelines%20MIS%202026.pdf",
+   "quote": "Monthly living allowance of RM 1,500.00 per month",
+   "indian_eligibility_quote": "Atlantic, India and the Pacific"
+  }
+ ]
+}

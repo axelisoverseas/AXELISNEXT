@@ -6,6 +6,7 @@ import { OFFICE_SLUGS } from '../data/offices';
 import { CITY_SLUGS } from '../data/cityPages';
 import { ARTICLE_SLUGS } from '../data/answers';
 import { HINDI_SLUGS } from '../data/hindiAnswers';
+import SOURCED from '../data/sourcedAnswers.json';
 import { VISA_SLUGS, SCHOLARSHIP_SLUGS } from '../data/countryLanding';
 import { SITE_URL } from '@/lib/seo';
 
@@ -64,6 +65,8 @@ const CORE = [
 // ONE shared data file (country-details.json feeds all 11 guides), so a file
 // date would falsely bump every sibling on a single edit. To give these real
 // dates, add a per-item `updatedOn` field to the data objects and read it here.
+const SOURCED_SLUGS = new Set((Array.isArray(SOURCED) ? SOURCED : Object.values(SOURCED)).map((a) => a.slug));
+
 const entry = (path, changeFrequency, priority, updatedOn) => ({
   url: `${SITE_URL}${path}`,
   changeFrequency,
@@ -75,11 +78,11 @@ export default function sitemap() {
   return [
     ...CORE.map(([path, freq, priority, updatedOn]) => entry(path, freq, priority, updatedOn)),
     ...programs.map((p) => entry(`/certifications/${p.slug}`, 'weekly', 0.85)),
-    ...GUIDE_SLUGS.map((slug) => entry(`/guide/${slug}`, 'monthly', 0.8)),
-    entry('/student-visa', 'monthly', 0.9, '2026-12-19'),
+    ...GUIDE_SLUGS.map((slug) => entry(`/guide/${slug}`, 'monthly', 0.8, '2026-12-31')),
+    entry('/student-visa', 'monthly', 0.9, '2026-12-31'),
     entry('/rishabh-agrawal', 'monthly', 0.7, '2026-12-19'),
-    ...VISA_SLUGS.map((c) => entry(`/student-visa/${c}`, 'monthly', 0.85, '2026-12-19')),
-    ...SCHOLARSHIP_SLUGS.map((c) => entry(`/scholarships/${c}`, 'monthly', 0.85, '2026-12-19')),
+    ...VISA_SLUGS.map((c) => entry(`/student-visa/${c}`, 'monthly', 0.85, '2026-12-31')),
+    ...SCHOLARSHIP_SLUGS.map((c) => entry(`/scholarships/${c}`, 'monthly', 0.85, '2026-12-31')),
     // The cost index: original priced data, so it carries the date it was
     // priced rather than inheriting a build date.
     entry('/cost-index', 'monthly', 0.9, '2026-07-20'),
@@ -94,8 +97,8 @@ export default function sitemap() {
     entry('/study-abroad', 'weekly', 0.8, '2026-10-03'),
     ...CITY_SLUGS.map((slug) => entry(`/study-abroad/${slug}`, 'monthly', 0.7, '2026-10-03')),
     // Answer pages: measured demand meeting a published Axelis number.
-    entry('/answers', 'weekly', 0.85, '2026-10-03'),
-    ...ARTICLE_SLUGS.map((slug) => entry(`/answers/${slug}`, 'monthly', 0.8, '2026-10-03')),
+    entry('/answers', 'weekly', 0.85, '2026-12-31'),
+    ...ARTICLE_SLUGS.map((slug) => entry(`/answers/${slug}`, 'monthly', 0.8, SOURCED_SLUGS.has(slug) ? '2026-12-31' : '2026-10-03')),
     // Hindi. Nothing on the site was in Hindi before, and the measurement says
     // it is the biggest unworked opening.
     ...HINDI_SLUGS.map((slug) => entry(`/hi/${slug}`, 'monthly', 0.8, '2026-10-03')),

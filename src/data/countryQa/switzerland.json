@@ -1,0 +1,217 @@
+{
+ "country": "switzerland",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "Usually 3 to 4 semesters at ETH Zurich",
+   "source": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+   "quote": "regular duration of the Master’s programme (three or four semesters)"
+  },
+  "tuition": [
+   {
+    "label": "ETH Zurich, students who got their entry qualification abroad",
+    "value": "CHF 2,190 a semester",
+    "source": "https://ethz.ch/students/en/studies/financial/tuition-fees.html",
+    "quote": "Threefold tuition fee: CHF 2190 / semester"
+   }
+  ],
+  "entry": {
+   "value": "A bachelor's degree. A bachelor's from a university of applied sciences has extra rules, and admission is selective. If yours is a 3-year degree, ask the university before you apply.",
+   "source": "https://ethz.ch/content/dam/ethz/common/docs/weisungssammlung/files-en/admission-master.pdf",
+   "quote": "Holders of a Bachelor’s degree from a university of applied sciences"
+  },
+  "language": {
+   "value": "ETH asks for proof of English (IELTS, TOEFL or C1 Advanced) or an exemption",
+   "source": "https://ethz.ch/en/studies/master/application/language-requirements.html",
+   "quote": "English language certificates TOEFL, IELTS and C1 Advanced (CAE)"
+  },
+  "english_taught": {
+   "value": "Most ETH Zurich master's programmes are taught in English; some need German.",
+   "source": "https://ethz.ch/en/studies/master/application/language-requirements.html",
+   "quote": "Most Master’s degree programmes at ETH Zurich are taught in English"
+  },
+  "mba": null
+ },
+ "after_12th": {
+  "entry": {
+   "value": "Class 12 alone is often not enough. ETH and EPFL need an entrance exam (ETH's is reduced if you also have admission from a recognised Indian university). Basel, Bern, Geneva, Zurich and others ask Indians for a university degree of at least 3 years.",
+   "source": "https://www.swissuniversities.ch/en/topics/studying/admission-to-universities/countries-1",
+   "quote": "EPFL Upper secondary school-leaving certificate + Entrance Examination"
+  },
+  "tuition": [
+   {
+    "label": "ETH Zurich bachelor's, foreign school certificate",
+    "value": "CHF 2,190 a semester",
+    "source": "https://ethz.ch/students/en/studies/financial/tuition-fees.html",
+    "quote": "Threefold tuition fee: CHF 2190 / semester"
+   }
+  ],
+  "language": null
+ },
+ "free": {
+  "answer": "No. ETH Zurich charges students with a foreign entry qualification CHF 2,190 a semester, and living costs are high.",
+  "source": "https://ethz.ch/students/en/studies/financial/tuition-fees.html",
+  "quote": "Threefold tuition fee: CHF 2190 / semester"
+ },
+ "without_ielts": {
+  "answer": "Partly. ETH master's applicants are exempt if their bachelor's was completely taught in English and the university confirms it. But the India visa checklist asks for an English certificate such as TOEFL or IELTS.",
+  "source": "https://www.vfsglobal.com/one-pager/switzerland/india/english/pdf/D-Checklist_Student_more_than_90_days-EN.pdf",
+  "quote": "English language certificate such as TOEFL or IELTS is mandatory."
+ },
+ "medicine": {
+  "answer": "Mostly not. At Swiss universities such as Basel, foreigners can study medicine only in set groups, for example holders of a Swiss settlement permit or certain EU workers. A new student from India normally does not qualify.",
+  "source": "https://www.unibas.ch/en/Studies/Before-My-Studies/Application-Admission/Admission/Special-provisions-governing-the-access-of-non-Swiss-applicants-to-study-medicine-or-dental-medicine.html",
+  "quote": "foreign nationals who hold a Swiss or Principality of Liechtenstein settlement permit"
+ },
+ "nursing": null,
+ "accommodation": {
+  "label": "Rent for a room in the canton of Zurich (2024 average)",
+  "value": "About CHF 11,300 a year (about CHF 940 a month)",
+  "source": "https://ethz.ch/content/dam/ethz/main/education/finanzielles/files-en/cost-of-living.pdf",
+  "quote": "Rent (room including heating, etc; canton of Zurich, average 2024)"
+ },
+ "spouse": {
+  "value": "Possible but not a right. A B permit does not necessarily give family reunification; the authorities may grant it. Housing and money conditions apply.",
+  "source": "https://www.ch.ch/en/foreign-nationals-in-switzerland/living-in-switzerland/family-reunification/",
+  "quote": "the B permit does not necessarily give you the right to family reunification"
+ },
+ "visa": {
+  "name": "National D visa for study, then a cantonal residence permit",
+  "application_fee": {
+   "value": "About CHF 50 to 100 at the embassy (ETH guidance); not refunded if refused. The canton charges more (Zurich CHF 95, plus CHF 182 on registration).",
+   "source": "https://ethz.ch/en/studies/international/after-admission/immigration/visa.html",
+   "quote": "a fee of approx. CHF 50 - 100 has to be paid"
+  },
+  "funds": [
+   {
+    "label": "Money in your own account (Zurich)",
+    "value": "CHF 21,000",
+    "source": "https://ethz.ch/en/studies/international/after-admission/immigration/visa.html",
+    "quote": "Zurich: CHF 21'000"
+   },
+   {
+    "label": "Money in your own account (Basel)",
+    "value": "CHF 24,000",
+    "source": "https://ethz.ch/en/studies/international/after-admission/immigration/visa.html",
+    "quote": "Basel: CHF 24'000"
+   }
+  ],
+  "processing_time": {
+   "value": "Apply at least 3 months before travel. The canton decides, and it can take more than 6 weeks.",
+   "source": "https://ethz.ch/en/studies/international/after-admission/immigration/visa.html",
+   "quote": "at least 3 months before you plan"
+  },
+  "age_limit": null,
+  "success_rate": null,
+  "work_while_studying": {
+   "value": "Non-EU students can work up to 15 hours a week in term (full time in breaks), normally only after 6 months in Switzerland and with a work permit filed by the employer.",
+   "source": "https://ethz.ch/en/studies/international/after-arrival/employment/non-eu.html",
+   "quote": "paid part-time job of up to 15 hours per week"
+  },
+  "post_study": {
+   "value": "A 6 month residence permit to look for a job that fits your qualification. Up to 15 hours of work a week during it.",
+   "source": "https://www.epfl.ch/education/studies/en/epfl-studies/immigration-en/law-foreigners/",
+   "quote": "residency permit for six months in order to look for a job"
+  },
+  "language_test": {
+   "value": "The India checklist says an English certificate such as TOEFL or IELTS is mandatory.",
+   "source": "https://www.vfsglobal.com/one-pager/switzerland/india/english/pdf/D-Checklist_Student_more_than_90_days-EN.pdf",
+   "quote": "English language certificate such as TOEFL or IELTS is mandatory."
+  },
+  "documents": [
+   {
+    "item": "3 application forms, passport and 4 photos",
+    "source": "https://www.vfsglobal.com/one-pager/switzerland/india/english/pdf/D-Checklist_Student_more_than_90_days-EN.pdf"
+   },
+   {
+    "item": "Signed personal cover letter and CV",
+    "source": "https://www.vfsglobal.com/one-pager/switzerland/india/english/pdf/D-Checklist_Student_more_than_90_days-EN.pdf"
+   },
+   {
+    "item": "Admission letter and proof of school fee payment if applicable",
+    "source": "https://www.vfsglobal.com/one-pager/switzerland/india/english/pdf/D-Checklist_Student_more_than_90_days-EN.pdf"
+   },
+   {
+    "item": "Academic degrees",
+    "source": "https://www.vfsglobal.com/one-pager/switzerland/india/english/pdf/D-Checklist_Student_more_than_90_days-EN.pdf"
+   },
+   {
+    "item": "English certificate (TOEFL or IELTS)",
+    "source": "https://www.vfsglobal.com/one-pager/switzerland/india/english/pdf/D-Checklist_Student_more_than_90_days-EN.pdf"
+   },
+   {
+    "item": "Sponsor's confirmation letter, sponsor passport copy and proof of funds",
+    "source": "https://www.vfsglobal.com/one-pager/switzerland/india/english/pdf/D-Checklist_Student_more_than_90_days-EN.pdf"
+   }
+  ],
+  "steps": [
+   "Get an admission letter",
+   "Book an appointment and submit in person at the Swiss Embassy in New Delhi",
+   "The embassy forwards the file to the canton",
+   "Receive the visa authorisation and visa",
+   "Register with the residents' office after arrival"
+  ],
+  "apply_where": {
+   "value": "In person at the Visa Section, Embassy of Switzerland, New Delhi",
+   "source": "https://www.vfsglobal.com/one-pager/switzerland/india/english/pdf/D-Checklist_Student_more_than_90_days-EN.pdf",
+   "quote": "submitted personally at the Visa Section, Embassy of Switzerland"
+  },
+  "common_refusal_reasons": {
+   "value": "No visa guarantee. ETH says visas are usually refused if you already hold a degree at that level or the application is incomplete, so check the money rules carefully.",
+   "source": "https://ethz.ch/en/studies/international/after-admission/immigration/visa.html",
+   "quote": "if the student already has a degree at the desired level"
+  }
+ },
+ "scholarships": [
+  {
+   "name": "Swiss Government Excellence Scholarship (research fellowship / PhD)",
+   "provider": "Swiss Confederation (FCS)",
+   "level": [
+    "PhD"
+   ],
+   "amount": "CHF 2,450 a month",
+   "covers": "Living costs stipend for research fellows and PhD students",
+   "eligibility": "India: research fellowship and PhD only. Master's degree held; born after 31 December 1991.",
+   "deadline": "10 November 2026 (India call opened 20 August 2026)",
+   "cycle": "2027/28",
+   "round": "closed",
+   "url": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships-at-a-glance",
+   "quote": "CHF 2,450 per month to cover basic living expenses",
+   "indian_eligibility_quote": "India 20. Aug 26 10. Nov 26",
+   "country_list": "https://www.sbfi.admin.ch/dam/en/sd-web/yBYiu8PC4jzg/2026-07-13_A_Z_List_of_countries_and_territories_complete.pdf"
+  },
+  {
+   "name": "ETH Excellence Scholarship and Opportunity Programme (ESOP)",
+   "provider": "ETH Zurich",
+   "level": [
+    "PG"
+   ],
+   "amount": "CHF 12,000 a semester (CHF 13,500 from autumn 2027) plus tuition waiver",
+   "covers": "Living and study costs and tuition for the regular master's duration",
+   "eligibility": "Excellent master's applicants to ETH, including those with a bachelor's from outside Switzerland; not for those already enrolled in or holding a master's. No nationality limit found.",
+   "deadline": "1 to 30 November 2026 for autumn 2027",
+   "cycle": "2027/28",
+   "round": "closed",
+   "url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+   "quote": "CHF 12'000 per semester, from HS27 onwards 13'500 CHF",
+   "indian_eligibility_quote": "students with a Bachelor's degree from outside Switzerland",
+   "indian_eligibility_source": "https://ethz.ch/en/studies/master/application/dates.html"
+  },
+  {
+   "name": "EPFL Master Excellence Fellowship",
+   "provider": "EPFL",
+   "level": [
+    "PG"
+   ],
+   "amount": "CHF 10,000 a semester",
+   "covers": "Stipend for master's study",
+   "eligibility": "Outstanding applicants from EPFL or other universities",
+   "deadline": "15 December 2026 for the first application window",
+   "cycle": "2027 intake",
+   "round": "closed",
+   "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+   "quote": "worth CHF 10,000 per semester",
+   "indian_eligibility_quote": "as well as to those who have begun their university studies at another institution"
+  }
+ ]
+}

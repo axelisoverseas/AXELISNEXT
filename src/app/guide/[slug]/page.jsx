@@ -2,7 +2,13 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import countryDetails from '../../../data/country-details.json';
 import { GUIDES, GUIDE_SLUGS } from '../../../data/countryGuides';
-import { COUNTRY_LANDING, VISA_SLUGS, SCHOLARSHIP_SLUGS } from '../../../data/countryLanding';
+import { COUNTRY_LANDING, VISA_SLUGS, SCHOLARSHIP_SLUGS, checkedLabel, visaFactsFor } from '../../../data/countryLanding';
+
+import QA from '../../../data/countryQa';
+import { studyQuestions, visaQuestions, qaFaq } from '@/lib/countryQa';
+import QaList from '@/components/countryLanding/QaList';
+import { Rich, Source } from '@/components/countryLanding/Parts';
+import { faqLd } from '@/components/countryLanding/Parts';
 
 const landingFor = (guideSlug) => Object.keys(COUNTRY_LANDING).find((k) => COUNTRY_LANDING[k].guide === guideSlug);
 import { SITE_URL, ORG_ID } from '@/lib/seo';
@@ -55,6 +61,18 @@ const Prose = ({ children }) => (
   <p className="text-[var(--foreground)] leading-relaxed measure">{children}</p>
 );
 
+/** Verified figures, each with its source. Shown instead of the older unsourced paragraph. */
+const FactRows = ({ rows, here }) => (
+  <div className="divide-y divide-[var(--color-rule)] rounded-2xl border border-[var(--color-rule)]">
+    {rows.map((r) => (
+      <div key={r.k} className="px-4 py-3">
+        <p className="font-bold text-[var(--color-navy)]">{r.k}</p>
+        <p className="text-[var(--foreground)] leading-relaxed"><Rich text={r.value} here={here} /> <Source url={r.source} /></p>
+      </div>
+    ))}
+  </div>
+);
+
 const Chips = ({ items }) => (
   <ul className="flex flex-wrap gap-2">
     {items.map((item) => (
@@ -76,7 +94,7 @@ const Chips = ({ items }) => (
  * real cost with Rs 34.3 lakh of assumed term-time earnings taken off it, and
  * a student who cannot work those hours pays the gross.
  */
-const CostRows = ({ rows }) => (
+const CostRows = ({ rows, verified }) => (
   <div className="space-y-6">
     {rows.map(({ country, ug, pg }) => (
       <div key={country} className="rounded-2xl border border-[var(--color-rule)] overflow-hidden">
@@ -93,7 +111,7 @@ const CostRows = ({ rows }) => (
                 <th scope="col" className="px-4 py-2 font-semibold">Course, living &amp; stay</th>
                 <th scope="col" className="px-4 py-2 font-semibold">Less part-time earnings</th>
                 <th scope="col" className="px-4 py-2 font-semibold">Net</th>
-                <th scope="col" className="px-4 py-2 font-semibold">Post-study stay</th>
+                {!verified && <th scope="col" className="px-4 py-2 font-semibold">Post-study stay</th>}
               </tr>
             </thead>
             <tbody>
@@ -108,7 +126,7 @@ const CostRows = ({ rows }) => (
                       <span className="block text-xs">at {r.hours}/week</span>
                     </td>
                     <td className="px-4 py-2.5 whitespace-nowrap font-bold text-[var(--color-navy)]">{lakh(r.net_l)}</td>
-                    <td className="px-4 py-2.5">{r.opt}</td>
+                    {!verified && <td className="px-4 py-2.5">{r.opt}</td>}
                   </tr>
                 ) : null
               )}
@@ -116,8 +134,8 @@ const CostRows = ({ rows }) => (
           </table>
         </div>
         <p className="px-4 py-2.5 text-sm text-[var(--color-dim)] border-t border-[var(--color-rule)]">
-          Entry bar {ug?.requirements || pg?.requirements}. Visa processing takes{' '}
-          {ug?.processing || pg?.processing} once the file is complete.
+          Entry bar {ug?.requirements || pg?.requirements}.
+          {!verified && ` Visa processing takes ${ug?.processing || pg?.processing} once the file is complete.`}
         </p>
       </div>
     ))}
@@ -131,6 +149,23 @@ export default async function CountryGuidePage({ params }) {
   const { data, name, short } = g;
   const url = `${SITE_URL}/guide/${slug}`;
   const costRows = rowsForCountry(g.key);
+  const qa = QA[slug.replace('study-in-', '')];
+  const landing = landingFor(slug);
+  const studyQs = studyQuestions(qa, { name, short });
+  const visaQs = landing && VISA_SLUGS.includes(landing) ? [] : visaQuestions(qa, { name, short });
+  const here = `/guide/${slug}`;
+  const vf = visaFactsFor(slug.replace('study-in-', ''));
+  const row = (k, f) => (f?.value && f.source ? [{ k, value: f.value, source: f.source }] : []);
+  const visaRows = [
+    ...row('Visa or permit fee', vf.application_fee),
+    ...(vf.funds || []).flatMap((f) => row(`Funds: ${f.label}`, f)),
+    ...row('Processing time', vf.processing_time),
+  ];
+  const workRows = [
+    ...row('While you study', vf.work_while_studying),
+    ...row('After you graduate', vf.post_study_work),
+  ];
+  const hasTuition = studyQs.some((q) => q.id === 'masters-cost');
 
   const articleLd = {
     '@context': 'https://schema.org',
@@ -141,7 +176,7 @@ export default async function CountryGuidePage({ params }) {
     mainEntityOfPage: url,
     image: `${SITE_URL}/og-image.jpg`,
     inLanguage: 'en-IN',
-    dateModified: COST_AS_OF,
+    dateModified: qa?.checked || COST_AS_OF,
     about: { '@type': 'Country', name: short },
     author: { '@id': ORG_ID },
     publisher: { '@id': ORG_ID },
@@ -157,8 +192,16 @@ export default async function CountryGuidePage({ params }) {
     ],
   };
 
+  const allQs = [...studyQs, ...visaQs];
+
   return (
     <>
+      {allQs.length > 0 && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', ...faqLd(url, qaFaq(allQs)) }) }}
+        />
+      )}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
       <div className="bg-white pt-28 pb-16">
@@ -181,7 +224,7 @@ export default async function CountryGuidePage({ params }) {
           <Section q={`What does it cost to study in ${name}?`}>
             {costRows.length > 0 && (
               <>
-                <CostRows rows={costRows} />
+                <CostRows rows={costRows} verified={visaRows.length > 0} />
                 <p className="mt-4 text-sm text-[var(--color-dim)]">
                   Priced {COST_AS_OF_LABEL} from the Axelis cost comparison, which prices{' '}
                   {COST_META.ugRows} study options side by side. Rupee figures move with the
@@ -193,13 +236,24 @@ export default async function CountryGuidePage({ params }) {
                 </p>
               </>
             )}
+            {slug === 'study-in-sweden' && (
+              <p className="mt-3 text-base font-semibold text-[#8A5A00]">
+                The table assumes 20 hours of work a week. Permits granted from 11 June 2026 cap bachelor&apos;s and
+                master&apos;s students at 15, so expect lower earnings and a higher net cost.
+              </p>
+            )}
             <div className="mt-5">
-              <Prose>{data.costNotes}</Prose>
+              {hasTuition ? (
+                <Prose>
+                  Current tuition at named universities, with the page each figure comes from, is in the{' '}
+                  <a href="#questions" className="text-[var(--color-axelis)] font-semibold hover:underline">answers below</a>.
+                </Prose>
+              ) : <Prose>{data.costNotes}</Prose>}
             </div>
           </Section>
 
           <Section q={`How does the student visa for ${name} work?`}>
-            <Prose>{data.visaNotes}</Prose>
+            {visaRows.length > 0 ? <FactRows rows={visaRows} here={here} /> : <Prose>{data.visaNotes}</Prose>}
             {(() => {
               const k = landingFor(slug);
               const links = [];
@@ -214,7 +268,7 @@ export default async function CountryGuidePage({ params }) {
           </Section>
 
           <Section q="Can you work during and after your studies?">
-            <Prose>{data.workRights}</Prose>
+            {workRows.length > 0 ? <FactRows rows={workRows} here={here} /> : <Prose>{data.workRights}</Prose>}
           </Section>
 
           <Section q="When are the intakes?">
@@ -231,6 +285,16 @@ export default async function CountryGuidePage({ params }) {
             <p className="text-sm font-bold uppercase tracking-wide text-[var(--color-dim)] mt-5 mb-2">Cities</p>
             <Chips items={data.cities} />
           </Section>
+
+          {allQs.length > 0 && (
+            <section id="questions" className="py-8 border-t border-[var(--color-rule)]">
+              <h2 className="text-2xl font-bold text-[var(--color-navy)] mb-2">What Indian students ask about {name}</h2>
+              <p className="text-[var(--color-dim)] mb-5">
+                Each answer links to the official page it comes from, checked {checkedLabel(qa.checked)}.
+              </p>
+              <QaList items={allQs} here={here} />
+            </section>
+          )}
 
           <aside className="mt-10 rounded-2xl bg-[var(--color-navy)] p-8 text-white">
             <h2 className="text-2xl font-bold mb-2">Talk to a counsellor about {short}</h2>

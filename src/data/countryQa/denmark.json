@@ -1,0 +1,173 @@
+{
+ "country": "denmark",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "Mostly two years (120 ECTS)",
+   "source": "https://www.ku.dk/studies/masters/application-and-admission/tuition-fees-and-scholarships",
+   "quote": "Most master's programmes last two years and are made up of 120 ECTS."
+  },
+  "tuition": [
+   {
+    "label": "National range",
+    "value": "EUR 6,000 to 16,000 a year (DKK 45,000 to 120,000)",
+    "source": "https://studyindenmark.dk/study-options/tuition-fees-and-scholarships",
+    "quote": "Euro 6,000-16,000 (DKK 45,000-120,000)."
+   },
+   {
+    "label": "University of Southern Denmark, science MSc",
+    "value": "EUR 17,300 a year",
+    "source": "https://www.sdu.dk/en/uddannelse/fees_and_funding/tuition/nat_tuition",
+    "quote": "Tuition fee for a full year - EUR"
+   },
+   {
+    "label": "University of Southern Denmark, business and social sciences",
+    "value": "EUR 15,000 a year",
+    "source": "https://www.sdu.dk/en/uddannelse/fees_and_funding/tuition/samf_tuition",
+    "quote": "Full year: EUR 15,000"
+   }
+  ],
+  "entry": {
+   "value": "A bachelor's comparable to a Danish one in level and length (180 ECTS, three years). Each university assesses Indian degrees; a 3-year Indian degree is not guaranteed to count.",
+   "source": "https://masters.au.dk/how-to-apply/admission-requirements",
+   "quote": "comparable to a Danish bachelor's degree in both level and duration (180 ECTS)"
+  },
+  "language": {
+   "value": "Aarhus: English B level, for example IELTS Academic 6.5 with at least 6 in each part.",
+   "source": "https://masters.au.dk/how-to-apply/admission-requirements/english-language-requirements",
+   "quote": "IELTS Academic test Minimum score: 6,5"
+  },
+  "english_taught": {
+   "value": "Yes, English-taught master's programmes are available. Some, such as Copenhagen medicine, are Danish only.",
+   "source": "https://masters.au.dk/how-to-apply/admission-requirements",
+   "quote": "The admission requirements for English-taught Master’s programmes"
+  },
+  "mba": null
+ },
+ "after_12th": {
+  "entry": null,
+  "tuition": [
+   {
+    "label": "University of Southern Denmark, BSc in Computer Science",
+    "value": "EUR 17,300 a year",
+    "source": "https://www.sdu.dk/en/uddannelse/fees_and_funding/tuition/nat_tuition",
+    "quote": "BSc in Computer Science (Vejle)"
+   }
+  ],
+  "language": {
+   "value": "Aarhus bachelor's: English B, for example IELTS 6.5 overall with at least 6.0 in each section.",
+   "source": "https://bachelor.au.dk/en/international-applicants/moreinfo/language-requirements",
+   "quote": "Overall score of minimum 6.5 with a minimum subscore of 6.0"
+  }
+ },
+ "free": {
+  "answer": "No. Indian students must pay tuition at Danish universities unless they qualify for an exemption or get a scholarship; study is free for EU/EEA and Swiss students.",
+  "source": "https://studyindenmark.dk/study-options/tuition-fees-and-scholarships",
+  "quote": "All other students must pay tuition fees."
+ },
+ "without_ielts": {
+  "answer": "A TOEFL or Cambridge score is accepted instead. At Aarhus, a degree taught in English only exempts you if it is from listed countries, and India is not on that list.",
+  "source": "https://masters.au.dk/how-to-apply/admission-requirements/english-language-requirements",
+  "quote": "(TOEFL, IELTS or Cambridge English Qualifications)"
+ },
+ "medicine": {
+  "answer": "Not in English. The University of Copenhagen MSc in Medicine is offered only in Danish.",
+  "source": "https://www.ku.dk/studies/masters/medicine-copenhagen",
+  "quote": "This programme is only offered in Danish."
+ },
+ "nursing": null,
+ "accommodation": {
+  "label": "Monthly rent, Copenhagen",
+  "value": "DKK 4,000 to 10,000 a month or more",
+  "source": "https://www.ku.dk/studies/student-life/housing",
+  "quote": "rent ranging from 4,000 to 10,000 DKK a month"
+ },
+ "spouse": {
+  "value": "Mostly no now. A bachelor's or master's student's spouse who applies on or after 1 October 2026 cannot get a family permit, and children cannot if the student applies on or after that date. PhD students can bring family.",
+  "source": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-education",
+  "quote": "on or after 1 October 2026, they cannot be granted a residence permit"
+ },
+ "visa": {
+  "name": "Residence and work permit for higher education (SIRI)",
+  "application_fee": {
+   "value": "DKK 3,060",
+   "source": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-education",
+   "quote": "Processing fee DKK 3,060,-"
+  },
+  "funds": [
+   {
+    "label": "Living costs",
+    "value": "DKK 7,426 a month (2026 level); for more than a year, show 12 months, DKK 89,112. Only your own bank account or a scholarship or loan counts. A paid first-semester tuition receipt is accepted as proof.",
+    "source": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-education",
+    "quote": "disposable amount corresponds to DKK 7,426 (2026 level) per month"
+   }
+  ],
+  "processing_time": {
+   "value": "Normally 2 months; up to 3 months if more information is needed",
+   "source": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-education",
+   "quote": "Normal processing time 2 months"
+  },
+  "age_limit": null,
+  "success_rate": null,
+  "work_while_studying": {
+   "value": "90 hours a month September to May, full time in June, July and August (state-approved programmes)",
+   "source": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-education",
+   "quote": "90 hours per month during the normal period of study"
+  },
+  "post_study": {
+   "value": "If you apply on or after 1 October 2026 and get a Danish bachelor's or master's: job seeking permit of 6 months or 1 year. PhD: 3 years.",
+   "source": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-education",
+   "quote": "you will generally be granted a 6-month or 1-year job seeking permit"
+  },
+  "language_test": null,
+  "documents": [
+   {
+    "item": "Receipt for the SIRI case processing fee",
+    "source": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-education"
+   },
+   {
+    "item": "Copy of all passport pages",
+    "source": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-education"
+   },
+   {
+    "item": "Admission and qualification details",
+    "source": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-education"
+   },
+   {
+    "item": "Proof you can support yourself",
+    "source": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-education"
+   }
+  ],
+  "steps": [
+   "Get admission to a state-approved programme",
+   "Create a case order ID and pay the SIRI fee",
+   "Submit the application with documents",
+   "Give biometrics within 14 days of applying online",
+   "Wait for the decision"
+  ],
+  "apply_where": {
+   "value": "Online or paper form to SIRI, then biometrics at a mission or application centre within 14 days.",
+   "source": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-education",
+   "quote": "have your biometric features recorded no later than 14 days"
+  },
+  "common_refusal_reasons": null
+ },
+ "scholarships": [
+  {
+   "name": "Danish Government Scholarship (University of Copenhagen)",
+   "provider": "University of Copenhagen",
+   "level": [
+    "PG"
+   ],
+   "amount": "Full tuition waiver plus DKK 11,225 a month (2026 level) for 22 months",
+   "covers": "Tuition and basic living costs",
+   "eligibility": "Non-EU/EEA master's applicants offered admission; considered automatically, no separate form",
+   "deadline": "No separate deadline; follow the programme admission deadline",
+   "cycle": "Annual, through admission",
+   "round": "standing",
+   "url": "https://www.ku.dk/studies/masters/application-and-admission/scholarships",
+   "quote": "granted as full tuition fee waivers and to cover basic living expenses",
+   "indian_eligibility_quote": "highly talented students with outstanding academic records from non-EU/EEU countries"
+  }
+ ]
+}

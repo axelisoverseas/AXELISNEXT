@@ -1,0 +1,158 @@
+{
+ "country": "france",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "Master: 2 years (4 semesters, 120 credits), after a 3-year Bachelor.",
+   "source": "https://www.inde.campusfrance.org/finding-the-right-program-1",
+   "quote": "Master’s Degree (2 years)- 4 semesters- 120 credits"
+  },
+  "tuition": [
+   {
+    "label": "Public institutions under the higher education ministry, non-EU Master, 2026-27",
+    "value": "EUR 3,950 per year. Some students are exempt and pay less.",
+    "source": "https://www.campusfrance.org/en/tuition-fees-France",
+    "quote": "€3,950 per year for a Master's degree program"
+   },
+   {
+    "label": "Private institutions, especially business schools",
+    "value": "About EUR 6,000 to 18,000 or more per year",
+    "source": "https://www.campusfrance.org/en/tuition-fees-France",
+    "quote": "range from approximately €6,000 to €18,000 or more"
+   }
+  ],
+  "entry": null,
+  "language": null,
+  "english_taught": {
+   "value": "Yes. Campus France lists more than 1,600 programmes taught wholly or partly in English.",
+   "source": "https://www.campusfrance.org/en/finding-a-university-programme-France",
+   "quote": "more than 1600 programs that are wholly or partially taught in English"
+  },
+  "mba": {
+   "value": "MBA fees are set by the private school or institution; private tuition is about EUR 6,000 to 18,000 or more a year. No MBA-specific official figure was opened.",
+   "source": "https://www.campusfrance.org/en/tuition-fees-France",
+   "quote": "particularly business schools, are generally significantly higher"
+  }
+ },
+ "after_12th": {
+  "entry": null,
+  "tuition": [
+   {
+    "label": "Public institutions, non-EU Bachelor, 2026-27",
+    "value": "EUR 2,902 per year",
+    "source": "https://www.campusfrance.org/en/tuition-fees-France",
+    "quote": "€2,902 per year for a Bachelor's degree program"
+   }
+  ],
+  "language": {
+   "value": "For first-year medical routes, French at B2 (TCF, TEF or DELF) is required. Levels for other French-taught bachelors are set by the institution.",
+   "source": "https://www.usa.campusfrance.org/medical-studies-in-france",
+   "quote": "Minimum level of language competence B2"
+  }
+ },
+ "free": {
+  "answer": "No. Public universities charge non-EU students EUR 2,902 a year for a Bachelor and EUR 3,950 for a Master in 2026-27, though some are exempt.",
+  "source": "https://www.campusfrance.org/en/tuition-fees-France",
+  "quote": "subject to differentiated tuition fees"
+ },
+ "without_ielts": {
+  "answer": "It depends on the programme. Some accept proof of earlier study in English instead of a test; for example a Paris-Saclay master waives the test for a degree taught in English.",
+  "source": "https://www.universite-paris-saclay.fr/en/education/masters-degree/computer-science/m2-human-computer-interaction",
+  "quote": "Some waivers: having completed a higher education degree instructed in English."
+ },
+ "medicine": null,
+ "nursing": null,
+ "accommodation": {
+  "label": "CROUS student residence, monthly rent",
+  "value": "EUR 450 in Paris; EUR 350 on average elsewhere",
+  "source": "https://www.campusfrance.org/en/student-housing-France",
+  "quote": "€450 in Paris; €350 on average elsewhere in France"
+ },
+ "spouse": null,
+ "visa": {
+  "age_limit": null,
+  "success_rate": null
+ },
+ "scholarships": [
+  {
+   "name": "France Excellence Eiffel Scholarship",
+   "provider": "French Ministry for Europe and Foreign Affairs, run by Campus France",
+   "level": [
+    "PG",
+    "PhD"
+   ],
+   "amount": "Monthly allowance EUR 1,200 (master) or EUR 2,000 (doctorate)",
+   "covers": "Allowance and some travel and other costs. Tuition is not paid, but French government scholars are exempt from some public fees.",
+   "eligibility": "Non-French students nominated by a French institution; up to age 29 for master and 35 for PhD",
+   "deadline": "6 January 2027 (institutions send applications to Campus France)",
+   "cycle": "2027",
+   "round": "open",
+   "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+   "quote": "Deadline for the reception of applications by Campus France: January 6, 2027",
+   "indian_eligibility_quote": "applicants from foreign countries up to 29 years old at master’s level"
+  },
+  {
+   "name": "France Excellence Charpak Exchange Scholarship",
+   "provider": "French Institute in India",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "EUR 860 a month",
+   "covers": "Monthly stipend, social security, visa fee waiver, Campus France fee waiver, housing help",
+   "eligibility": "Indian national living in India or OCI holder, not more than 30, enrolled at an Indian institution with a French exchange tie-up",
+   "deadline": "Autumn 2026 call did not open; no 2027 date published",
+   "cycle": "Twice a year",
+   "round": "closed",
+   "url": "https://www.inde.campusfrance.org/charpak-exchange-scholarship-autumn-session",
+   "quote": "monthly stipend of 860 euros",
+   "indian_eligibility_quote": "an Indian national residing in India or an OCI card holder"
+  },
+  {
+   "name": "Raman-Charpak Fellowship",
+   "provider": "French Embassy in India, DST India and CEFIPRA",
+   "level": [
+    "PhD"
+   ],
+   "amount": "EUR 1,500 a month for an Indian fellow",
+   "covers": "Living allowance plus social security, return airfare, insurance, visa and permit costs, seminar support up to EUR 500",
+   "eligibility": "Indian citizens residing in India registered for a PhD at a recognised Indian institution, max age 30, 2 to 6 months in France",
+   "deadline": "Ask Campus France India for the date",
+   "cycle": null,
+   "url": "https://www.inde.campusfrance.org/raman-charpak-fellowship",
+   "quote": "Fellowship Support of 1500 Euros per month",
+   "round": "standing"
+  },
+  {
+   "name": "Emile Boutmy scholarship (Sciences Po)",
+   "provider": "Sciences Po",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "Tuition grant varying between EUR 3,000 and EUR 13,000",
+   "covers": "Tuition",
+   "eligibility": "International students whose profiles match admissions priorities",
+   "deadline": "Set by Sciences Po with admission",
+   "cycle": null,
+   "url": "https://www.inde.campusfrance.org/institutional-scholarships",
+   "quote": "covers a tuition grant that can vary between 3000 € to 13000 € depending on the year of the study programme",
+   "round": "standing"
+  },
+  {
+   "name": "Erasmus Mundus Joint Masters",
+   "provider": "EU, run by each programme consortium; several include French universities",
+   "level": [
+    "PG"
+   ],
+   "amount": "Varies by programme",
+   "covers": "Varies by programme",
+   "eligibility": "Master's students from all over the world",
+   "deadline": "Most programmes: October to January",
+   "cycle": null,
+   "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+   "quote": "Master's level students from all over the world can apply.",
+   "round": "standing"
+  }
+ ]
+}

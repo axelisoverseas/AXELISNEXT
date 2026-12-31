@@ -1,0 +1,232 @@
+{
+ "country": "new-zealand",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "120 points is about one year full time; 240 points about two years (University of Auckland MSc).",
+   "source": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-science-msc.html",
+   "quote": "120 points (maximum of 160 points) in a specialisation within one year"
+  },
+  "tuition": [
+   {
+    "label": "University of Auckland MSc, international, 2027",
+    "value": "NZD 58,258 a year",
+    "source": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-science-msc.html",
+    "quote": "International students NZ$58,258"
+   },
+   {
+    "label": "University of Auckland MA, international, 2027",
+    "value": "NZD 45,857 to 58,258 a year",
+    "source": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-arts-ma.html",
+    "quote": "International students NZ$45,857, $58,258"
+   }
+  ],
+  "entry": {
+   "value": "A recognised first degree in a relevant subject. Universities set their own grades; some programmes need four years. If yours is a 3-year degree, ask the university before you apply.",
+   "source": "https://www.auckland.ac.nz/en/about-us/about-the-university/the-university/official-publications/university-calendar/current-calendar/academic-statutes-and-regulations/international-students.html",
+   "quote": "a recognised first degree in a relevant discipline"
+  },
+  "language": {
+   "value": "Usually IELTS Academic 6.5 with no band below 6.0",
+   "source": "https://www.auckland.ac.nz/assets/study/applications-and-admissions/entry-requirements/postgraduate-entry-requirements/postgraduate-english-language-requirements/2025-PG-English-Language-Requirements.pdf",
+   "quote": "Overall score of 6.5 and no bands below 6.0"
+  },
+  "english_taught": {
+   "value": "Yes, teaching is in English and English proof is required.",
+   "source": "https://www.auckland.ac.nz/assets/study/applications-and-admissions/entry-requirements/postgraduate-entry-requirements/postgraduate-english-language-requirements/2025-PG-English-Language-Requirements.pdf",
+   "quote": "Overall score of 6.5 and no bands below 6.0"
+  },
+  "mba": null
+ },
+ "after_12th": {
+  "entry": {
+   "value": "Direct bachelor's entry: CBSE or CISCE Class 12 with 75% average over best four subjects and 60% in English (Waikato; Massey asks the same overall figures). Other state boards need more; foundation routes exist.",
+   "source": "https://www.waikato.ac.nz/study/apply/international/entry-requirements-for-international-students/",
+   "quote": "an average of 75% over the best four academic subjects with a minimum 60%"
+  },
+  "tuition": [
+   {
+    "label": "University of Auckland Bachelor of Nursing, international, 2027",
+    "value": "NZD 44,959 a year",
+    "source": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-nursing-bnurs.html",
+    "quote": "International students NZ$44,959"
+   },
+   {
+    "label": "University of Auckland MBChB, international, 2027",
+    "value": "NZD 86,561 a year",
+    "source": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-medicine-and-bachelor-of-surgery-mbchb.html",
+    "quote": "International students NZ$86,561"
+   }
+  ],
+  "language": {
+   "value": "University of Auckland nursing: IELTS Academic 6.5, no band below 6.0",
+   "source": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-nursing-bnurs.html",
+   "quote": "No bands less than 6.0."
+  }
+ },
+ "free": {
+  "answer": "No. Indian students pay international fees at New Zealand universities, often about NZD 45,000 to 58,000 a year at Auckland.",
+  "source": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-arts-ma.html",
+  "quote": "International students NZ$45,857, $58,258"
+ },
+ "without_ielts": {
+  "answer": "The student visa does not require an English test. Universities set their own rule: Auckland accepts an Indian degree taught in English from an institution on its list for postgraduate entry.",
+  "source": "https://www.auckland.ac.nz/assets/study/applications-and-admissions/entry-requirements/postgraduate-entry-requirements/postgraduate-english-language-requirements/2025-PG-English-Language-Requirements.pdf",
+  "quote": "India (if degree has been taught in English, and the awarding institution"
+ },
+ "medicine": {
+  "answer": "Possible but very competitive. Auckland's MBChB takes six years, costs NZD 86,561 a year for international students (2027), and school leavers must first enter through a first university year.",
+  "source": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-medicine-and-bachelor-of-surgery-mbchb.html",
+  "quote": "School leavers cannot apply directly to the MBChB"
+ },
+ "nursing": {
+  "value": "University of Auckland's three-year Bachelor of Nursing costs international students NZD 44,959 a year (2027). Massey does not take international students for nursing (seen in search only).",
+  "source": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-nursing-bnurs.html",
+  "quote": "International students NZ$44,959"
+ },
+ "accommodation": {
+  "label": "University of Auckland self-catered hall, weekly",
+  "value": "NZD 355 to 405 a week (about NZD 1,540 to 1,750 a month)",
+  "source": "https://www.auckland.ac.nz/en/on-campus/accommodation/accommodation-options/self-catered-accommodation/stuart-mccutcheon-house.html",
+  "quote": "Single room 52 Weeks 42 Weeks 21 Weeks $355.00 $385.00"
+ },
+ "spouse": {
+  "value": "You cannot add a partner to your student visa. A partner of a student on an eligible level 7 or 8 qualification, or any level 9 or 10 (master's or PhD), can apply for a separate work visa.",
+  "source": "https://www.immigration.govt.nz/visas/partner-of-a-student-work-visa/",
+  "quote": "eligible level 7 or 8 qualification, or on a level 9 or 10",
+  "snippet": true
+ },
+ "visa": {
+  "name": "Fee Paying Student Visa",
+  "application_fee": {
+   "value": "From NZD 850",
+   "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",
+   "quote": "NZD $850"
+  },
+  "funds": [
+   {
+    "label": "Tertiary study of one year or more",
+    "value": "NZD 20,000 per year, plus tuition for one course or one year",
+    "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",
+    "quote": "NZD $20,000 for each year"
+   },
+   {
+    "label": "Study shorter than one year",
+    "value": "NZD 1,667 per month",
+    "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",
+    "quote": "NZD $1,667 for each month if your study is shorter than 1 year."
+   },
+   {
+    "label": "Tuition",
+    "value": "Must be paid or affordable unless exempt",
+    "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",
+    "quote": "you must have enough money to pay your tuition fees"
+   }
+  ],
+  "processing_time": {
+   "value": "80% of applications within 5 weeks",
+   "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",
+   "quote": "80% within 5 weeks"
+  },
+  "age_limit": null,
+  "success_rate": null,
+  "work_while_studying": {
+   "value": "Up to 25 hours a week if your visa conditions allow, and full time in scheduled holidays for eligible courses",
+   "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",
+   "quote": "work part-time up to 25 hours a week"
+  },
+  "post_study": {
+   "value": "Post Study Work Visa: up to 3 years after a master's or doctorate, and up to 4 years for Indian citizens who complete a PhD, with at least 30 weeks of full-time study in New Zealand. After a bachelor's it matches your study length, up to 3 years. From NZD 1,670, with NZD 5,000 in funds.",
+   "source": "https://www.immigration.govt.nz/visas/post-study-work-visa/",
+   "quote": "with at least 30 weeks of full-time study in New Zealand"
+  },
+  "language_test": {
+   "value": "Not mandatory for the visa. Your provider must confirm your English ability.",
+   "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",
+   "quote": "Evidence of English language test results are not mandatory"
+  },
+  "documents": [
+   {
+    "item": "Passport",
+    "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/"
+   },
+   {
+    "item": "Acceptable photo",
+    "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/"
+   },
+   {
+    "item": "Offer of place",
+    "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/"
+   },
+   {
+    "item": "Proof of tuition payment or ability to pay",
+    "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/"
+   },
+   {
+    "item": "Proof of living funds or sponsor",
+    "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/"
+   },
+   {
+    "item": "Chest X-ray or medical examination if asked",
+    "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/"
+   },
+   {
+    "item": "Police certificate if required (age 17 or over, staying 24 months or more)",
+    "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/"
+   },
+   {
+    "item": "Ticket out of New Zealand or money to buy one",
+    "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/"
+   },
+   {
+    "item": "Travel and health insurance agreement",
+    "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/"
+   }
+  ],
+  "steps": [
+   "Get an offer of place from an approved provider",
+   "Arrange tuition and living funds",
+   "Get medicals and police certificate if needed",
+   "Apply for the Fee Paying Student Visa and pay",
+   "Wait for the decision before travelling"
+  ],
+  "apply_where": null,
+  "common_refusal_reasons": null
+ },
+ "scholarships": [
+  {
+   "name": "New Zealand Excellence Awards for India",
+   "provider": "Education New Zealand with New Zealand universities",
+   "level": [
+    "UG",
+    "PG",
+    "PhD"
+   ],
+   "amount": "NZD 7,500 to 15,000 (Waikato listing)",
+   "covers": "Partial, towards tuition",
+   "eligibility": "Indian students with an offer; postgraduate needs a B-/B average bachelor's and IELTS 6.5 (6.0 each) or equivalent. UG needs 75% (ISC, CBSE, some state boards) or 80% (other boards).",
+   "deadline": "2027 dates are not announced",
+   "cycle": "Annual",
+   "round": "closed",
+   "url": "https://www.waikato.ac.nz/study/scholarships/find-a-scholarship/new-zealand-excellence-awards-for-india/",
+   "quote": "Closing dates are provided by Education New Zealand",
+   "indian_eligibility_quote": "aims to encourage Indian students to study tertiary level programmes"
+  },
+  {
+   "name": "University of Auckland India High Achievers Scholarship",
+   "provider": "University of Auckland",
+   "level": [
+    "PG"
+   ],
+   "amount": "25% of one year's tuition fee",
+   "covers": "Part of tuition, one year",
+   "eligibility": "New international master's students from India with an offer; invited by the university to apply",
+   "deadline": "4 November 2026 (for Semester One or Quarter Two 2027). Offered twice a year.",
+   "cycle": "Twice a year",
+   "round": "closed",
+   "url": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-india-high-achievers-scholarship-1143-all.html",
+   "quote": "25% of the value of one year of tuition fees",
+   "indian_eligibility_quote": "Eligible new international Master's students from India"
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "country": "japan",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "A master's usually takes 2 years.",
+   "source": "https://www.studyinjapan.go.jp/en/planning/learn-about-schools/graduate-schools/",
+   "quote": "Master's programs generally last 2 years"
+  },
+  "tuition": [
+   {
+    "label": "National university, master's, first year (admission plus tuition)",
+    "value": "JPY 817,800 (JPY 282,000 admission plus JPY 535,800 tuition)",
+    "source": "https://www.studyinjapan.go.jp/ja/assets/pdf/sgtj_japanese.pdf",
+    "quote": "282,000 535,800 817,800"
+   },
+   {
+    "label": "Graduate school, average first year including admission (national)",
+    "value": "About JPY 820,000",
+    "source": "https://www.studyinjapan.go.jp/en/planning/academic-fees/",
+    "quote": "Approx. 820,000 yen"
+   }
+  ],
+  "entry": {
+   "value": "A four-year degree, or 16 years of study, or a bachelor's from a foreign university of at least 3 years. So a 3-year Indian bachelor's can qualify; check the university.",
+   "source": "https://www.studyinjapan.go.jp/en/planning/learn-about-schools/graduate-schools/",
+   "quote": "completed at least 3 years of study at a foreign university"
+  },
+  "language": {
+   "value": "Most graduate programmes are taught in Japanese. English programmes usually ask for proof of English; the official guide gives about TOEFL iBT 75-80 or IELTS 6 for graduate schools.",
+   "source": "https://www.studyinjapan.go.jp/en/planning/learn-about-schools/graduate-schools/",
+   "quote": "most graduate school programs in Japan are taught entirely in Japanese"
+  },
+  "english_taught": {
+   "value": "Yes, some. A growing number of graduate schools run degrees fully in English.",
+   "source": "https://www.studyinjapan.go.jp/en/planning/learn-about-schools/graduate-schools/",
+   "quote": "new programs emerging which are taught entirely in English"
+  },
+  "mba": null
+ },
+ "after_12th": {
+  "entry": {
+   "value": "Class 12 (12 years of school) meets the basic rule. Japanese-taught courses usually need JLPT N1 or N2 and at least 250 on the Japanese section of the EJU. Universities set their own exams.",
+   "source": "https://www.studyinjapan.go.jp/en/planning/learn-about-schools/universities/",
+   "quote": "must have passed the N1 or N2 JLPT examination"
+  },
+  "tuition": [
+   {
+    "label": "National university, undergraduate, first year",
+    "value": "JPY 817,800 (JPY 282,000 admission, JPY 535,800 tuition)",
+    "source": "https://www.studyinjapan.go.jp/ja/assets/pdf/sgtj_japanese.pdf",
+    "quote": "国立 282,000 535,800 817,800"
+   },
+   {
+    "label": "Private university, first year (not medical, dental, pharmacy)",
+    "value": "About JPY 1,100,000",
+    "source": "https://www.studyinjapan.go.jp/en/planning/learn-about-schools/universities/",
+    "quote": "1,100,000 yen for private universities"
+   }
+  ],
+  "language": {
+   "value": "Japanese for most courses (JLPT N1 or N2). Some degrees are fully in English.",
+   "source": "https://www.studyinjapan.go.jp/en/planning/learn-about-schools/universities/",
+   "quote": "there has been an increase in the number of university"
+  }
+ },
+ "free": {
+  "answer": "No. National universities charge about JPY 535,800 tuition a year plus a one-time admission fee. MEXT scholars pay no tuition.",
+  "source": "https://www.studyinjapan.go.jp/ja/assets/pdf/sgtj_japanese.pdf",
+  "quote": "国立 282,000 535,800 817,800"
+ },
+ "without_ielts": {
+  "answer": "IELTS is not a visa requirement. For Japanese-taught courses, JLPT and EJU are used instead. For English courses each university decides what proof it accepts.",
+  "source": "https://www.studyinjapan.go.jp/en/planning/learn-about-schools/universities/",
+  "quote": "scoring at least 250 points on the Japanese section of the EJU"
+ },
+ "medicine": {
+  "answer": "Medicine is a 6-year course, mostly taught in Japanese. No official English-medium MBBS route was found. First-year cost at private medical schools averages about JPY 5.1 million.",
+  "source": "https://www.studyinjapan.go.jp/ja/assets/pdf/sgtj_japanese.pdf",
+  "quote": "医学 1,375,271 3,760,833 5,136,104"
+ },
+ "nursing": null,
+ "accommodation": {
+  "label": "Average monthly rent for international students",
+  "value": "JPY 41,000 a month nationally, JPY 57,000 in Tokyo. Total monthly living cost averages JPY 105,000 (without study costs).",
+  "source": "https://www.studyinjapan.go.jp/en/life/cost-of-living/",
+  "quote": "national average is 41,000 yen, the level in Tokyo is 57,000"
+ },
+ "spouse": {
+  "value": "Yes, in principle. The Dependent status covers a spouse or child supported by someone on a 'Student' status. Proof of funds is needed.",
+  "source": "https://www.moj.go.jp/isa/applications/status/dependent.html",
+  "quote": "留学の在留資格をもって在留する者の扶養を受ける配偶者又は子"
+ },
+ "visa": {
+  "name": "Student visa (status of residence 'Student'), applied for with a Certificate of Eligibility (COE)",
+  "application_fee": {
+   "value": "₹500 visa fee for Indians (single or multiple entry, from 1 April 2026), plus a VFS service charge of ₹800.",
+   "source": "https://www.vfsglobal.com/one-pager/japan/india/bengaluru/index.html",
+   "quote": "service charge of ₹800 (inclusive of all taxes) levied per application"
+  },
+  "funds": [],
+  "processing_time": null,
+  "age_limit": null,
+  "success_rate": null,
+  "work_while_studying": {
+   "value": "With permission from immigration, up to 28 hours a week, and up to 8 hours a day in long school holidays.",
+   "source": "https://www.studyinjapan.go.jp/en/work-in-japan/part-time-jobs/",
+   "quote": "Within 28 hours a week (up to eight hours a day"
+  },
+  "post_study": {
+   "value": "To keep job hunting, graduates change to 'Designated Activities': 6 months, renewable once. A recommendation letter from the school is needed.",
+   "source": "https://www.studyinjapan.go.jp/en/faq/active/",
+   "quote": "The period of stay is six months, and in principle, one renewal"
+  },
+  "language_test": {
+   "value": "The VFS student visa list asks for a language certificate for language school students. No test is listed for COE visas in general.",
+   "source": "https://www.vfsglobal.com/one-pager/japan/india/delhi/pdf/6-Long-term-visa-with-COE.pdf",
+   "quote": "For student visa for language schools"
+  },
+  "documents": [
+   {
+    "item": "Passport with more than two blank pages, plus old passports",
+    "source": "https://www.vfsglobal.com/one-pager/japan/india/delhi/pdf/6-Long-term-visa-with-COE.pdf"
+   },
+   {
+    "item": "Photocopy of passport bio pages",
+    "source": "https://www.vfsglobal.com/one-pager/japan/india/delhi/pdf/6-Long-term-visa-with-COE.pdf"
+   },
+   {
+    "item": "Filled and signed visa application form",
+    "source": "https://www.vfsglobal.com/one-pager/japan/india/delhi/pdf/6-Long-term-visa-with-COE.pdf"
+   },
+   {
+    "item": "One passport-size photo, white background, taken within 6 months",
+    "source": "https://www.vfsglobal.com/one-pager/japan/india/delhi/pdf/6-Long-term-visa-with-COE.pdf"
+   },
+   {
+    "item": "Certificate of Eligibility (original, copy or e-COE printout)",
+    "source": "https://www.vfsglobal.com/one-pager/japan/india/delhi/pdf/6-Long-term-visa-with-COE.pdf"
+   },
+   {
+    "item": "Language schools: language certificate, last education certificate, sponsor ITR or 6 months bank statement",
+    "source": "https://www.vfsglobal.com/one-pager/japan/india/delhi/pdf/6-Long-term-visa-with-COE.pdf"
+   }
+  ],
+  "steps": [
+   "Get admission from a school in Japan",
+   "The school or a proxy in Japan applies for the Certificate of Eligibility",
+   "Submit the visa application with the COE at VFS Japan",
+   "Collect the visa and travel",
+   "Apply for permission before taking part-time work"
+  ],
+  "apply_where": {
+   "value": "VFS Japan Visa Application Centre for your consular area in India.",
+   "source": "https://www.vfsglobal.com/one-pager/japan/india/delhi/pdf/6-Long-term-visa-with-COE.pdf",
+   "quote": "VFS JAPAN VISA APPLICATION CENTRE"
+  },
+  "common_refusal_reasons": null
+ },
+ "scholarships": [
+  {
+   "name": "MEXT Scholarship (Research Students, 2027)",
+   "provider": "Government of Japan (MEXT)",
+   "level": [
+    "PG",
+    "PhD"
+   ],
+   "amount": "JPY 143,000 (preparatory/non-regular), 144,000 (master's), 145,000 (doctoral) a month",
+   "covers": "Tuition and entrance fees waived, airfare, monthly allowance.",
+   "eligibility": "Born on or after 2 April 1992. Nationals of countries with diplomatic relations with Japan.",
+   "deadline": "Embassy of Japan in India window closed 15 May 2026 (2027 intake)",
+   "cycle": "2027",
+   "round": "closed",
+   "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf",
+   "quote": "Regular students enrolled in master’s or professional degree courses: 144,000 yen",
+   "indian_eligibility_quote": "Applicants must have the nationality of a country that has diplomatic relations with Japan."
+  },
+  {
+   "name": "MEXT Scholarship (Undergraduate, 2027)",
+   "provider": "Government of Japan (MEXT)",
+   "level": [
+    "UG"
+   ],
+   "amount": "JPY 117,000 a month",
+   "covers": "Tuition waived, airfare, monthly allowance.",
+   "eligibility": "Born on or after 2 April 2002, in or past Class 12. The embassy sets a marks cut-off.",
+   "deadline": "Embassy of Japan in India window closed 25 May 2026 (2027 intake)",
+   "cycle": "2027",
+   "round": "closed",
+   "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/2027_Guidelines_Undergraduate_E.pdf",
+   "quote": "Allowance: 117,000 yen per month.",
+   "indian_eligibility_quote": "Applicants must have the nationality of a country that has diplomatic relations with Japan."
+  },
+  {
+   "name": "Monbukagakusho Honors Scholarship for Privately-Financed International Students",
+   "provider": "JASSO",
+   "level": [
+    "UG",
+    "PG",
+    "PhD"
+   ],
+   "amount": "JPY 48,000 a month (graduate and undergraduate)",
+   "covers": "Monthly stipend for 6 or 12 months.",
+   "eligibility": "Self-funded international students already enrolled in Japan; apply through the school.",
+   "deadline": "Set by each school",
+   "cycle": "Annual",
+   "round": "standing",
+   "url": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html",
+   "quote": "Graduate/undergraduate level : 48,000 yen per month",
+   "indian_eligibility_quote": "The international students who are enrolled in educational institutions"
+  }
+ ]
+}

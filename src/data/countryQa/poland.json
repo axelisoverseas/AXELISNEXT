@@ -1,0 +1,225 @@
+{
+ "country": "poland",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "1.5 to 2.5 years",
+   "source": "https://study.gov.pl/how-to-apply",
+   "quote": "Usually last 1.5 to 2.5 years and lead to a Master"
+  },
+  "tuition": [
+   {
+    "label": "University of Warsaw, Data Science and Business Analytics (non-EU, 2026/27)",
+    "value": "EUR 4,900 a year",
+    "source": "https://rekrutacja.uw.edu.pl/files/pdf/tuition_fees_2026-2027_06.2026.pdf",
+    "quote": "DATA SCIENCE AND BUSINESS ANALYTICS 4,900 EUR"
+   },
+   {
+    "label": "University of Warsaw, International Business Program (2026/27)",
+    "value": "EUR 4,200 a year",
+    "source": "https://rekrutacja.uw.edu.pl/files/pdf/tuition_fees_2026-2027_06.2026.pdf",
+    "quote": "INTERNATIONAL BUSINESS PROGRAM 4,200 EUR"
+   },
+   {
+    "label": "SGH Warsaw School of Economics, most English master's",
+    "value": "EUR 2,400 a semester paid in one go",
+    "source": "https://www.sgh.waw.pl/en/table-fees-graduate-studies",
+    "quote": "remaining programmes EUR 2,400 (one-time fee per semester)"
+   }
+  ],
+  "entry": {
+   "value": "You need a higher education diploma that gives access to master's study. Official pages do not say whether an Indian 3-year bachelor's is accepted. Ask the university before you apply.",
+   "source": "https://study.gov.pl/how-to-apply",
+   "quote": "Applicants to second-cycle studies need an appropriate higher education diploma."
+  },
+  "language": {
+   "value": "Proof of the language of study, at least B2 for certain foreign applicants.",
+   "source": "https://study.gov.pl/how-to-apply",
+   "quote": "proof of knowledge of the language of instruction at a minimum B2 level"
+  },
+  "english_taught": {
+   "value": "Yes. Universities offer programmes in Polish, English and some other languages.",
+   "source": "https://study.gov.pl/how-to-apply",
+   "quote": "International students can study in Polish, English"
+  },
+  "mba": null
+ },
+ "after_12th": {
+  "entry": {
+   "value": "A Class 12 certificate that gives access to higher education. Indian school documents for the visa must be apostilled. No national minimum score is published.",
+   "source": "https://study.gov.pl/how-to-apply",
+   "quote": "you will normally need a secondary school certificate"
+  },
+  "tuition": [
+   {
+    "label": "University of Warsaw, Business and Management bachelor's (English, 2026/27)",
+    "value": "EUR 4,000 a year",
+    "source": "https://rekrutacja.uw.edu.pl/files/pdf/tuition_fees_2026-2027_06.2026.pdf",
+    "quote": "BUSINESS AND MANAGEMENT 4,000 EUR"
+   },
+   {
+    "label": "Jagiellonian University, Medicine in English (6 years, 2026/27 intake)",
+    "value": "EUR 16,000 a year",
+    "source": "https://medschool.uj.edu.pl/practical-info/tuition-fees/",
+    "quote": "Medicine, Program in English one through six 16 000 Euro/year"
+   }
+  ],
+  "language": {
+   "value": "Polish or English, depending on the course. Certain foreign applicants must prove B2.",
+   "source": "https://study.gov.pl/how-to-apply",
+   "quote": "proof of knowledge of the language of instruction at a minimum B2 level"
+  }
+ },
+ "free": {
+  "answer": "No. Indian students normally pay fees; free study is for Polish-language full-time courses and only for foreigners with certain legal statuses (for example permanent residence or a Pole's Card).",
+  "source": "https://study.gov.pl/tuition-fees",
+  "quote": "tuition-free for Polish citizens and for foreign students who meet"
+ },
+ "without_ielts": {
+  "answer": "Often yes. The University of Warsaw accepts a school or degree document showing English was the only language of instruction, among other proofs. Each university sets its own list.",
+  "source": "https://rekrutacja.uw.edu.pl/files/pdf/Documents-knowledge_of_English_EN.pdf",
+  "quote": "a certificate confirming the language of instruction"
+ },
+ "medicine": {
+  "answer": "Yes. Jagiellonian University teaches medicine in English over 6 years. The fee for the 2026/27 intake is EUR 16,000 a year.",
+  "source": "https://medschool.uj.edu.pl/practical-info/tuition-fees/",
+  "quote": "Medicine, Program in English one through six 16 000 Euro/year"
+ },
+ "nursing": null,
+ "accommodation": {
+  "label": "University dormitory, per month",
+  "value": "PLN 500 to 1,200",
+  "source": "https://study.gov.pl/accommodation",
+  "quote": "university dormitory may cost approximately PLN 500–1,200 per month"
+ },
+ "spouse": {
+  "value": "Not automatic. Family may come on general rules with their own visa or permit, at the authority's discretion. A right to family reunification comes after at least 2 years of residence on study-type permits.",
+  "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-poland_en",
+  "quote": "Family members may accompany on general rules in a framework of"
+ },
+ "visa": {
+  "name": "National (D-type) visa for study",
+  "application_fee": {
+   "value": "₹21,120 (consular fee). Not refunded if refused. A VFS service charge may be extra.",
+   "source": "https://www.gov.pl/web/india/consular-fees",
+   "quote": "Administering an application for a national visa 21120"
+  },
+  "funds": [
+   {
+    "label": "Living costs listed on the India visa checklist",
+    "value": "PLN 701 a month (the checklist figure looks older than the 2025 rate below)",
+    "source": "https://www.vfsglobal.com/poland/india/pdf/checklist-d-study-eng-updated.pdf",
+    "quote": "required minimum for each month of the planned stay is 701 PLN/person"
+   },
+   {
+    "label": "Current living-cost level for residence permits (safer to plan on this)",
+    "value": "PLN 1,010 a month after housing costs, with no dependants",
+    "source": "https://mos.cudzoziemcy.gov.pl/en/question-and-answer-database/study-and-science",
+    "quote": "required level of funds to cover living costs is PLN 1010 per month"
+   },
+   {
+    "label": "Return travel",
+    "value": "PLN 2,500 minimum, on top of living costs",
+    "source": "https://www.vfsglobal.com/poland/india/pdf/checklist-d-study-eng-updated.pdf",
+    "quote": "returning to the country of origin in the amount of 2500 PLN"
+   },
+   {
+    "label": "Accommodation",
+    "value": "Extra. Show the cost of housing for the whole stay.",
+    "source": "https://www.vfsglobal.com/poland/india/pdf/checklist-d-study-eng-updated.pdf",
+    "quote": "additional funds to cover the cost of accommodation"
+   }
+  ],
+  "processing_time": {
+   "value": "15 days from submission; can be extended to 30 days, and longer if other checks are needed. Apply at least 15 days and at most 6 months before travel.",
+   "source": "https://www.gov.pl/web/india/d-type-national-visa---study2",
+   "quote": "A national visa is issued or refused within 15 days"
+  },
+  "age_limit": null,
+  "success_rate": null,
+  "work_while_studying": {
+   "value": "Students with a study visa or study residence permit at a higher education institution can work without a work permit.",
+   "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-poland_en",
+   "quote": "may perform work in Poland without the need to have a work permit"
+  },
+  "post_study": {
+   "value": "A one-time 9 month residence permit to look for work or start a business, for graduates of full-time studies. Graduates need no work permit.",
+   "source": "https://www.gov.pl/web/udsc-en/permit-for-temporary-residence--graduate",
+   "quote": "temporary residence for this purpose is granted only once, for 9 months"
+  },
+  "language_test": {
+   "value": "The India visa checklist is about admission, fees, education, insurance, housing and funds. The university sets the language proof.",
+   "source": "https://study.gov.pl/how-to-apply",
+   "quote": "proof of knowledge of the language of instruction at a minimum B2 level"
+  },
+  "documents": [
+   {
+    "item": "Passport valid 90 days beyond the visa, two blank pages, not older than 10 years",
+    "source": "https://www.vfsglobal.com/poland/india/pdf/checklist-d-study-eng-updated.pdf"
+   },
+   {
+    "item": "Signed visa application form and a 35x45 mm photo",
+    "source": "https://www.vfsglobal.com/poland/india/pdf/checklist-d-study-eng-updated.pdf"
+   },
+   {
+    "item": "Cover letter and checklist",
+    "source": "https://www.vfsglobal.com/poland/india/pdf/checklist-d-study-eng-updated.pdf"
+   },
+   {
+    "item": "Official admission certificate from the university",
+    "source": "https://www.vfsglobal.com/poland/india/pdf/checklist-d-study-eng-updated.pdf"
+   },
+   {
+    "item": "Proof of tuition payment",
+    "source": "https://www.vfsglobal.com/poland/india/pdf/checklist-d-study-eng-updated.pdf"
+   },
+   {
+    "item": "Class 12 or degree certificate apostilled by MEA",
+    "source": "https://www.vfsglobal.com/poland/india/pdf/checklist-d-study-eng-updated.pdf"
+   },
+   {
+    "item": "Proof of accommodation",
+    "source": "https://www.vfsglobal.com/poland/india/pdf/checklist-d-study-eng-updated.pdf"
+   },
+   {
+    "item": "Proof of funds for living costs, return and housing; notarised sponsor letter from parents if used",
+    "source": "https://www.vfsglobal.com/poland/india/pdf/checklist-d-study-eng-updated.pdf"
+   },
+   {
+    "item": "Travel medical insurance, at least EUR 30,000 cover",
+    "source": "https://www.vfsglobal.com/one-pager/poland/india/english/pdf/checklist-d-study-document.pdf"
+   }
+  ],
+  "steps": [
+   "Get admission and pay the fee",
+   "Apostille your Indian education documents",
+   "Register the study visa application on e-Konsulat",
+   "Submit at the embassy, consulate or visa centre for your state",
+   "Wait for the decision, then travel"
+  ],
+  "apply_where": {
+   "value": "Register on e-Konsulat, then submit in your consular district (New Delhi or Mumbai) as directed.",
+   "source": "https://www.gov.pl/web/india/d-type-national-visa---study2",
+   "quote": "registration of a study visa application is done through the e-Konsulat"
+  },
+  "common_refusal_reasons": null
+ },
+ "scholarships": [
+  {
+   "name": "Stefan Banach NAWA Programme",
+   "provider": "Polish National Agency for Academic Exchange (NAWA)",
+   "level": [
+    "PG"
+   ],
+   "amount": "PLN 2,500 a month",
+   "covers": "Monthly stipend for second-cycle (master's) study in Polish or English, with an optional one-year preparatory course",
+   "eligibility": "Citizens of listed countries including India; no Polish citizenship; English B2 for English courses",
+   "deadline": "May 8, 2026, 3:00 p.m. Warsaw time (or earlier if the application cap is reached)",
+   "cycle": "2026/27 intake; 2027 call not yet published",
+   "round": "closed",
+   "url": "https://nawa.gov.pl/images/Banach/2026/Banach-2026---Call-for-applications-EN.pdf",
+   "quote": "The monthly scholarship amounts to PLN 2,500 per month",
+   "indian_eligibility_quote": "Georgia, India, Indonesia, Iraq, Iran, Jordan, Kazakhstan, Kenya"
+  }
+ ]
+}

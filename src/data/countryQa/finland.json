@@ -1,0 +1,225 @@
+{
+ "country": "finland",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "Two years full time",
+   "source": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+   "quote": "two years full-time study for master’s degree"
+  },
+  "tuition": [
+   {
+    "label": "National typical range",
+    "value": "EUR 9,000 to 20,000 a year",
+    "source": "https://www.studyinfinland.fi/faq",
+    "quote": "Tuition fees typically range from €9,000 to €20,000 per year"
+   },
+   {
+    "label": "University of Helsinki master's",
+    "value": "EUR 13,000, 15,000 or 18,000 a year",
+    "source": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+    "quote": "13,000, 15,000 and 18,000 EUR per academic year"
+   },
+   {
+    "label": "Application fee",
+    "value": "EUR 100 for non-EU/EEA applicants",
+    "source": "https://www.studyinfinland.fi/faq",
+    "quote": "you need to pay an application fee of 100€"
+   }
+  ],
+  "entry": {
+   "value": "A relevant bachelor's degree. Universities of applied sciences also need at least two years of work experience. No India rule on 3-year degrees was found.",
+   "source": "https://www.studyinfinland.fi/faq",
+   "quote": "For a master’s degree, you need a relevant bachelor’s degree"
+  },
+  "language": {
+   "value": "IELTS, TOEFL or another accepted proof; scores and exemptions vary by university.",
+   "source": "https://www.studyinfinland.fi/faq",
+   "quote": "Finnish universities may require IELTS, TOEFL or another accepted form"
+  },
+  "english_taught": {
+   "value": "About 600 English-taught bachelor's and master's programmes",
+   "source": "https://www.studyinfinland.fi/faq",
+   "quote": "Finland offers around 600 English-taught bachelor’s and master’s degree programmes"
+  },
+  "mba": null
+ },
+ "after_12th": {
+  "entry": {
+   "value": "An upper secondary qualification that gives eligibility for higher education. Programmes may add requirements and entrance tests.",
+   "source": "https://www.studyinfinland.fi/faq",
+   "quote": "you generally need an upper secondary qualification that gives you eligibility"
+  },
+  "tuition": [
+   {
+    "label": "National typical range",
+    "value": "EUR 9,000 to 20,000 a year",
+    "source": "https://www.studyinfinland.fi/faq",
+    "quote": "Tuition fees typically range from €9,000 to €20,000 per year"
+   },
+   {
+    "label": "University of Helsinki bachelor's (English)",
+    "value": "EUR 13,000 a year",
+    "source": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+    "quote": "bachelor's programmes is 13,000 EUR per academic year"
+   }
+  ],
+  "language": {
+   "value": "Set by each university; English proof such as IELTS or TOEFL may be asked.",
+   "source": "https://www.studyinfinland.fi/faq",
+   "quote": "depend on the university and programme"
+  }
+ },
+ "free": {
+  "answer": "No. Indian students generally pay EUR 9,000 to 20,000 a year for English-taught bachelor's and master's; doctoral study has no tuition fee.",
+  "source": "https://www.studyinfinland.fi/faq",
+  "quote": "generally need to pay tuition fees for English-taught bachelor’s and master’s"
+ },
+ "without_ielts": {
+  "answer": "It depends on the university: TOEFL or other accepted proof may be used, and some applicants are exempt. Check the programme page.",
+  "source": "https://www.studyinfinland.fi/faq",
+  "quote": "The accepted tests, minimum scores and exemptions depend on the university"
+ },
+ "medicine": {
+  "answer": "No. Medicine is taught only in Finnish or Swedish.",
+  "source": "https://www.studyinfinland.fi/faq",
+  "quote": "Some fields, such as medicine, are available only in Finnish or Swedish."
+ },
+ "nursing": null,
+ "accommodation": {
+  "label": "Room in a shared student flat",
+  "value": "EUR 200 to 380 a month",
+  "source": "https://www.studyinfinland.fi/faq",
+  "quote": "Rooms in shared student apartments typically cost €200–€380 per month."
+ },
+ "spouse": {
+  "value": "Yes, eligible family members can apply and must meet the money requirement. Family reunification rules for students change on 5 April 2027.",
+  "source": "https://www.studyinfinland.fi/faq",
+  "quote": "Eligible family members of a student can apply for a residence permit"
+ },
+ "visa": {
+  "name": "Residence permit for studies (Migri)",
+  "application_fee": null,
+  "funds": [
+   {
+    "label": "Living costs",
+    "value": "EUR 800 a month, EUR 9,600 in your bank account for studies of a year or longer. Tuition is separate.",
+    "source": "https://studies.helsinki.fi/instructions/article/residence-permit-degree-students",
+    "quote": "you must have EUR 9,600 in your bank account"
+   }
+  ],
+  "processing_time": {
+   "value": "Migri states a 90 day maximum; University of Helsinki warns it may take longer and the whole process several months.",
+   "source": "https://studies.helsinki.fi/instructions/article/residence-permit-degree-students",
+   "quote": "processing time may take longer than Migri's stated 90 day maximum"
+  },
+  "age_limit": null,
+  "success_rate": null,
+  "work_while_studying": {
+   "value": "Average of up to 30 hours a week",
+   "source": "https://www.studyinfinland.fi/faq",
+   "quote": "work in paid employment for an average of up to 30 hours"
+  },
+  "post_study": {
+   "value": "Two-year permit to seek work or start a business after graduation",
+   "source": "https://www.studyinfinland.fi/admissions/student-residence-permit",
+   "quote": "you can apply for a two-year permit to seek work"
+  },
+  "language_test": null,
+  "documents": [
+   {
+    "item": "University acceptance letter",
+    "source": "https://studies.helsinki.fi/instructions/article/residence-permit-degree-students"
+   },
+   {
+    "item": "Proof of living funds",
+    "source": "https://studies.helsinki.fi/instructions/article/residence-permit-degree-students"
+   },
+   {
+    "item": "Health insurance",
+    "source": "https://studies.helsinki.fi/instructions/article/residence-permit-degree-students"
+   },
+   {
+    "item": "Tuition fee proof",
+    "source": "https://studies.helsinki.fi/instructions/article/residence-permit-degree-students"
+   },
+   {
+    "item": "Passport and passport photo",
+    "source": "https://studies.helsinki.fi/instructions/article/residence-permit-degree-students"
+   },
+   {
+    "item": "Guardian consent if under 18",
+    "source": "https://studies.helsinki.fi/instructions/article/residence-permit-degree-students"
+   },
+   {
+    "item": "Translations into Finnish, Swedish or English where needed",
+    "source": "https://studies.helsinki.fi/instructions/article/residence-permit-degree-students"
+   }
+  ],
+  "steps": [
+   "Get accepted by a Finnish institution",
+   "Apply online in EnterFinland and pay",
+   "Book identification at the embassy, consulate or VFS early",
+   "Wait for the decision",
+   "Travel after the residence permit card arrives (unless you have a D visa)"
+  ],
+  "apply_where": {
+   "value": "Online on Migri's EnterFinland service, from outside Finland, then identification in person.",
+   "source": "https://studies.helsinki.fi/instructions/article/residence-permit-degree-students",
+   "quote": "Apply for your residence permit abroad, not in Finland."
+  },
+  "common_refusal_reasons": null
+ },
+ "scholarships": [
+  {
+   "name": "Aalto University Excellence Scholarship",
+   "provider": "Aalto University",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "Full tuition fee waiver for the normal study time",
+   "covers": "Tuition only",
+   "eligibility": "Fee-paying (non-EU/EEA) applicants, merit based, applied for with admission. Very limited number.",
+   "deadline": "With the master's application",
+   "cycle": "2027",
+   "round": "open",
+   "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+   "quote": "tuition fee waivers that cover the full tuition fee",
+   "indian_eligibility_quote": "a very limited number of scholarships to fee-paying students"
+  },
+  {
+   "name": "University of Helsinki Scholarship Programme",
+   "provider": "University of Helsinki",
+   "level": [
+    "PG"
+   ],
+   "amount": "50% or 100% tuition fee waiver; most are 50%",
+   "covers": "Tuition only",
+   "eligibility": "Fee-paying master's applicants with excellent results",
+   "deadline": "With the master's application",
+   "cycle": "2027 intake",
+   "round": "standing",
+   "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
+   "quote": "tuition fee waivers, waiving the tuition fee for 50 % or 100 %",
+   "indian_eligibility_quote": "aimed for students from outside the EU/EEA who are liable"
+  },
+  {
+   "name": "University of Oulu partial tuition fee waivers (second year onwards)",
+   "provider": "University of Oulu",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "Partial waiver, amount varies by programme",
+   "covers": "Part of tuition from year two",
+   "eligibility": "At least 60 ECTS completed in the preceding year",
+   "deadline": "Ask the university",
+   "cycle": "From year two",
+   "round": "standing",
+   "url": "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants",
+   "quote": "Partial Tuition Fee Waiver Scholarships are available from the second year onwards.",
+   "indian_eligibility_quote": "Tuition fee is charged from the non-EU/EEA students"
+  }
+ ]
+}

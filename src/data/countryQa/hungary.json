@@ -1,0 +1,191 @@
+{
+ "country": "hungary",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "Usually 2 years (ELTE MSc Computer Science: 4 semesters, 120 ECTS)",
+   "source": "https://apply.elte.hu/courses/course/152-msc-computer-science",
+   "quote": "4 semesters (2years) (120 ECTS )"
+  },
+  "tuition": [
+   {
+    "label": "ELTE, MSc Computer Science (public university)",
+    "value": "EUR 3,200 a semester; application fee EUR 150",
+    "source": "https://apply.elte.hu/courses/course/152-msc-computer-science",
+    "quote": "€3,200 per semester"
+   }
+  ],
+  "entry": {
+   "value": "A bachelor's-level degree. Some courses ask for a minimum number of subject credits. Ask the university.",
+   "source": "https://apply.elte.hu/courses/course/152-msc-computer-science",
+   "quote": "Bachelor-level degree"
+  },
+  "language": {
+   "value": "English at B2 level for ELTE's MSc Computer Science",
+   "source": "https://apply.elte.hu/courses/course/152-msc-computer-science",
+   "quote": "Minimum level of language proficiency (oral) (A1-C2): B2"
+  },
+  "english_taught": {
+   "value": "Yes. Many degrees are taught mostly in English; some are in Hungarian or other languages.",
+   "source": "https://apply.stipendiumhungaricum.hu/contents/content/18-call-applications---babsc-mamsc",
+   "quote": "mostly in the English language"
+  },
+  "mba": null
+ },
+ "after_12th": {
+  "entry": {
+   "value": "A secondary school certificate (Class 12). Medicine and nursing need science subjects and have entrance exams.",
+   "source": "https://apply.u-szeged.hu/en_GB/courses/course/266-bscn-nurse",
+   "quote": "High school / secondary education (or higher)"
+  },
+  "tuition": [
+   {
+    "label": "Semmelweis University, General Medicine (English, 6 years, 2027 intake)",
+    "value": "EUR 9,340 a semester plus one-time fees",
+    "source": "https://semmelweis.hu/admission/programs/medicine/",
+    "quote": "9340 EUR / semester + one time fees"
+   },
+   {
+    "label": "University of Szeged, BSc Nursing (English)",
+    "value": "EUR 3,500 a semester; application fee EUR 300",
+    "source": "https://apply.u-szeged.hu/en_GB/courses/course/266-bscn-nurse",
+    "quote": "€3,500 per semester"
+   }
+  ],
+  "language": {
+   "value": "English B2 for English courses, tested in the entrance exam at some universities",
+   "source": "https://apply.u-szeged.hu/en_GB/courses/course/266-bscn-nurse",
+   "quote": "intermediate level: B2"
+  }
+ },
+ "free": {
+  "answer": "No. Indian students pay tuition at public universities unless they win a scholarship such as Stipendium Hungaricum, which waives tuition.",
+  "source": "https://apply.stipendiumhungaricum.hu/contents/content/18-call-applications---babsc-mamsc",
+  "quote": "exemption from the payment of tuition fee"
+ },
+ "without_ielts": {
+  "answer": "Often yes. ELTE's Computer Science MSc prefers an English exam but does not require it and accepts any certificate. The residence permit also accepts a certificate of earlier study in a foreign language. Check each course.",
+  "source": "https://apply.elte.hu/courses/course/152-msc-computer-science",
+  "quote": "English language exams are preferred (but not required) and any certificate is accepted"
+ },
+ "medicine": {
+  "answer": "Yes. Semmelweis University teaches General Medicine in English over 6 years at EUR 9,340 a semester (2027 intake).",
+  "source": "https://semmelweis.hu/admission/programs/medicine/",
+  "quote": "6 years (12 semesters) - full time"
+ },
+ "nursing": {
+  "value": "Yes. The University of Szeged BSc Nursing runs 8 semesters at EUR 3,500 a semester. Applicants need Biology, Chemistry, Physics, Maths and English.",
+  "source": "https://apply.u-szeged.hu/en_GB/courses/course/266-bscn-nurse",
+  "quote": "8 semesters (240 ECTS )"
+ },
+ "accommodation": {
+  "label": "University of Pécs dormitory, per month",
+  "value": "HUF 79,900 to 103,600",
+  "source": "https://international.pte.hu/admission/prepare-your-stay/housing",
+  "quote": "Szántó Dormitory wing D 79 900 HUF"
+ },
+ "spouse": {
+  "value": "No. A student residence permit holder cannot be given a family reunification permit for a spouse.",
+  "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-hungary_en",
+  "quote": "shall not be granted a residence permit for the purpose of family reunification"
+ },
+ "visa": {
+  "name": "Residence permit for the purpose of studies (includes the entry visa)",
+  "application_fee": {
+   "value": "EUR 110 when applying at a Hungarian mission. Stipendium Hungaricum holders may be exempt.",
+   "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-hungary_en",
+   "quote": "a residence permit is EUR 110"
+  },
+  "funds": [
+   {
+    "label": "Proof of funds",
+    "value": "No fixed amount is published. Show enough to live and to return home.",
+    "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-hungary_en",
+    "quote": "demonstrate sufficient financial means for your intended stay"
+   }
+  ],
+  "processing_time": {
+   "value": "ELTE says a decision is usually made within 30 days. Apply early.",
+   "source": "https://www.elte.hu/en/dstore/document/49550/Residence_Permit_Factsheet.pdf",
+   "quote": "is usually made within 30 days"
+  },
+  "age_limit": null,
+  "success_rate": null,
+  "work_while_studying": {
+   "value": "Up to 30 hours a week in term time, and full time for up to 90 days a year outside it",
+   "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-hungary_en",
+   "quote": "maximum thirty hours weekly"
+  },
+  "post_study": {
+   "value": "After completing studies you can apply for a residence permit to seek a job or start a business.",
+   "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-hungary_en",
+   "quote": "residence permit for seeking a job or starting a business"
+  },
+  "language_test": {
+   "value": "Show language skills, for example a certificate or proof of earlier study in that language. No set test or score.",
+   "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-hungary_en",
+   "quote": "official certificate of previous studies pursued in a foreign language"
+  },
+  "documents": [
+   {
+    "item": "Admission certificate or student status document",
+    "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-hungary_en"
+   },
+   {
+    "item": "Language certificate or proof of earlier study in the language",
+    "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-hungary_en"
+   },
+   {
+    "item": "Passport valid for the intended stay",
+    "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-hungary_en"
+   },
+   {
+    "item": "Proof of accommodation",
+    "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-hungary_en"
+   },
+   {
+    "item": "Health insurance",
+    "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-hungary_en"
+   },
+   {
+    "item": "Proof of funds, including return travel",
+    "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-hungary_en"
+   }
+  ],
+  "steps": [
+   "Get an admission letter",
+   "E-mail the Embassy in New Delhi or the Consulate in Mumbai for an appointment",
+   "Apply for the residence permit with documents and EUR 110",
+   "Travel on the entry visa",
+   "Collect the residence permit card in Hungary"
+  ],
+  "apply_where": {
+   "value": "Embassy of Hungary in New Delhi (appointments by e-mail: visahungary.del@mfa.gov.hu) or the Consulate in Mumbai, by jurisdiction",
+   "source": "https://newdelhi.mfa.gov.hu/en/1_1-General-consular-information",
+   "quote": "Appointments for all other type of administrative proceedings shall be requested"
+  },
+  "common_refusal_reasons": null
+ },
+ "scholarships": [
+  {
+   "name": "Stipendium Hungaricum",
+   "provider": "Government of Hungary (Tempus Public Foundation). India's sending partner is the University Grants Commission (UGC).",
+   "level": [
+    "UG",
+    "PG",
+    "PhD"
+   ],
+   "amount": "Tuition waived; HUF 43,700 monthly stipend (bachelor's and master's); free dorm place or HUF 40,000 a month; medical insurance",
+   "covers": "Tuition, a small living stipend, housing support and insurance. It does not cover all living costs.",
+   "eligibility": "Citizens of a sending partner country applying through that partner; at least 18 by 31 August 2027. Check which study levels India's quota offers.",
+   "deadline": "1 February 2027, 2 p.m. CET (extended from 15 January). UGC may set its own date.",
+   "cycle": "2027/28",
+   "round": "open",
+   "url": "https://apply.stipendiumhungaricum.hu/news/archive",
+   "quote": "deadline for the 2027/2028 academic year has been extended to 1 February 2027",
+   "indian_eligibility_quote": "India University Grants Commission",
+   "provisions_source": "https://apply.stipendiumhungaricum.hu/contents/content/18-call-applications---babsc-mamsc",
+   "partner_source": "https://apply.stipendiumhungaricum.hu/contents/content/33-sending-partners"
+  }
+ ]
+}

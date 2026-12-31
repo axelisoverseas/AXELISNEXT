@@ -1,0 +1,182 @@
+{
+ "country": "belgium",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "60 to 120 ECTS credits, that is one or two years full time",
+   "source": "https://www.studyinflanders.be/higher-education-in-flanders",
+   "quote": "A master's degree (60-120 ECTS)"
+  },
+  "tuition": [
+   {
+    "label": "Flemish public universities, non-EU/EEA, full-time programme (2026-27). Arts schools cost more.",
+    "value": "EUR 5,300 to 12,000 a year",
+    "source": "https://www.studyinflanders.be/practical-information/tuition-fees",
+    "quote": "For Non-EU/EEA nationals: Full-time programme: 5,300 euro - 12,000 euro"
+   }
+  ],
+  "entry": {
+   "value": "A bachelor's degree. Foreign degrees are assessed programme by programme, so if yours is a 3-year degree, ask the university before you apply.",
+   "source": "https://www.kuleuven.be/english/apply",
+   "quote": "a bachelor’s degree grants access to master’s programmes"
+  },
+  "language": {
+   "value": "English test such as TOEFL iBT (KU Leuven minimum 79) or IELTS Academic for English programmes",
+   "source": "https://www.kuleuven.be/english/apply/language-requirements/english-proficiency-tests",
+   "quote": "The minimum overall score is 79."
+  },
+  "english_taught": {
+   "value": "Yes. Most English-taught programmes in Flanders are at master's level.",
+   "source": "https://www.studyinflanders.be/higher-education-in-flanders",
+   "quote": "Most English taught programmes in Flemish higher education are at master's level."
+  },
+  "mba": null
+ },
+ "after_12th": {
+  "entry": {
+   "value": "A school leaving certificate that would admit you to a comparable university course in India. If India needs an entrance exam for that course, that applies too. Visa applicants must apply for admission.",
+   "source": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/academic-bachelor/admission-requirements/",
+   "quote": "secondary school degree which entitles you to enrol in a comparable programme"
+  },
+  "tuition": [
+   {
+    "label": "Flemish public universities, non-EU/EEA, full-time programme (2026-27)",
+    "value": "EUR 5,300 to 12,000 a year",
+    "source": "https://www.studyinflanders.be/practical-information/tuition-fees",
+    "quote": "For Non-EU/EEA nationals: Full-time programme: 5,300 euro - 12,000 euro"
+   }
+  ],
+  "language": {
+   "value": "Many bachelor's courses are in Dutch and need Dutch proof; English courses need English proof",
+   "source": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/academic-bachelor/admission-requirements/",
+   "quote": "courses taught in Dutch at a secondary school"
+  }
+ },
+ "free": {
+  "answer": "No. Non-EU students at Flemish public universities pay about EUR 5,300 to 12,000 a year.",
+  "source": "https://www.studyinflanders.be/practical-information/tuition-fees",
+  "quote": "For Non-EU/EEA nationals: Full-time programme: 5,300 euro - 12,000 euro"
+ },
+ "without_ielts": {
+  "answer": "IELTS itself is not the only option: KU Leuven also accepts TOEFL iBT. But an earlier English-taught degree from India does not exempt you; the exemption covers only six countries, such as the UK and USA.",
+  "source": "https://www.kuleuven.be/english/apply/language-requirements/english-proficiency-tests",
+  "quote": "must submit one of the tests mentioned below"
+ },
+ "medicine": {
+  "answer": "Not realistically in English. At the University of Antwerp medicine is taught in Dutch, the bachelor's is 180 credits, and there is no English programme.",
+  "source": "https://www.uantwerpen.be/en/about-uantwerp/faculties/faculty-medicine-health-sciences/education/international/exchange-students/medicine/faqs/",
+  "quote": "We do not offer an English programme"
+ },
+ "nursing": null,
+ "accommodation": {
+  "label": "Student accommodation in Flanders or Brussels, per month",
+  "value": "EUR 450 to 600",
+  "source": "https://www.studyinflanders.be/practical-information/cost-of-living",
+  "quote": "Accommodation (between €450 and €600/month)"
+ },
+ "spouse": {
+  "value": "Possible. Family members may stay if they meet the family reunification conditions.",
+  "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-belgium_en",
+  "quote": "if they meet the conditions for family reunification"
+ },
+ "visa": {
+  "name": "Long-stay D visa for study",
+  "application_fee": {
+   "value": "Handling fee EUR 250, paid in rupees. An extra contribution fee to the Immigration Office may apply, and VFS charges ₹2,750. No refund if refused.",
+   "source": "https://india.diplomatie.belgium.be/en/travel-belgium/visa-belgium/visa-belgium-if-you-live-india",
+   "quote": "For a long term stay visa (D) the handling fee is 250 euro"
+  },
+  "funds": [
+   {
+    "label": "Living funds, 2026-27 (from a Belgian embassy checklist; the older India checklist still says EUR 730)",
+    "value": "EUR 1,062 a month",
+    "source": "https://lebanon.diplomatie.belgium.be/sites/default/files/2026-04/Checklist%20-%20Long%20stay%20Academic%20Visa%2008.04.2026_1.pdf",
+    "quote": "amount is 1.062€/month"
+   }
+  ],
+  "processing_time": null,
+  "age_limit": null,
+  "success_rate": null,
+  "work_while_studying": {
+   "value": "Up to 20 hours a week in term, and no limit in school holidays",
+   "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-belgium_en",
+   "quote": "You can work up to 20 hours a week"
+  },
+  "post_study": {
+   "value": "You may ask to stay up to 12 months to look for work or start a company",
+   "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-belgium_en",
+   "quote": "for a maximum of 12 months, in order to look for work"
+  },
+  "language_test": {
+   "value": "The visa list does not ask for a language test; the university does.",
+   "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-belgium_en",
+   "quote": "proof of enrolment in the educational institution"
+  },
+  "documents": [
+   {
+    "item": "Passport",
+    "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-belgium_en"
+   },
+   {
+    "item": "Medical certificate",
+    "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-belgium_en"
+   },
+   {
+    "item": "Certificate of no criminal convictions (age 18 or over)",
+    "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-belgium_en"
+   },
+   {
+    "item": "Proof of payment of the administrative contribution (some scholarship holders exempt)",
+    "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-belgium_en"
+   },
+   {
+    "item": "Proof of enrolment or entrance exam registration",
+    "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-belgium_en"
+   },
+   {
+    "item": "Proof of sufficient means",
+    "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-belgium_en"
+   },
+   {
+    "item": "Health insurance",
+    "source": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-belgium_en"
+   },
+   {
+    "item": "Visa application form, 2 photos, 1 original and 2 copy sets; apostille on sponsor family documents",
+    "source": "https://inde.diplomatie.belgium.be/sites/default/files/2023-09/Visa%20D%20for%20students%20(1).pdf"
+   }
+  ],
+  "steps": [
+   "Get admission",
+   "Pay the contribution fee if it applies to you",
+   "Fill in the form online and submit at the VFS centre",
+   "Wait for the Immigration Office decision",
+   "After arrival, register at the town hall within 8 working days"
+  ],
+  "apply_where": {
+   "value": "Belgian Visa Application Centre (VFS) in India, after filling in the form online",
+   "source": "https://india.diplomatie.belgium.be/en/travel-belgium/visa-belgium/visa-belgium-if-you-live-india",
+   "quote": "submitted electronically to the VFS Visa Application Center"
+  },
+  "common_refusal_reasons": null
+ },
+ "scholarships": [
+  {
+   "name": "Master Mind Scholarship",
+   "provider": "Government of Flanders",
+   "level": [
+    "PG"
+   ],
+   "amount": "EUR 5,375 or 10,750 per academic year, depending on the university. KU Leuven states EUR 10,750 for the whole programme.",
+   "covers": "A grant plus the EU tuition rate for the master's",
+   "eligibility": "All nationalities except Russian; high marks; previous degree from outside Flanders. You apply through the host university.",
+   "deadline": "KU Leuven: 15 January 2027, 23:59 CET. University of Antwerp: 1 February 2027. Other universities differ.",
+   "cycle": "2027/28",
+   "round": "open",
+   "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+   "quote": "A Master Mind Scholarship awards a grant of €5.375 or €10.750 per academic year",
+   "indian_eligibility_quote": "All nationalities are eligible, with the exception of Russian nationals",
+   "eligibility_source": "https://www.kuleuven.be/scholarships/year/2027-2028/master-mind-scholarship"
+  }
+ ]
+}

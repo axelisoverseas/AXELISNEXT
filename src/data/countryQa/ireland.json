@@ -1,0 +1,200 @@
+{
+ "country": "ireland",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "Taught master's are usually 1 year full time (90 credits).",
+   "source": "https://www.universityofgalway.ie/courses/taught-postgraduate-courses/international-management.html",
+   "quote": "1 year, full-time"
+  },
+  "tuition": [
+   {
+    "label": "University College Cork, MSc Business Economics, non-EU, 2027/28",
+    "value": "EUR 21,914",
+    "source": "https://www.ucc.ie/en/financeoffice/fees/schedules/postgraduateeuandinternationalfees202728/",
+    "quote": "€21,914"
+   },
+   {
+    "label": "University of Galway, MSc Marketing Practice, non-EU, 2027/28",
+    "value": "EUR 22,250 per year",
+    "source": "https://www.universityofgalway.ie/courses/fees-and-funding/fees.html",
+    "quote": "€22,250 p.a. 2027/28"
+   }
+  ],
+  "entry": {
+   "value": "A bachelor's degree. Galway asks Indian applicants for 55% (2:2), 65% (2:1) or 75% (first), lower for top 100 NIRF institutions. NCI asks 60% or higher. These pages do not say whether a 3-year degree is enough for every course.",
+   "source": "https://www.universityofgalway.ie/global-galway/studyinireland/yourcountry/india/",
+   "quote": "Bachelors degree"
+  },
+  "language": {
+   "value": "University of Galway: IELTS at least 6.5 overall, no section below 6.0.",
+   "source": "https://www.universityofgalway.ie/global-galway/studyinireland/entryrequirements/",
+   "quote": "IELTS score of at least 6.5 overall"
+  },
+  "english_taught": {
+   "value": "Courses are taught in English.",
+   "source": "https://www.educationinireland.com/en/plan-your-study-abroad/student-visas",
+   "quote": "through the English language"
+  },
+  "mba": {
+   "value": "University of Galway MBA: EUR 18,300 a year shown as the higher fee (2026/27), against EUR 16,300 the lower. Check which applies to your mode.",
+   "source": "https://www.universityofgalway.ie/courses/fees-and-funding/fees.html",
+   "quote": "€18,300 p.a. (€18,405 p.a. including levy) 2026/27"
+  }
+ },
+ "after_12th": {
+  "entry": {
+   "value": "Yes at many courses. Galway asks Class 12 (state board, CISCE or CBSE) bands of 65% to 85%. NCI asks 70% or above. A foundation year is possible from 50%.",
+   "source": "https://www.universityofgalway.ie/global-galway/studyinireland/yourcountry/india/",
+   "quote": "Class 12th (state boards of education, CISCE or CBSE)"
+  },
+  "tuition": [
+   {
+    "label": "UCC Commerce and similar, non-EU undergraduate, 2026/27",
+    "value": "EUR 21,700 per year plus EUR 210",
+    "source": "https://www.ucc.ie/en/financeoffice/fees/schedules/internationalundergraduatefees202627/",
+    "quote": "€21,700"
+   },
+   {
+    "label": "UCC Civil Engineering BE, non-EU, 2026/27",
+    "value": "EUR 27,000 per year",
+    "source": "https://www.ucc.ie/en/financeoffice/fees/schedules/internationalundergraduatefees202627/",
+    "quote": "€27,000"
+   },
+   {
+    "label": "UCC Nursing BSc, non-EU, 2026/27",
+    "value": "EUR 24,400 per year",
+    "source": "https://www.ucc.ie/en/financeoffice/fees/schedules/internationalundergraduatefees202627/",
+    "quote": "€24,400"
+   }
+  ],
+  "language": {
+   "value": "IELTS 6.5 at Galway, or another listed test or recognised school exam.",
+   "source": "https://www.universityofgalway.ie/global-galway/studyinireland/entryrequirements/",
+   "quote": "Students can show their English language ability in one of the"
+  }
+ },
+ "free": {
+  "answer": "No. The Free Fees Initiative is for eligible EU, EEA, Swiss and UK residents who meet nationality rules, so Indian students pay full non-EU fees.",
+  "source": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
+  "quote": "ordinarily resident in an EU/EEA/Swiss State/United Kingdom for at least three"
+ },
+ "without_ielts": {
+  "answer": "University of Galway may accept a medium of instruction letter from a first or second degree taught and examined entirely in English, within the last 2 years.",
+  "source": "https://www.universityofgalway.ie/global-galway/studyinireland/entryrequirements/",
+  "quote": "may be permitted to submit a letter confirming this in place"
+ },
+ "medicine": {
+  "answer": "Yes, in English. Non-EU undergraduate medicine fee at UCC was EUR 52,100 (2026/27); Galway lists EUR 55,000 a year; graduate entry medicine at UCC EUR 56,100 and at Limerick EUR 56,600. UCC takes medicine applications only through designated agents.",
+  "source": "https://www.ucc.ie/en/financeoffice/fees/schedules/internationalundergraduatefees202627/",
+  "quote": "Medicine - MB, BCh, BAO - CK701"
+ },
+ "nursing": {
+  "value": "UCC BSc Nursing, non-EU: EUR 24,400 a year (2026/27). MSc Nursing for non-EU applicants only: EUR 21,414 (2027/28, 1 year).",
+  "source": "https://www.ucc.ie/en/financeoffice/fees/schedules/postgraduateeuandinternationalfees202728/",
+  "quote": "Nursing (for Non-EU Applicants only) - MSc"
+ },
+ "accommodation": {
+  "label": "University College Cork estimate, monthly",
+  "value": "Shared private house EUR 700 to 900 (bills not included); on campus EUR 800 to 1,030",
+  "source": "https://www.ucc.ie/en/international/studentinfohub/beforeyouarrive/costofliving/",
+  "quote": "€700, €900 (bills not included)"
+ },
+ "spouse": {
+  "value": "No, in general. Non-EEA students have no right to bring family. Partners and children can apply in their own right only.",
+  "source": "https://www.citizensinformation.ie/en/moving-country/moving-to-ireland/studying-in-ireland/immigration-nonEEA-students/",
+  "quote": "non-EEA students coming to Ireland have no right to bring their family"
+ },
+ "visa": {
+  "age_limit": null,
+  "success_rate": null,
+  "spouse": {
+   "value": "No, in general. Non-EEA students have no right to bring family. Partners and children can apply in their own right only.",
+   "source": "https://www.citizensinformation.ie/en/moving-country/moving-to-ireland/studying-in-ireland/immigration-nonEEA-students/",
+   "quote": "non-EEA students coming to Ireland have no right to bring their family"
+  }
+ },
+ "scholarships": [
+  {
+   "name": "Government of Ireland International Education Scholarship",
+   "provider": "Higher Education Authority",
+   "level": [
+    "PG",
+    "PhD"
+   ],
+   "amount": "EUR 10,000 stipend plus full fee waiver, one year",
+   "covers": "Master's, PG diploma or PhD (NFQ 9 or 10)",
+   "eligibility": "Domicile outside EU/EEA, Switzerland and UK; offer from an eligible Irish institution",
+   "deadline": "2026 call closed 12 March 2026. 2027 call dates not yet published.",
+   "cycle": "2027 call pending",
+   "round": "closed",
+   "url": "https://hea.ie/assets/uploads/2026/01/2026-GOI-IES-FAQs_Updated_28-January-2026.pdf",
+   "quote": "The GOI-IES scholarship provides a €10,000 stipend",
+   "indian_eligibility_quote": "Have a domiciliary of origin outside the EU/EEA, Switzerland and the United"
+  },
+  {
+   "name": "NCI Masters Academic Scholarship (India)",
+   "provider": "National College of Ireland",
+   "level": [
+    "PG"
+   ],
+   "amount": "EUR 3,000 (60 to 74.99%) or EUR 5,000 (75% or more)",
+   "covers": "Fee reduction on master's",
+   "eligibility": "Applicants from India with an honours bachelor's degree",
+   "deadline": "Ask NCI for the date",
+   "cycle": null,
+   "round": "standing",
+   "url": "https://www.ncirl.ie/Students/International/Your-Country/India",
+   "quote": "€5,000 Scholarship",
+   "indian_eligibility_quote": "Bachelor Honours Degree with an overall result of 75% or above"
+  },
+  {
+   "name": "College of Science and Engineering Global Scholarships",
+   "provider": "University of Galway",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "EUR 2,000 to 5,000 a year, and some EUR 10,000 excellence awards",
+   "covers": "Fee support",
+   "eligibility": "Eligible countries vary by scheme; check India for your programme",
+   "deadline": "Ask the university for the date",
+   "cycle": "2027/28",
+   "round": "standing",
+   "url": "https://www.universityofgalway.ie/global-galway/globalscholarships/collegeofscienceandengineeringglobalscholarships/",
+   "quote": "Three Excellence scholarships worth €10,000 per year, per programme.",
+   "indian_eligibility_quote": null
+  },
+  {
+   "name": "J N Tata Endowment Loan Scholarship",
+   "provider": "J N Tata Endowment (Tata Trusts)",
+   "level": [
+    "PG",
+    "PhD"
+   ],
+   "amount": "Up to ₹20 lakh, at 2% simple interest a year",
+   "covers": "A loan, not a grant. Selected scholars may also get a travel grant and gift award.",
+   "eligibility": "Indian citizen, not older than 45 on 30 June 2027, graduate of a recognised Indian university with at least 60%",
+   "deadline": "Applications open 4 January to 25 March 2027",
+   "cycle": "Fall 2027 to Spring 2028",
+   "round": "opens",
+   "url": "https://jntataendowment.org/faqs/",
+   "quote": "Applications for the Loan Scholarships will be open from 4th January",
+   "indian_eligibility_quote": "An Indian citizen and, ii) be not older than 45 years"
+  }
+ ],
+ "test_fees": [
+  {
+   "label": "IELTS Academic test fee in India (IDP centre, Mumbai)",
+   "value": "₹19,000",
+   "source": "https://ielts.org/test-centres/idp-education-india-mumbai",
+   "quote": "₹19,000.00"
+  },
+  {
+   "label": "TOEFL iBT registration fee in India",
+   "value": "₹15,729",
+   "source": "https://www.in.ets.org/toefl/test-takers/ibt/register/fees.html",
+   "quote": "TOEFL iBT Test Registration"
+  }
+ ]
+}

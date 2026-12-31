@@ -1,0 +1,215 @@
+{
+ "country": "south-korea",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "Master's programmes last 2 years or more.",
+   "source": "https://www.studyinkorea.go.kr/en/plan/educationSystem.do",
+   "quote": "Master’s Degree Programs : 2 years or more."
+  },
+  "tuition": [
+   {
+    "label": "Graduate programmes, national and public university average (Study in Korea, printed as annual)",
+    "value": "KRW 2,481,808. This looks low: Seoul National University charged KRW 3.3 to 4.0 million per semester in 2018. Check the university fee page.",
+    "source": "https://www.studyinkorea.go.kr/en/plan/abroadExpenses.do",
+    "quote": "National and Public Average KRW 2,481,807.9"
+   },
+   {
+    "label": "Graduate programmes, private university average (Study in Korea, printed as annual)",
+    "value": "KRW 4,434,681. Check the university fee page.",
+    "source": "https://www.studyinkorea.go.kr/en/plan/abroadExpenses.do",
+    "quote": "Private Average KRW 4,434,680.7"
+   },
+   {
+    "label": "Seoul National University (public), engineering, per semester, 2018 figure",
+    "value": "KRW 3,997,000 a semester (humanities KRW 3,278,000)",
+    "source": "https://admission.snu.ac.kr/file_down/2018fall_graduate_eng.pdf",
+    "quote": "College of Engineering KRW 3,997,000"
+   }
+  ],
+  "entry": {
+   "value": "A bachelor's degree or equivalent. No official statement on 3-year Indian degrees was found.",
+   "source": "https://www.studyinkorea.go.kr/en/plan/educationSystem.do",
+   "quote": "applicants must hold a bachelor’s degree or equivalent level of education"
+  },
+  "language": {
+   "value": "Each university sets the rule. Example, Seoul National University: TOPIK level 3 or higher, or English (TOEFL iBT 80, TEPS 551 or IELTS 6.0).",
+   "source": "https://en.snu.ac.kr/admission/overview/faq/admission",
+   "quote": "Either proof of Korean or English proficiency is required for the application."
+  },
+  "english_taught": {
+   "value": "Yes, some programmes are taught in English and ask for English proof instead of TOPIK.",
+   "source": "https://www.studyinkorea.go.kr/en/plan/examAndKoreanStudy.do",
+   "quote": "English proficiency (for English-taught programs)"
+  },
+  "mba": null
+ },
+ "after_12th": {
+  "entry": {
+   "value": "You must have finished high school (Class 12) or equivalent. Universities set their own grades and language rules. The GKS scholarship also needs a grade average of 80% and age under 25.",
+   "source": "https://www.studyinkorea.go.kr/en/plan/educationSystem.do",
+   "quote": "applicants must have graduated from high school or hold an equivalent"
+  },
+  "tuition": [
+   {
+    "label": "Undergraduate, national and public university average, per year",
+    "value": "KRW 4,265,842",
+    "source": "https://www.studyinkorea.go.kr/en/plan/abroadExpenses.do",
+    "quote": "National and Public Average KRW 4,265,841.8"
+   },
+   {
+    "label": "Undergraduate, private university average, per year",
+    "value": "KRW 7,625,336",
+    "source": "https://www.studyinkorea.go.kr/en/plan/abroadExpenses.do",
+    "quote": "Private Average KRW 7,625,335.6"
+   },
+   {
+    "label": "Engineering, average per year (all universities)",
+    "value": "KRW 7,277,200",
+    "source": "https://www.studyinkorea.go.kr/en/plan/abroadExpenses.do",
+    "quote": "Engineering KRW 7,277,200"
+   }
+  ],
+  "language": {
+   "value": "Korean-taught courses usually ask for TOPIK. English-taught courses ask for English proof. The level depends on the university.",
+   "source": "https://www.studyinkorea.go.kr/en/plan/examAndKoreanStudy.do",
+   "quote": "For Korean-taught programs, applicants typically submit a TOPIK score report"
+  }
+ },
+ "free": {
+  "answer": "No. Public universities charge tuition (national and public average about KRW 4.3 million a year for undergraduates). Study is free only with a scholarship such as GKS.",
+  "source": "https://www.studyinkorea.go.kr/en/plan/abroadExpenses.do",
+  "quote": "National and Public Average KRW 4,265,841.8"
+ },
+ "without_ielts": {
+  "answer": "IELTS is not the only proof. Korean-taught courses use TOPIK. Seoul National University accepts TOPIK level 3 or higher as an alternative to English scores.",
+  "source": "https://en.snu.ac.kr/admission/overview/faq/admission",
+  "quote": "Either proof of Korean or English proficiency is required for the application."
+ },
+ "medicine": {
+  "answer": "Medicine is a 6-year programme. No official English-medium MBBS for international students was found. The average annual fee for medicine is about KRW 9.8 million.",
+  "source": "https://www.studyinkorea.go.kr/en/plan/abroadExpenses.do",
+  "quote": "Medicine KRW 9,843,400"
+ },
+ "nursing": {
+  "value": "Nursing is offered as an associate degree of 3 years, or a 4-year degree.",
+  "source": "https://www.studyinkorea.go.kr/en/plan/educationSystem.do",
+  "quote": "3 years for certain fields such as nursing"
+ },
+ "accommodation": {
+  "label": "Monthly housing estimate (Study in Korea)",
+  "value": "KRW 500,000 to 700,000 a month for housing. Dormitory fees vary with room sharing and meals.",
+  "source": "https://www.studyinkorea.go.kr/en/life/livingExpense.do",
+  "quote": "500,000–700,000 KRW"
+ },
+ "spouse": {
+  "value": "Yes, with limits. D-2 students in a bachelor’s or higher course who have stayed more than 6 months can invite a spouse and children on F-3. Some who have stayed under 2 years are restricted.",
+  "source": "https://www.immigration.go.kr/bbs/immigration_eng/230/454085/download.do",
+  "quote": "can invite their spouse and underage children as"
+ },
+ "visa": {
+  "name": "D-2 Student visa",
+  "application_fee": {
+   "value": "₹5,400 single entry for stays over 90 days (₹8,100 multiple entry), from 1 August 2026. Visa centre charges are extra.",
+   "source": "https://overseas.mofa.go.kr/in-en/brd/m_20446/view.do?seq=748829",
+   "quote": "Single Entry More than 90 Days 5,400/-"
+  },
+  "funds": [],
+  "processing_time": null,
+  "age_limit": null,
+  "success_rate": null,
+  "work_while_studying": {
+   "value": "Only with prior permission. Bachelor students who meet the Korean level: up to 25 hours on weekdays (30 at top accredited universities) and unlimited on weekends and vacations. Without it: 10 hours. Master's and PhD: 30 (35) hours; 15 without the Korean level.",
+   "source": "https://www.studyinkorea.go.kr/en/life/residenceAndStayInfo.do?tab=part-time-job",
+   "quote": "Unlimited time allowed"
+  },
+  "post_study": {
+   "value": "Change to a D-10 job-seeker visa. It is given for 6 months and can be extended. A bachelor's or higher is needed; domestic graduates with TOPIK 4 are exempt from the points score.",
+   "source": "https://www.immigration.go.kr/bbs/immigration_eng/230/454085/download.do",
+   "quote": "at least a bachelor's degree (including an associate's degree from Korea)"
+  },
+  "language_test": {
+   "value": "No single visa language test was found. Universities set the rule; Seoul National University accepts TOPIK 3 or English scores.",
+   "source": "https://en.snu.ac.kr/admission/overview/faq/admission",
+   "quote": "Either proof of Korean or English proficiency is required"
+  },
+  "documents": [
+   {
+    "item": "Visa application form with one passport photo, white background",
+    "source": "https://overseas.mofa.go.kr/sg-en/brd/m_2444/view.do?seq=761428"
+   },
+   {
+    "item": "Passport with at least 6 months validity, and a copy of the photo page",
+    "source": "https://overseas.mofa.go.kr/sg-en/brd/m_2444/view.do?seq=761428"
+   },
+   {
+    "item": "Certificate of admission from the Korean university (copy)",
+    "source": "https://overseas.mofa.go.kr/sg-en/brd/m_2444/view.do?seq=761428"
+   },
+   {
+    "item": "Business registration certificate of the university (copy)",
+    "source": "https://overseas.mofa.go.kr/sg-en/brd/m_2444/view.do?seq=761428"
+   },
+   {
+    "item": "Tuberculosis test result (certain applicants)",
+    "source": "https://overseas.mofa.go.kr/sg-en/brd/m_2444/view.do?seq=761428"
+   },
+   {
+    "item": "Final education certificate, apostilled or embassy-notarised (Indians are on the list of 26 countries that may need it)",
+    "source": "https://overseas.mofa.go.kr/sg-en/brd/m_2444/view.do?seq=761428"
+   },
+   {
+    "item": "Recent 3 months bank statements (same list; not needed for some accredited universities)",
+    "source": "https://overseas.mofa.go.kr/sg-en/brd/m_2444/view.do?seq=761428"
+   }
+  ],
+  "steps": [
+   "Get admission and the official admission letter",
+   "Collect education proof and bank statements",
+   "Apply at the Korea Visa Application Centre or embassy in India",
+   "Travel to Korea",
+   "Register as a foreigner after arrival"
+  ],
+  "apply_where": {
+   "value": "Embassy of Korea in India or its Korea Visa Application Centre.",
+   "source": "https://overseas.mofa.go.kr/in-en/brd/m_20446/view.do?seq=748829",
+   "quote": "The revised fees for Korean Visa are as mentioned below"
+  },
+  "common_refusal_reasons": null
+ },
+ "scholarships": [
+  {
+   "name": "Global Korea Scholarship for Undergraduate Degrees (GKS-U) 2027",
+   "provider": "Government of Korea (NIIED)",
+   "level": [
+    "UG"
+   ],
+   "amount": "Monthly allowance KRW 13,560,000 a year in language year, KRW 14,400,000 a year in degree; tuition up to KRW 5 million a semester from NIIED",
+   "covers": "Tuition, airfare, monthly allowance, Korean language year.",
+   "eligibility": "Under 25 (born on or after 1 March 2002), grade average 80% or equivalent, no bachelor's degree already.",
+   "deadline": "Embassy Track: 15 to 30 September 2026. University Track: September to November 2026",
+   "cycle": "2027",
+   "round": "closed",
+   "url": "https://www.studyinkorea.go.kr/attach/download.do?atchFileId=FILE_000000000673717&fileSn=1",
+   "quote": "Must be under 25 years of age (born on or after March 1, 2002)",
+   "indian_eligibility_quote": "27 India 2 2 4"
+  },
+  {
+   "name": "Global Korea Scholarship for Graduate Degrees (GKS-G)",
+   "provider": "Government of Korea (NIIED)",
+   "level": [
+    "PG",
+    "PhD"
+   ],
+   "amount": null,
+   "covers": "Tuition, airfare, monthly allowance and Korean language study (check the year's guideline).",
+   "eligibility": "Indian students with a degree; apply by Embassy Track or University Track.",
+   "deadline": "2027 guideline not yet published. Past embassy rounds closed in February.",
+   "cycle": "Annual",
+   "round": "standing",
+   "url": "https://overseas.mofa.go.kr/in-en/brd/m_22090/view.do?seq=761525",
+   "quote": "Qualified Indian students can apply for the scholarship through the ‘Embassy Track’",
+   "indian_eligibility_quote": "Qualified Indian students can apply for the scholarship"
+  }
+ ]
+}

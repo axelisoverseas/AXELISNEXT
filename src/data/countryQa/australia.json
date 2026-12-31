@@ -1,0 +1,242 @@
+{
+ "country": "australia",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "Usually one to two years.",
+   "source": "https://www.studyaustralia.gov.au/en/plan-your-studies/universities-and-higher-education/postgraduate-qualifications",
+   "quote": "One to two years"
+  },
+  "tuition": [
+   {
+    "label": "University of Sydney, business, postgraduate coursework, 2027 guide",
+    "value": "AUD 56,800 to 64,800 per year",
+    "source": "https://www.sydney.edu.au/study/fees-and-loans/international-student-tuition-fees.html",
+    "quote": "A$56,800, A$64,800"
+   },
+   {
+    "label": "University of Sydney, engineering and computer science, postgraduate coursework, 2027 guide",
+    "value": "AUD 60,800 to 64,800 per year",
+    "source": "https://www.sydney.edu.au/study/fees-and-loans/international-student-tuition-fees.html",
+    "quote": "A$60,800, A$64,800"
+   }
+  ],
+  "entry": {
+   "value": "A bachelor's degree. Many Australian universities accept a 3-year Indian bachelor's for coursework master's, with exceptions by course.",
+   "source": "https://www.rmit.edu.au/study-with-us/international-students/study/india",
+   "quote": "Many Australian universities accept 3-year Indian bachelor’s degrees"
+  },
+  "language": {
+   "value": "University of Sydney standard: IELTS 6.5 overall with no band below 6.0. PTE and TOEFL are also accepted.",
+   "source": "https://www.sydney.edu.au/study/applying/how-to-apply/international-students/english-language-requirements.html",
+   "quote": "IELTS overall score of 6.5 with no band below 6.0"
+  },
+  "english_taught": {
+   "value": "Universities teach in English and set an English requirement.",
+   "source": "https://www.sydney.edu.au/study/applying/how-to-apply/international-students/english-language-requirements.html",
+   "quote": "standard English language proficiency requirement"
+  },
+  "mba": {
+   "value": "UNSW AGSM 12-month Full-Time MBA, 2027: about AUD 89,280 total (indicative).",
+   "source": "https://www.unsw.edu.au/business/our-schools/agsm/learn-with-us/agsm-programs/program-fees",
+   "quote": "Total estimated cost of program is AUD$89,280*"
+  }
+ },
+ "after_12th": {
+  "entry": {
+   "value": "Yes. Class 12 (CBSE, ISC and listed state boards) is accepted for direct entry at UNSW; the score needed depends on the course.",
+   "source": "https://www.unsw.edu.au/content/dam/pdfs/future-students/2027-int-ug-entry-table.pdf",
+   "quote": "India CBSE, Indian School Certificate (Grade 12)"
+  },
+  "tuition": [
+   {
+    "label": "University of Sydney, business undergraduate, 2027 guide",
+    "value": "AUD 59,100 to 63,600 per year",
+    "source": "https://www.sydney.edu.au/study/fees-and-loans/international-student-tuition-fees.html",
+    "quote": "A$59,100, A$63,600"
+   },
+   {
+    "label": "University of Sydney, engineering and computer science undergraduate, 2027 guide",
+    "value": "AUD 63,600 per year",
+    "source": "https://www.sydney.edu.au/study/fees-and-loans/international-student-tuition-fees.html",
+    "quote": "A$63,600"
+   },
+   {
+    "label": "University of Sydney, nursing undergraduate, 2027 guide",
+    "value": "AUD 51,700 per year",
+    "source": "https://www.sydney.edu.au/study/fees-and-loans/international-student-tuition-fees.html",
+    "quote": "A$51,700"
+   }
+  ],
+  "language": {
+   "value": "UNSW accepts CBSE Class 12 with C1 in English Core (B2 for business), or ISC with 70% in English (80% business), if completed within two years. Otherwise a test such as IELTS.",
+   "source": "https://www.unsw.edu.au/study/how-to-apply/english-language-requirements",
+   "quote": "Grade of C1 in English Core"
+  }
+ },
+ "free": {
+  "answer": "No. Indian students pay international tuition at Australian public universities; scholarships can reduce it.",
+  "source": "https://www.sydney.edu.au/study/fees-and-loans/international-student-tuition-fees.html",
+  "quote": "A$59,100, A$63,600"
+ },
+ "without_ielts": {
+  "answer": "Recent Class 12 English can be enough at some universities (UNSW: CBSE C1 in English Core). PTE and TOEFL are also accepted. The visa has its own English rules.",
+  "source": "https://www.unsw.edu.au/study/how-to-apply/english-language-requirements",
+  "quote": "will meet our English language requirements provided they were"
+ },
+ "medicine": {
+  "answer": "Yes, in English. The University of Queensland Doctor of Medicine is 4 years and entry is after a bachelor's degree, or through provisional entry for school leavers (check international eligibility). The fee shown is AUD 109,328 a year.",
+  "source": "https://study.uq.edu.au/study-options/programs/doctor-medicine-5740?year=2027",
+  "quote": "A$109328"
+ },
+ "nursing": {
+  "value": "University of Sydney nursing, 2027: AUD 51,700 a year undergraduate, AUD 53,900 postgraduate coursework.",
+  "source": "https://www.sydney.edu.au/study/fees-and-loans/international-student-tuition-fees.html",
+  "quote": "A$53,900"
+ },
+ "accommodation": {
+  "label": "UNSW Sydney, off-campus rent guide and on-campus 2027 rates",
+  "value": "Private room with shared bathroom about AUD 350 to 500 a week. UNSW Village on campus from AUD 404 a week. Colombo House single AUD 486 a week.",
+  "source": "https://www.unsw.edu.au/student/student-life/campus/accommodation/off-campus",
+  "quote": "$350 - $500 per week"
+ },
+ "spouse": {
+  "value": "Mostly no. Since 2 October 2026 most student visa applicants cannot include a partner or children. Exceptions include PhD students, DFAT or Defence sponsored students, foreign government scholarship holders and some Pacific Island or ASEAN nationals. Master's by Research does not qualify.",
+  "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+  "quote": "Most Student visa applicants can no longer include family members."
+ },
+ "visa": {
+  "age_limit": {
+   "value": "Minimum age 6. School students have maximum ages by school year. No maximum age is stated for university students.",
+   "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+   "quote": "you must be aged 6 or older to apply"
+  },
+  "success_rate": {
+   "value": "Home Affairs publishes grant rates each quarter. For October to December 2025 it was 80.7% across all student visas and 83.8% for applicants outside Australia, all nationalities together. The rate for Indian applicants was lower than that average.",
+   "source": "https://www.homeaffairs.gov.au/research-and-stats/files/student-temporary-grad-program-report-dec-2025.pdf",
+   "quote": "Australia was 83.8 per cent (compared to 90.0 per cent"
+  },
+  "spouse": {
+   "value": "Mostly no. Since 2 October 2026 most student visa applicants cannot include a partner or children. Exceptions include PhD students, DFAT or Defence sponsored students, foreign government scholarship holders and some Pacific Island or ASEAN nationals. Master's by Research does not qualify.",
+   "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+   "quote": "Most Student visa applicants can no longer include family members."
+  }
+ },
+ "scholarships": [
+  {
+   "name": "Research Training Program (RTP)",
+   "provider": "Australian Government, through universities",
+   "level": [
+    "PG",
+    "PhD"
+   ],
+   "amount": "Set by each university",
+   "covers": "Research master's and research doctorate fee offset and living support",
+   "eligibility": "Domestic and international research students; apply to the university",
+   "deadline": "Set by each university",
+   "cycle": "Annual",
+   "round": "standing",
+   "url": "https://www.studyaustralia.gov.au/en/plan-your-studies/scholarships",
+   "quote": "supports domestic and international students undertaking research doctorate and research masters",
+   "indian_eligibility_quote": "supports domestic and international students undertaking research doctorate"
+  },
+  {
+   "name": "Maitri Scholarships",
+   "provider": "Centre for Australia-India Relations (DFAT)",
+   "level": [
+    "PhD"
+   ],
+   "amount": "Funded through university grants",
+   "covers": "Indian scholars at Australian universities",
+   "eligibility": "Indian citizens; applied through universities (see guidelines)",
+   "deadline": "2025-26 round closed January 2026. No later round is announced.",
+   "cycle": "2025-26 (latest shown)",
+   "round": "closed",
+   "url": "https://dfat.smartygrants.com.au/d/files/dlm/dbd17a57c7877c4ed7c5b4d9e63a238d7ec3c268",
+   "quote": "The Maitri Scholarships and Fellowships 2025-26 grant round",
+   "indian_eligibility_quote": "be an Indian citizen"
+  },
+  {
+   "name": "UNSW International Student Award",
+   "provider": "UNSW Sydney",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "20% of tuition for every year of the programme",
+   "covers": "Tuition",
+   "eligibility": "New students from eligible countries starting 2026 or 2027; India is included",
+   "deadline": "Considered with your admission application",
+   "cycle": "2027",
+   "round": "standing",
+   "url": "https://www.unsw.edu.au/study/your-future/india-scholarships",
+   "quote": "Receive 20% towards tuition fees for every year",
+   "indian_eligibility_quote": "All Indian students are eligible"
+  },
+  {
+   "name": "UNSW International Scientia Coursework Scholarship",
+   "provider": "UNSW Sydney",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "Full tuition, or AUD 20,000 a year",
+   "covers": "Tuition",
+   "eligibility": "New coursework students; Term 1 2027 application",
+   "deadline": "30 October 2026 (closed)",
+   "cycle": "Term 1 2027",
+   "round": "closed",
+   "url": "https://www.scholarships.unsw.edu.au/scholarships/id/1988",
+   "quote": "close at AEST 11:59PM on 30 October 2026",
+   "indian_eligibility_quote": "for international students commencing"
+  },
+  {
+   "name": "Sydney Scholars India Scholarship Program",
+   "provider": "University of Sydney",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "Up to AUD 40,000",
+   "covers": "First-year tuition",
+   "eligibility": "Indian citizen living in India with an offer for a coursework degree",
+   "deadline": "24 May 2026 (closed)",
+   "cycle": "2026 round (latest shown)",
+   "round": "closed",
+   "url": "https://www.sydney.edu.au/scholarships/e/sydney-scholars-india-scholarship-program.html",
+   "quote": "1 April 202624 May 2026",
+   "indian_eligibility_quote": "hold Indian citizenship and be a current resident of India"
+  },
+  {
+   "name": "J N Tata Endowment Loan Scholarship",
+   "provider": "J N Tata Endowment (Tata Trusts)",
+   "level": [
+    "PG",
+    "PhD"
+   ],
+   "amount": "Up to ₹20 lakh, at 2% simple interest a year",
+   "covers": "A loan, not a grant. Selected scholars may also get a travel grant and gift award.",
+   "eligibility": "Indian citizen, not older than 45 on 30 June 2027, graduate of a recognised Indian university with at least 60%",
+   "deadline": "Applications open 4 January to 25 March 2027",
+   "cycle": "Fall 2027 to Spring 2028",
+   "round": "opens",
+   "url": "https://jntataendowment.org/faqs/",
+   "quote": "Applications for the Loan Scholarships will be open from 4th January",
+   "indian_eligibility_quote": "An Indian citizen and, ii) be not older than 45 years"
+  }
+ ],
+ "test_fees": [
+  {
+   "label": "IELTS Academic test fee in India (IDP centre, Mumbai)",
+   "value": "₹19,000",
+   "source": "https://ielts.org/test-centres/idp-education-india-mumbai",
+   "quote": "₹19,000.00"
+  },
+  {
+   "label": "TOEFL iBT registration fee in India",
+   "value": "₹15,729",
+   "source": "https://www.in.ets.org/toefl/test-takers/ibt/register/fees.html",
+   "quote": "TOEFL iBT Test Registration"
+  }
+ ]
+}

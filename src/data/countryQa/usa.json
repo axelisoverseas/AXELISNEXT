@@ -1,0 +1,221 @@
+{
+ "country": "usa",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "Generally 1 or 2 years of full-time study after a bachelor's.",
+   "source": "https://www.nces.ed.gov/programs/raceindicators/glossary.asp",
+   "quote": "generally requiring 1 or 2 years of full-time college-level study"
+  },
+  "tuition": [
+   {
+    "label": "University of Illinois Chicago, most graduate programs, tuition and fees, 2026-27",
+    "value": "USD 33,530 per academic year (USD 55,245 with living and books)",
+    "source": "https://ois.uic.edu/immigration/estimated-expenses/",
+    "quote": "$33,530"
+   },
+   {
+    "label": "UIC MS in engineering and computer science, tuition and fees, 2026-27",
+    "value": "USD 38,478 per year (USD 60,193 total)",
+    "source": "https://ois.uic.edu/immigration/estimated-expenses/",
+    "quote": "$38,478"
+   },
+   {
+    "label": "Arizona State University graduate base tuition, international, 2026-27",
+    "value": "USD 30,348 (USD 66,646 estimated total)",
+    "source": "https://admission.asu.edu/cost-aid/international",
+    "quote": "Base tuition$39,062$30,348"
+   }
+  ],
+  "entry": {
+   "value": "A bachelor's degree. Rules on the Indian 3-year degree differ by university. University of Nevada, Reno accepts it only from a NAAC A institution with 1st Division. Many others do not.",
+   "source": "https://www.unr.edu/grad/admissions/requirements/international/equivalent-degrees",
+   "quote": "will only consider a three-year degree from India as long"
+  },
+  "language": {
+   "value": "UIC accepts TOEFL iBT, IELTS Academic and, from Fall 2027, Duolingo. Minimum scores differ by college.",
+   "source": "https://admissions.uic.edu/graduate-professional/requirements-deadlines/international-requirements",
+   "quote": "Duolingo is only accepted for Fall 2027+"
+  },
+  "english_taught": {
+   "value": "Courses are taught in English, and universities ask for proof of English proficiency.",
+   "source": "https://admissions.uic.edu/graduate-professional/requirements-deadlines/international-requirements",
+   "quote": "Valid English proficiency test scores must be submitted if required"
+  },
+  "mba": {
+   "value": "UT Dallas Full-Time MBA: estimated nonresident tuition and fees USD 91,105 for the whole programme. Full-time students get scholarships that give resident pricing (about USD 49,776). UIC MBA tuition and fees: USD 43,530 a year.",
+   "source": "https://mba.utdallas.edu/tuition-value/",
+   "quote": "Total Nonresident Tuition, based on 53 credits: $91,105"
+  }
+ },
+ "after_12th": {
+  "entry": {
+   "value": "Class 12 can give entry to a 4-year bachelor's. Arizona State asks for a GPA of 3.00 on 4.00 from secondary school; some programmes ask more. No foundation year rule is stated.",
+   "source": "https://admission.asu.edu/international/first-year-apply",
+   "quote": "Have a 3.00 grade point average"
+  },
+  "tuition": [
+   {
+    "label": "UIC undergraduate, most programs, tuition and fees, 2026-27",
+    "value": "USD 35,596 per year (USD 55,570 with living and books)",
+    "source": "https://ois.uic.edu/immigration/estimated-expenses/",
+    "quote": "$35,596"
+   },
+   {
+    "label": "Arizona State University undergraduate base tuition, international, 2026-27",
+    "value": "USD 39,062 (USD 69,906 estimated total)",
+    "source": "https://admission.asu.edu/cost-aid/international",
+    "quote": "Base tuition$39,062$30,348"
+   }
+  ],
+  "language": {
+   "value": "UIC accepts TOEFL iBT (80), IELTS Academic (6.5), PTE or Duolingo (from Fall 2027). Colleges may ask more.",
+   "source": "https://admissions.uic.edu/undergraduate/requirements-deadlines/international-requirements",
+   "quote": "Only one of the following tests is required"
+  }
+ },
+ "free": {
+  "answer": "No. Indian students pay tuition and fees at US public universities; funding comes from scholarships or assistantships.",
+  "source": "https://admission.asu.edu/cost-aid/international",
+  "quote": "you'll pay ASU for tuition and fees"
+ },
+ "without_ielts": {
+  "answer": "You can use TOEFL iBT, PTE or Duolingo instead. At UIC, having studied in English medium does not by itself waive the test for graduate admission.",
+  "source": "https://admissions.uic.edu/graduate-professional/requirements-deadlines/international-requirements",
+  "quote": "not waived based upon the medium of instruction"
+ },
+ "medicine": {
+  "answer": "There is no MBBS after Class 12. The US MD is a graduate degree. University of Illinois requires a bachelor's degree and at least 32 credits from a US institution for international applicants. Its 2026-27 nonresident MD tuition is USD 83,814 a year.",
+  "source": "https://medicine.uic.edu/admissions/international-applicants/",
+  "quote": "must have at least 32 credits worth of coursework"
+ },
+ "medicine_fee": {
+  "label": "UIC College of Medicine MD, nonresident tuition, 2026-27 (Chicago and Peoria/Rockford)",
+  "value": "USD 83,814 per year",
+  "source": "https://medicine.uic.edu/students/financial-aid/cost-of-attendance/",
+  "quote": "Tuition-Nonresident$83,814$83,814"
+ },
+ "nursing": {
+  "value": "UIC College of Nursing undergraduate, 2026-27: tuition and fees USD 40,392 a year (USD 60,366 with living and books).",
+  "source": "https://ois.uic.edu/immigration/estimated-expenses/",
+  "quote": "$40,392"
+ },
+ "accommodation": {
+  "label": "Arizona State University on-campus housing and meals, international graduate, Metro Phoenix, 2026-27",
+  "value": "USD 21,087 a year (undergraduate USD 18,819). UIC budgets USD 20,116 living costs for graduate students.",
+  "source": "https://admission.asu.edu/cost-aid/international",
+  "quote": "On-campus housing and meals$18,819$21,087"
+ },
+ "spouse": {
+  "value": "Yes. A spouse and children can apply for F-2 dependent visas with their own Form I-20. F-2 dependents may only study less than a full course unless they change to F-1.",
+  "source": "https://studyinthestates.dhs.gov/students/bringing-dependents-to-the-united-states",
+  "quote": "Before you apply for an F-2 or M-2 visa for your spouse"
+ },
+ "visa": {
+  "age_limit": null,
+  "success_rate": null,
+  "spouse": {
+   "value": "Yes. A spouse and children can apply for F-2 dependent visas with their own Form I-20. F-2 dependents may only study less than a full course unless they change to F-1.",
+   "source": "https://studyinthestates.dhs.gov/students/bringing-dependents-to-the-united-states",
+   "quote": "Before you apply for an F-2 or M-2 visa for your spouse"
+  }
+ },
+ "scholarships": [
+  {
+   "name": "Fulbright-Nehru Master's Fellowships",
+   "provider": "USIEF (Fulbright Commission in India)",
+   "level": [
+    "PG"
+   ],
+   "amount": "J-1 visa support, air fare, tuition and fees, living costs, health cover. May not cover all costs.",
+   "covers": "Up to 2 years of a US master's in listed fields",
+   "eligibility": "Indian; bachelor's with 55% (4-year degree, or with a master's or PG diploma); 3 years of full-time work",
+   "deadline": "Last round shown closed. The next master's call is not announced.",
+   "cycle": "2026-27 (latest shown)",
+   "round": "closed",
+   "url": "https://usief.org.in/fulbright-fellowships/fellowships-for-indian-citizen/fulbright-nehru-masters-fellowships/",
+   "quote": "These fellowships are awarded for up to two years",
+   "indian_eligibility_quote": "from a recognized Indian university with at least 55% marks"
+  },
+  {
+   "name": "Fulbright-Nehru Doctoral Research Fellowships",
+   "provider": "USIEF",
+   "level": [
+    "PhD"
+   ],
+   "amount": "Monthly stipend, air fare, health cover, J-1 visa support",
+   "covers": "6 to 9 months of research in the US",
+   "eligibility": "Registered for a PhD at an Indian institution by 1 November 2025",
+   "deadline": "1 July 2026 (closed)",
+   "cycle": "2027-28",
+   "round": "closed",
+   "url": "https://usief.org.in/fulbright-fellowships/fellowships-for-indian-citizen/fulbright-nehru-doctoral-research-fellowships/",
+   "quote": "These fellowships are for six to nine months",
+   "indian_eligibility_quote": "designed for Indian scholars who are registered for a Ph.D."
+  },
+  {
+   "name": "MIT need-based financial aid",
+   "provider": "Massachusetts Institute of Technology",
+   "level": [
+    "UG"
+   ],
+   "amount": "Meets 100% of demonstrated need",
+   "covers": "Grants based on family finances",
+   "eligibility": "All admitted undergraduates, any citizenship; admission is need-blind",
+   "deadline": "Set with each admission round",
+   "cycle": "standing",
+   "round": "standing",
+   "url": "https://catalog.mit.edu/mit/undergraduate-education/financial-aid/",
+   "quote": "meets the full demonstrated financial need of every undergraduate",
+   "indian_eligibility_quote": "regardless of residency or citizenship"
+  },
+  {
+   "name": "Inlaks Shivdasani Scholarship",
+   "provider": "Inlaks Shivdasani Foundation",
+   "level": [
+    "PG",
+    "PhD"
+   ],
+   "amount": "Up to USD 120,000, depends on the course",
+   "covers": "Tuition, living costs, one-way travel, visa costs and health allowance",
+   "eligibility": "Degree from a recognised Indian university (or listed cases), age at most 30, admission offer needed, minimum marks apply. For UK, Europe and US.",
+   "deadline": "2026 round closed. 2027 dates are not announced.",
+   "cycle": "2026 (latest shown)",
+   "round": "closed",
+   "url": "https://inlaksfoundation.org/scholarships/",
+   "quote": "Applications closed for 2026",
+   "indian_eligibility_quote": "The applicant must hold a degree from a recognised university in India"
+  },
+  {
+   "name": "J N Tata Endowment Loan Scholarship",
+   "provider": "J N Tata Endowment (Tata Trusts)",
+   "level": [
+    "PG",
+    "PhD"
+   ],
+   "amount": "Up to ₹20 lakh, at 2% simple interest a year",
+   "covers": "A loan, not a grant. Selected scholars may also get a travel grant and gift award.",
+   "eligibility": "Indian citizen, not older than 45 on 30 June 2027, graduate of a recognised Indian university with at least 60%",
+   "deadline": "Applications open 4 January to 25 March 2027",
+   "cycle": "Fall 2027 to Spring 2028",
+   "round": "opens",
+   "url": "https://jntataendowment.org/faqs/",
+   "quote": "Applications for the Loan Scholarships will be open from 4th January",
+   "indian_eligibility_quote": "An Indian citizen and, ii) be not older than 45 years"
+  }
+ ],
+ "test_fees": [
+  {
+   "label": "TOEFL iBT registration fee in India",
+   "value": "₹15,729",
+   "source": "https://www.in.ets.org/toefl/test-takers/ibt/register/fees.html",
+   "quote": "TOEFL iBT Test Registration"
+  },
+  {
+   "label": "IELTS Academic test fee in India (IDP centre, Mumbai)",
+   "value": "₹19,000",
+   "source": "https://ielts.org/test-centres/idp-education-india-mumbai",
+   "quote": "₹19,000.00"
+  }
+ ]
+}

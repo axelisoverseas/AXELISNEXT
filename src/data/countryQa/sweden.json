@@ -1,0 +1,230 @@
+{
+ "country": "sweden",
+ "checked": "2026-12-31",
+ "masters": {
+  "duration": {
+   "value": "Master's programmes are one or two years.",
+   "source": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+   "quote": "covers the full tuition fee of a one or two year master's programme"
+  },
+  "tuition": [
+   {
+    "label": "Average across universities",
+    "value": "About SEK 160,000 a year",
+    "source": "https://studyinsweden.se/plan-your-studies/tuition-fees/",
+    "quote": "On average, tuition fees are around SEK 160,000 per academic year."
+   },
+   {
+    "label": "Typical range",
+    "value": "About SEK 80,000 to 320,000 a year",
+    "source": "https://studyinsweden.se/plan-your-studies/tuition-fees/",
+    "quote": "tuition fees range from about SEK 80,000 to SEK 320,000 per academic year"
+   },
+   {
+    "label": "Application fee (one fee for all programmes)",
+    "value": "SEK 900",
+    "source": "https://studyinsweden.se/plan-your-studies/tuition-fees/",
+    "quote": "You’ll pay SEK 900 when you apply for programmes through universityadmissions.se."
+   }
+  ],
+  "entry": {
+   "value": "A 4-year bachelor's, or a 3-year bachelor's with honours, or a bachelor's plus master's (4 years in total). A 3-year degree without honours is not enough.",
+   "source": "https://www.universityadmissions.se/en/apply-to-masters/provide-application-documents-masters/country-instructions/india/",
+   "quote": "the minimum requirement is a 3-year Bachelor's degree with honours, 4-year Bachelor's degree"
+  },
+  "language": {
+   "value": "Usually English 6 (IELTS Academic 6.5 overall, no section below 5.5). Some programmes ask more or less.",
+   "source": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+   "quote": "an overall score of 6.5 and no section below 5.5"
+  },
+  "english_taught": {
+   "value": "Yes. Master's programmes taught in English are available through the national admissions portal.",
+   "source": "https://www.universityadmissions.se/en/entry-requirements/masters-requirements/",
+   "quote": "To be eligible for master's courses and programmes taught in English"
+  },
+  "mba": null
+ },
+ "after_12th": {
+  "entry": {
+   "value": "Class 12 from a recognised board can meet general entry for bachelor's. A pass in Mathematics is required. Digitally signed (DigiLocker) documents are not accepted. Programmes may add their own requirements.",
+   "source": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/country-instructions/india/",
+   "quote": "a passing grade in Mathematics is required to meet the general entry requirements"
+  },
+  "tuition": [
+   {
+    "label": "Typical range, all levels",
+    "value": "About SEK 80,000 to 320,000 a year",
+    "source": "https://studyinsweden.se/plan-your-studies/tuition-fees/",
+    "quote": "tuition fees range from about SEK 80,000 to SEK 320,000 per academic year"
+   }
+  ],
+  "language": {
+   "value": "English 6 equivalent. CBSE or CISCE Class 12 English grades can meet it.",
+   "source": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/country-instructions/india/",
+   "quote": "grades in the subject English language stated in Indian School Certificate Class XII"
+  }
+ },
+ "free": {
+  "answer": "No. Indian (non-EU) students pay tuition at Swedish universities, about SEK 160,000 a year on average, unless a scholarship covers it.",
+  "source": "https://studyinsweden.se/plan-your-studies/tuition-fees/",
+  "quote": "On average, tuition fees are around SEK 160,000 per academic year."
+ },
+ "without_ielts": {
+  "answer": "Yes, often. CBSE Class 12 (2008 onwards) or CISCE Class 12 English grades can meet the English requirement. A medium of instruction letter alone is not listed.",
+  "source": "https://www.universityadmissions.se/en/apply-to-masters/provide-application-documents-masters/country-instructions/india/",
+  "quote": "grades in the subject English language stated in Senior School Certificate Examination"
+ },
+ "medicine": {
+  "answer": "Not in English. Karolinska's medicine programme is 360 credits (six years) and taught in Swedish.",
+  "source": "https://education.ki.se/bachelors-masters-studies/programmes-and-courses/study-programme-in-medicine",
+  "quote": "Swedish is the language of instruction."
+ },
+ "nursing": null,
+ "accommodation": {
+  "label": "Monthly accommodation (national estimate)",
+  "value": "About SEK 4,900 a month",
+  "source": "https://studyinsweden.se/plan-your-studies/tuition-fees/",
+  "quote": "Accommodation: SEK 4,900"
+ },
+ "spouse": {
+  "value": "Yes. Spouse or partner and children can apply with you. You and your partner must both be over 21. From 1 October 2026 family staying up to one year needs comprehensive health insurance.",
+  "source": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+  "quote": "wants to move to Sweden with you, you must both be over 21"
+ },
+ "visa": {
+  "name": "Residence permit for studies at higher education",
+  "application_fee": {
+   "value": "SEK 1,500 for adults, SEK 750 under 18. Not refunded if rejected. Some scholarship holders (including SI) pay nothing.",
+   "source": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+   "quote": "Adults: SEK 1,500"
+  },
+  "funds": [
+   {
+    "label": "Student",
+    "value": "At least SEK 10,656 a month (2026 applications), for the whole permit period. Bank funds must be in your own name.",
+    "source": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+    "quote": "at least SEK 10,656 per month, if you applied in 2026"
+   },
+   {
+    "label": "Extra for spouse or partner",
+    "value": "SEK 4,440 a month",
+    "source": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+    "quote": "SEK 4,440 per month for a spouse or cohabiting partner"
+   },
+   {
+    "label": "Extra per child",
+    "value": "SEK 2,664 a month",
+    "source": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+    "quote": "SEK 2,664 per month for each child."
+   }
+  ],
+  "processing_time": {
+   "value": "75% of recent cases were decided within 3 months.",
+   "source": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+   "quote": "75% of recently decided cases have been decided within: 3 months"
+  },
+  "age_limit": null,
+  "success_rate": null,
+  "work_while_studying": {
+   "value": "Up to 15 hours a week for bachelor's and master's students, for permits granted on or after 11 June 2026. Some exceptions apply.",
+   "source": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+   "quote": "you may work a maximum of 15 hours per week in Sweden"
+  },
+  "post_study": {
+   "value": "Permit to look for work or start a business for up to one year after a bachelor's or master's.",
+   "source": "https://www.migrationsverket.se/en/you-want-to-extend/study/look-for-work-after-completing-your-studies-in-sweden.html",
+   "quote": "you can be granted a residence permit for up to one year"
+  },
+  "language_test": null,
+  "documents": [
+   {
+    "item": "Passport copy",
+    "source": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"
+   },
+   {
+    "item": "Admission decision showing full-time, on-site studies",
+    "source": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"
+   },
+   {
+    "item": "Proof of paid tuition fees",
+    "source": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"
+   },
+   {
+    "item": "Bank statement issued no more than four months before the start date",
+    "source": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"
+   },
+   {
+    "item": "Comprehensive health insurance (studies under one year)",
+    "source": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"
+   },
+   {
+    "item": "Translations into Swedish or English where needed",
+    "source": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"
+   }
+  ],
+  "steps": [
+   "Apply through universityadmissions.se and get admitted",
+   "Pay the first tuition instalment",
+   "Apply online to the Swedish Migration Agency",
+   "Do the digital passport check or visit the embassy",
+   "Wait for the decision before travelling"
+  ],
+  "apply_where": {
+   "value": "Online e-service of the Swedish Migration Agency. The permit must be issued before you travel.",
+   "source": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+   "quote": "The residence permit must be issued before you travel to Sweden."
+  },
+  "common_refusal_reasons": null
+ },
+ "scholarships": [
+  {
+   "name": "KTH India Scholarship",
+   "provider": "KTH Royal Institute of Technology",
+   "level": [
+    "PG"
+   ],
+   "amount": "Tuition fee for two years plus a monthly living allowance for 10 months a year. One award in 2027.",
+   "covers": "Tuition and living allowance",
+   "eligibility": "Indian citizen with an undergraduate degree from India, KTH as first-priority master's. Mumbai Metropolitan Area and Pune applicants get priority.",
+   "deadline": "15 January 2027",
+   "cycle": "2027",
+   "round": "open",
+   "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-india-scholarship-1.422144",
+   "quote": "The foundation is awarding one scholarship in 2027.",
+   "indian_eligibility_quote": "You must also be an Indian citizen who has completed your undergraduate programme"
+  },
+  {
+   "name": "Lund University Global Scholarship",
+   "provider": "Lund University",
+   "level": [
+    "UG",
+    "PG"
+   ],
+   "amount": "Part or all of the tuition fee",
+   "covers": "Tuition only",
+   "eligibility": "Citizens outside EU/EEA and Switzerland who pay tuition",
+   "deadline": "16 February 2026 (last round). Next round usually opens in February.",
+   "cycle": "Annual",
+   "round": "closed",
+   "url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+   "quote": "Scholarships cover tuition fees only",
+   "indian_eligibility_quote": "You must be a citizen of a country from outside the EU/EEA"
+  },
+  {
+   "name": "Chalmers scholarships for fee-paying master's students",
+   "provider": "Chalmers University of Technology",
+   "level": [
+    "PG"
+   ],
+   "amount": null,
+   "covers": null,
+   "eligibility": "Prospective fee-paying master's students",
+   "deadline": "1 February 2027",
+   "cycle": "2027",
+   "round": "open",
+   "url": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+   "quote": "The application period is open from mid December until 1 February.",
+   "indian_eligibility_quote": "It is possible to apply for a scholarship as a prospective fee-paying"
+  }
+ ]
+}
