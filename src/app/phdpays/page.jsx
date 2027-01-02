@@ -18,11 +18,18 @@ import {
   PHDPAYS_FIT_QUESTIONS,
   PHDPAYS_FIT_TEXT,
   PHDPAYS_FAQ,
+  PHDPAYS_AUDIT,
+  PHDPAYS_EXTRAS,
+  mentorWorth,
 } from '@/data/phdpays';
+import { PHDPAYS_MENTORS } from '@/data/phdpaysMentors';
 
 const URL = `${SITE_URL}/phdpays`;
 const inr = (n) => `₹${Number(n).toLocaleString('en-IN')}`;
 const WHATSAPP = `https://wa.me/918970224250?text=${encodeURIComponent('Hi, I want to check my profile for PhDPays.')}`;
+
+const HAS_MENTORS = PHDPAYS_MENTORS.length > 0;
+const total = (p) => p.start + p.success;
 
 // Rebuilt hourly so the opening notice disappears on its own.
 export const revalidate = 3600;
@@ -30,7 +37,7 @@ export const revalidate = 3600;
 export const metadata = {
   title: 'PhDPays: Funded and Salaried PhDs Abroad',
   description:
-    'Help for Indian students applying to salaried and fully funded PhDs in 33 countries. ₹9,999 to ₹29,999 plus GST to start, and a success fee only if you accept a funded offer.',
+    'A complete package for Indian students applying to salaried and fully funded PhDs in 33 countries. From ₹9,999 plus GST to start. The larger part is due only if you accept a funded offer.',
   alternates: { canonical: URL },
   robots: { index: true, follow: true },
 };
@@ -49,7 +56,7 @@ const ld = {
       offers: PHDPAYS_PLANS.map((p) => ({
         '@type': 'Offer',
         name: `PhDPays ${p.name}: ${p.applications} applications over ${p.months} months`,
-        description: `Start fee. A success fee of ${inr(p.success)} plus GST is due only if the student accepts a funded offer.`,
+        description: `Start fee of a ${inr(total(p))} package. A success fee of ${inr(p.success)} plus GST is due only if the student accepts a funded offer.`,
         price: String(p.start),
         priceCurrency: 'INR',
         url: `${URL}#fees`,
@@ -84,7 +91,8 @@ const SECTIONS = [
   ['pay', 'What a PhD pays'],
   ['how', 'How it works'],
   ['fit', 'Is it for you?'],
-  ['fees', 'What it costs'],
+  ['fees', 'Packages'],
+  ...(HAS_MENTORS ? [['mentors', 'Mentors']] : []),
   ['faq', 'Questions'],
 ];
 
@@ -131,8 +139,8 @@ export default function PhdPaysPage() {
             <p className="mt-4 xl:mt-6 text-lg xl:text-xl leading-relaxed text-white/90 max-w-2xl">
               In many countries a PhD is a job with a salary, or a scholarship that covers tuition and
               living costs. We help you find open, funded posts in 33 countries, check every application
-              before you send it, and stay with you to the visa. You pay a small fee to start, and the
-              larger fee only if you accept a funded offer.
+              before you send it, and stay with you to the visa. It is one package, and most of the
+              price is due only if you accept a funded offer.
             </p>
             {!open && (
               <p className="mt-5 max-w-2xl rounded-xl bg-white/12 border border-white/30 px-4 py-3 text-base font-bold text-white">
@@ -140,13 +148,17 @@ export default function PhdPaysPage() {
               </p>
             )}
             <div className="mt-5 xl:mt-8 flex flex-col sm:flex-row gap-3">
-              <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className={`btn btn-primary btn-lg justify-center ${ON_DARK}`}>
-                Send us your profile on WhatsApp <ArrowRight size={18} aria-hidden="true" />
+              <a href={PHDPAYS_AUDIT.payUrl} target="_blank" rel="noopener noreferrer" className={`btn btn-primary btn-lg justify-center ${ON_DARK}`}>
+                Book your Fit Audit, {inr(PHDPAYS_AUDIT.price)} + GST <ArrowRight size={18} aria-hidden="true" />
               </a>
               <a href="#fit" className={`inline-flex justify-center items-center min-h-12 px-7 rounded-xl border-2 border-white/60 font-bold text-white hover:bg-white hover:text-[var(--color-navy)] transition-colors duration-200 ${ON_DARK}`}>
                 Try the self-check
               </a>
             </div>
+            <p className="mt-4 max-w-2xl text-base text-white/90">
+              Two people score your file and answer within 3 working days. The {inr(PHDPAYS_AUDIT.price)} comes off your package if you enrol within 30 days.{' '}
+              <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className={`font-bold underline underline-offset-4 ${ON_DARK}`}>Ask us on WhatsApp first</a>
+            </p>
           </div>
 
           {/* The two fees at a glance */}
@@ -257,9 +269,9 @@ export default function PhdPaysPage() {
       <section id="fees" className="relative sec-sm scroll-mt-16">
         <div className={WRAP}>
           <Reveal>
-            <h2 className={H2}>What it costs</h2>
+            <h2 className={H2}>One package, three sizes</h2>
             <p className={LEAD}>
-              Three sizes. The price is the same for every country, and all fees are plus 18% GST. You pay the start fee only after our check, and after you sign the agreement.
+              Everything we do for you is in one price, and the price is the same for every country. You pay a small part to start, after our check and after you sign the agreement. All prices are plus 18% GST.
             </p>
           </Reveal>
           <div className="mt-10 grid grid-cols-1 lg:grid-cols-3 gap-5">
@@ -272,12 +284,24 @@ export default function PhdPaysPage() {
                   </div>
                   <p className="mt-1 text-lg">{p.applications} applications over {p.months} months</p>
                   <p className="mt-5">
-                    <span className="block text-4xl md:text-5xl font-black tracking-tight tabular-nums text-[var(--color-axelis)]">{inr(p.start)}</span>
-                    <span className="mt-1 block text-base font-bold text-[var(--color-dim)]">plus GST to start</span>
+                    <span className="block text-4xl md:text-5xl font-black tracking-tight tabular-nums text-[var(--color-axelis)]">{inr(total(p))}</span>
+                    <span className="mt-1 block text-base font-bold text-[var(--color-dim)]">complete package, plus GST</span>
                   </p>
-                  <p className="mt-4 text-lg">
-                    <strong className="tabular-nums">{inr(p.success)}</strong> plus GST, only if you accept a funded offer
-                  </p>
+                  <dl className="mt-5 rounded-2xl bg-[var(--color-tint)] divide-y divide-[var(--color-rule)] px-4">
+                    <div className="flex items-baseline justify-between gap-4 py-3">
+                      <dt className="text-base">To start</dt>
+                      <dd className="text-xl font-black tabular-nums">{inr(p.start)}</dd>
+                    </div>
+                    <div className="flex items-baseline justify-between gap-4 py-3">
+                      <dt className="text-base">Only if you accept a funded offer</dt>
+                      <dd className="text-xl font-black tabular-nums">{inr(p.success)}</dd>
+                    </div>
+                  </dl>
+                  {HAS_MENTORS && (
+                    <p className="mt-4 rounded-2xl bg-[#FFD84D] px-4 py-3 text-base font-bold">
+                      Includes mentor sessions worth {inr(mentorWorth(p))}
+                    </p>
+                  )}
                   <ul className="mt-5 pt-5 border-t border-[var(--color-rule)] space-y-2.5">
                     {p.includes.map((t) => (
                       <li key={t} className="flex gap-2.5 text-base leading-relaxed">
@@ -294,6 +318,7 @@ export default function PhdPaysPage() {
             Every size includes the offer check, help with the visa file and arrival, and the Second Round
             Promise. The success fee is paid in two parts: 30% within 7 days of accepting, and 70% within 7
             days of your visa.
+            {HAS_MENTORS && ' The mentor value is what the clinics, one-to-ones and mock interviews in each size cost when bought one by one, before GST. On Fellow it leaves out the mock before every interview.'}
           </p>
           <p className="mt-3 text-base text-[var(--color-dim)] max-w-3xl">
             * With our mentor panel. We confirm the start date in writing before you pay.
@@ -331,6 +356,77 @@ export default function PhdPaysPage() {
         </div>
       </section>
 
+      {/* Mentors: shown only once someone has signed and approved their text */}
+      {HAS_MENTORS && (
+        <section id="mentors" className="relative sec-sm scroll-mt-16 bg-[var(--color-navy)] text-white">
+          <div className={WRAP}>
+            <h2 className={`${H2} text-white`}>Talk to people who have done a PhD</h2>
+            <p className="mt-4 max-w-3xl text-lg md:text-xl leading-relaxed text-white/90">
+              Our mentors run the clinics, one-to-ones and mock interviews. They comment on your work, and you write it.
+            </p>
+            <ul className={`mt-10 grid gap-5 sm:grid-cols-2 ${PHDPAYS_MENTORS.length > 2 ? 'lg:grid-cols-4' : ''}`}>
+              {PHDPAYS_MENTORS.map((m) => (
+                <li key={m.slug} className="flex flex-col rounded-3xl bg-white text-[var(--color-navy)] overflow-hidden">
+                  <div className="relative mx-5 mt-5 size-40 shrink-0 overflow-hidden rounded-full bg-[var(--color-tint)]">
+                    {m.photo ? (
+                      <Image src={m.photo} alt={m.name} fill sizes="160px" className="object-cover" />
+                    ) : (
+                      <span aria-hidden="true" className="absolute inset-0 grid place-items-center text-5xl font-black text-[var(--color-axelis)]">
+                        {m.name.replace(/^Dr\.? /, '').split(' ').map((w) => w[0]).join('').slice(0, 2)}
+                      </span>
+                    )}
+                  </div>
+                  <div className="flex flex-1 flex-col p-5">
+                    <p className="text-base font-bold text-[var(--color-axelis)]">{m.field}</p>
+                    <h3 className="mt-1 text-xl font-black tracking-tight">{m.name}</h3>
+                    <p className="mt-1 text-base">{m.role}</p>
+                    <ul className="mt-4 space-y-2 border-t border-[var(--color-rule)] pt-4">
+                      {m.points.map((t) => (
+                        <li key={t} className="flex gap-2 text-base leading-relaxed">
+                          <CheckCircle size={18} aria-hidden="true" className="mt-1 shrink-0 text-[var(--color-axelis)]" />
+                          <span>{t}</span>
+                        </li>
+                      ))}
+                    </ul>
+                    {m.link && (
+                      <a href={m.link} target="_blank" rel="noopener noreferrer" aria-label={`${m.name}: profile`} className="mt-auto inline-flex min-h-11 items-center pt-3 font-bold text-[var(--color-axelis)] underline underline-offset-4">
+                        See profile
+                      </a>
+                    )}
+                  </div>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-5 text-base text-white/85">
+              Mentors work with us in their own time. Naming where they studied or work does not mean that institution is an Axelis partner. We match you by field when we can.
+            </p>
+
+            <h3 className="mt-14 text-2xl md:text-4xl font-black tracking-tight text-white">Need one more session?</h3>
+            <p className="mt-3 max-w-3xl text-lg leading-relaxed text-white/90">
+              For PhDPays students, on top of the package. We refund any session you don’t use within your term.
+            </p>
+            <ul className="mt-6 grid gap-5 md:grid-cols-3">
+              {PHDPAYS_EXTRAS.map((x) => (
+                <li key={x.id} className="flex flex-col rounded-3xl bg-white/10 p-6 ring-1 ring-white/20">
+                  <h4 className="text-xl font-bold text-white">{x.name}</h4>
+                  <p className="mt-1 text-base text-white/90">{x.detail}</p>
+                  <p className="mt-4 text-3xl font-black tabular-nums text-[#FFD84D]">{inr(x.price)}</p>
+                  <p className="text-base text-white/90">plus GST</p>
+                  <a
+                    href={x.payUrl || `https://wa.me/918970224250?text=${encodeURIComponent(`Hi, I want to book a PhDPays session: ${x.name}.`)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`mt-5 inline-flex min-h-12 items-center justify-center rounded-xl bg-white px-5 font-bold text-[var(--color-navy)] transition-colors duration-200 hover:bg-[#FFD84D] ${ON_DARK}`}
+                  >
+                    {x.payUrl ? 'Book and pay' : 'Book on WhatsApp'}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
       {/* FAQ */}
       <section id="faq" className={`relative sec-sm scroll-mt-16 bg-[var(--color-tint)] ${s.faq}`}>
         <div className={`${WRAP} grid gap-8 lg:grid-cols-[1fr_1.9fr]`}>
@@ -354,11 +450,11 @@ export default function PhdPaysPage() {
         <Image src={`${IMG}/stockholm-dusk.jpg`} alt="" fill sizes="100vw" className="object-cover -z-10" />
         <div className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(16,27,69,.93),rgba(16,27,69,.62))]" />
         <div className={`${WRAP} py-20 md:py-28`}>
-          <h2 className="text-3xl md:text-5xl font-black tracking-tight text-balance text-white max-w-2xl">Send us your CV and your research topic</h2>
-          <p className="mt-4 text-lg md:text-xl leading-relaxed text-white/90 max-w-xl">Our PhD team replies with the next step for your file.</p>
+          <h2 className="text-3xl md:text-5xl font-black tracking-tight text-balance text-white max-w-2xl">Find out where you stand in 3 working days</h2>
+          <p className="mt-4 text-lg md:text-xl leading-relaxed text-white/90 max-w-xl">Two people score your file, and you hear whether to enrol, build your profile first, or not apply yet.</p>
           <div className="mt-8 flex flex-col sm:flex-row gap-3">
-            <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className={`btn btn-primary btn-lg justify-center ${ON_DARK}`}>
-              Send us your profile on WhatsApp <ArrowRight size={18} aria-hidden="true" />
+            <a href={PHDPAYS_AUDIT.payUrl} target="_blank" rel="noopener noreferrer" className={`btn btn-primary btn-lg justify-center ${ON_DARK}`}>
+              Book your Fit Audit, {inr(PHDPAYS_AUDIT.price)} + GST <ArrowRight size={18} aria-hidden="true" />
             </a>
             <Link href="/bookings" className={`inline-flex justify-center items-center min-h-12 px-7 rounded-xl border-2 border-white/60 font-bold text-white hover:bg-white hover:text-[var(--color-navy)] transition-colors duration-200 ${ON_DARK}`}>
               Book a free call

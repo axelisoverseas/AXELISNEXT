@@ -1,15 +1,16 @@
 // ---------------------------------------------------------------------------
 // PHDPAYS: help with salaried and fully funded PhDs abroad
 // ---------------------------------------------------------------------------
-// Prices and terms approved by Rishabh on 19 and 23 Dec 2026. They match the
-// signed student agreement, which wins if this page says less.
+// Package prices from 2 Jan 2027; terms approved by Rishabh on 23 Dec 2026. They
+// match the student agreement, which wins if this page says less.
 //
 // What this page must never say: "guaranteed", an admission or success rate,
 // "paid PhD", or that we introduce students to professors for a fee. We check
 // and comment on a student's work; we never write it.
 //
-// No pay links here on purpose. A student pays only after our check and after
-// signing the agreement, so the ops team sends the payment form directly.
+// The packages have no pay link on purpose. A student pays for one only after our
+// check and after signing the agreement, so the ops team sends that form directly.
+// Only the Fit Audit and the extra mentor sessions can be paid for here.
 //
 // This is the only place PhDPays prices live: /phdpays and /pricing both read
 // from here.
@@ -24,15 +25,16 @@ export const PHDPAYS_PLANS = [
     id: 'phdpays-seed',
     name: 'Seed',
     applications: 15,
+    mentor: { clinic: 2, one: 0, mock: 1 },
     months: 9,
     start: 9999,
-    success: 59999,
+    success: 52000,
     includes: [
       '12 sessions of 30 minutes with the PhD team',
       'Comments on 1 research proposal',
       '25 supervisor emails a month checked before you send them',
       'A list of open, funded posts every month',
-      '1 mock interview*',
+      '2 group clinics and 1 mock interview with a mentor*',
     ],
   },
   {
@@ -40,33 +42,55 @@ export const PHDPAYS_PLANS = [
     name: 'Grant',
     usual: true,
     applications: 25,
+    mentor: { clinic: 6, one: 1, mock: 3 },
     months: 12,
     start: 19999,
-    success: 99999,
+    success: 90000,
     includes: [
       '24 sessions of 30 minutes with the PhD team',
       'Coaching on 2 research proposals',
       '60 supervisor emails a month checked before you send them',
       'A list of open, funded posts every week',
-      '3 mock interviews* and 1 one-to-one session with a mentor*',
+      '6 group clinics, 3 mock interviews and 1 one-to-one session with a mentor*',
     ],
   },
   {
     id: 'phdpays-fellow',
     name: 'Fellow',
     applications: 50,
+    // A mock before every interview is open-ended, so it is not counted here.
+    mentor: { clinic: 12, one: 3, mock: 0 },
     months: 12,
     start: 29999,
-    success: 139999,
+    success: 120000,
     includes: [
       '45 sessions of 30 minutes with the PhD team',
       'Coaching on every research proposal',
       'No limit on supervisor emails we check',
       'Weekly list of posts, plus alerts in your field',
-      'A mock interview* before every interview and 3 one-to-one sessions with a mentor*',
+      '12 group clinics, 3 one-to-one sessions and a mock before every interview with a mentor*',
     ],
   },
 ];
+
+/** The 3-day check. Comes off the package if the student enrols within 30 days. */
+export const PHDPAYS_AUDIT = { price: 999, payUrl: 'https://payments.cashfree.com/forms/axelis-phdpays-fit-audit' };
+
+/**
+ * Extra mentor sessions, before GST. The page shows them only when at least one
+ * mentor is published (phdpaysMentors.js), because there is nobody to run them
+ * before that. Without a payUrl the page offers WhatsApp instead of a button
+ * that goes nowhere.
+ */
+export const PHDPAYS_EXTRAS = [
+  { id: 'one', name: 'One-to-one with a mentor', detail: '45 minutes on your topic, proposal or list', price: 2999, payUrl: null },
+  { id: 'mock', name: 'Mock interview', detail: '45 minutes, with written notes the same day', price: 2999, payUrl: null },
+  { id: 'clinic', name: 'Group clinic seat', detail: '90 minutes, up to 8 students', price: 999, payUrl: null },
+];
+
+/** What the counted mentor sessions in a package cost when bought one by one. */
+export const mentorWorth = (plan) =>
+  PHDPAYS_EXTRAS.reduce((sum, x) => sum + x.price * plan.mentor[x.id], 0);
 
 export const PHDPAYS_FACTS_CHECKED = '2026-12-23';
 
@@ -110,6 +134,10 @@ export const PHDPAYS_FUNDED = [
 ];
 
 export const PHDPAYS_FAQ = [
+  {
+    q: 'What does the package price cover?',
+    a: 'All our work: the sessions with our PhD team, checks on every application, the mentor sessions in your size, the offer check, and help with the visa file and arrival. Tests, university application fees, apostille, translation, the visa, insurance and travel are separate. You pay only the start fee unless you accept a funded offer.',
+  },
   {
     q: 'What do I pay, and when?',
     a: 'You pay the start fee after our check and after you sign the agreement. The success fee is due only if you accept a funded offer: 30% within 7 days of accepting, and 70% within 7 days of your visa. All fees are plus 18% GST. If you never accept a funded offer, you never pay the success fee.',
