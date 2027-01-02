@@ -144,7 +144,7 @@ export default function PhdPaysPage() {
             </p>
             {!open && (
               <p className="mt-5 max-w-2xl rounded-xl bg-white/12 border border-white/30 px-4 py-3 text-base font-bold text-white">
-                PhDPays opens on 1 January 2027. You can send us your profile now, and our team starts on files on Monday 4 January.
+                You can send us your profile now. Our team starts on files on Monday 4 January 2027.
               </p>
             )}
             <div className="mt-5 xl:mt-8 flex flex-col sm:flex-row gap-3">
